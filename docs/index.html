@@ -139,7 +139,7 @@ footer{color:var(--muted);font-size:12.5px;text-align:center;padding:0 16px 40px
   <div class="list" id="list"></div>
   <button class="more" id="more" hidden>Show more</button>
 </div></main>
-<footer>Govt / PSU tab: AAI, ISRO, BEL and HAL recruitment pages. Jobs scraped daily from LinkedIn, Indeed, Glassdoor, Naukri and the career sites of companies hiring in India (Workday, Greenhouse, Lever, Ashby; company list from <a href="https://github.com/feashliaa/job-board-aggregator">job-board-aggregator</a>). Saved/applied marks are stored on this device only.</footer>
+<footer>Govt / PSU tab: AAI, ISRO, BEL, HAL, DRDO, BHEL, NTPC, ONGC and SEBI recruitment pages. Jobs scraped daily from LinkedIn, Indeed, Glassdoor, Naukri and the career sites of companies hiring in India (Workday, Greenhouse, Lever, Ashby; company list from <a href="https://github.com/feashliaa/job-board-aggregator">job-board-aggregator</a>). Saved/applied marks are stored on this device only.</footer>
 <div class="toast" id="toast"></div>
 
 <script>
@@ -264,7 +264,7 @@ function renderGov(){
         ${orgs.map(o=>`<button class="chip" data-org="${esc(o)}" aria-pressed="${govOrg===o}">${esc(o)}<span class="n">${GOV.filter(n=>n.org===o&&(!govRelevantOnly||n.relevant)).length}</span></button>`).join("")}
         <button class="chip" id="gov-rel" aria-pressed="${govRelevantOnly}">Relevant for you only</button>
       </div>
-      Official recruitment notices from AAI, ISRO, BEL and HAL career pages. Always confirm eligibility and dates in the advertisement PDF.
+      Official recruitment notices from ${orgs.join(", ")}. Always confirm eligibility and dates in the advertisement PDF.
       ${down.length?`<br>⚠ Couldn't reach ${down.join(", ")} today, so showing their last saved notices.`:""}
     </div>`
     + (list.length ? list.map(noticeCard).join("") : `<div class="empty">No notices match.</div>`);

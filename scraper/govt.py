@@ -1,6 +1,6 @@
 """Government / PSU recruitment notices -> docs/govt.json.
 
-Sources: AAI, ISRO, BEL, HAL. Each source is fetched independently; if one
+Sources: AAI, ISRO, BEL, HAL, DRDO, BHEL, NTPC, ONGC, SEBI. Each source is fetched independently; if one
 site is down (or blocks the runner), its notices from the previous run are kept.
 To add an organisation, write a fetch_<org>() returning notice dicts and add it
 to SOURCES.
@@ -23,18 +23,24 @@ NOW = datetime.now(timezone.utc)
 # Entry-level routes for an IT / electronics graduate.
 RELEVANT_RE = re.compile(
     r"junior executive|apprentice|graduate|trainee|fresher|\bgate\b|information technology|"
+    r"engineer trainee|executive trainee|geologists and engineers|\be1 level|officer grade a|"
+    r"junior research fellow|\bjrf\b|\bit stream|\bit[- ]executive|"
     r"computer science|electronics|scientist\s*/\s*engineer|scientist/eng|engineer\s*['‘’]?sc|"
     r"technical assistant|project engineer|probationary engineer|engineer-i\b|trainee engineer",
     re.I,
 )
 NOT_RELEVANT_RE = re.compile(
     r"medical|nurs|doctor|physiotherap|x-ray|lab technician|pilot|advisor|consultant|\blaw\b|"
-    r"official language|fire service|hindi|arbitrator|non-engineering|accounts\)|catering|driver",
+    r"official language|fire service|hindi|arbitrator|non-engineering|accounts\)|catering|driver|"
+    r"retired|pursuing|executive director|\bdirector\b|counsel+or|security coordinator|economist|\bceo\b|"
+    r"revenue officials",
     re.I,
 )
 
 
 def relevant(title):
+    if re.search(r"information technology|\bIT stream|computer science", title, re.I):
+        return True  # multi-stream notices that include IT
     return bool(RELEVANT_RE.search(title)) and not NOT_RELEVANT_RE.search(title)
 
 
@@ -50,7 +56,7 @@ def dmy(s):
     m = re.search(r"\b(\d{1,2})[./-](\d{1,2})[./-](\d{4})\b", s or "")
     if m:
         return f"{m.group(3)}-{int(m.group(2)):02d}-{int(m.group(1)):02d}"
-    m = re.search(r"\b(\d{1,2})[ -]([A-Za-z]{3})[a-z]*[ -,]*(\d{4})\b", s or "")
+    m = re.search(r"\b(\d{1,2})[ -]([A-Za-z]{3})[a-z]*[ ,-]*(\d{4})\b", s or "")
     if m:
         try:
             return datetime.strptime(f"{m.group(1)} {m.group(2)[:3].title()} {m.group(3)}", "%d %b %Y").date().isoformat()
@@ -66,7 +72,7 @@ def get(url, method="GET", plain=False, **kw):
             if plain:
                 r = requests.request(method, url, timeout=60, headers={"User-Agent": "Mozilla/5.0"}, **kw)
             else:
-                r = cr.request(method, url, impersonate="chrome", timeout=60, **kw)
+                r = cr.request(method, url, impersonate="chrome", timeout=90, **kw)
             r.raise_for_status()
             return r
         except Exception:
@@ -198,7 +204,140 @@ def fetch_hal():
     return out
 
 
-SOURCES = {"AAI": fetch_aai, "ISRO": fetch_isro, "BEL": fetch_bel, "HAL": fetch_hal}
+# ------------------------------------------------------------------ DRDO
+
+def fetch_drdo():
+    base = "https://www.drdo.gov.in/drdo/en/offerings/vacancies"
+    s = re.sub(r"<svg.*?</svg>", "", get(base).text, flags=re.S)  # inline icons bloat each card
+    out = []
+    for card in re.split(r'<li class="col-lg-4 col-md-6"', s)[1:]:
+        t = re.search(r'class="vacanciess-title">(.*?)</div>', card, re.S)
+        u = re.search(r'<a href="([^"]+/offerings/vacancies/[^"]+)"', card)
+        if not t or not u:
+            continue
+        title, url = text(t.group(1)), html.unescape(u.group(1)).replace("http://", "https://")
+        fields = {k: text(v) for k, v in re.findall(r'class="vacanciess-([a-z-]+)-content">(.*?)</div>', card, re.S)}
+        advt = fields.get("advertisment-no")
+        unit = re.match(r"([A-Z][A-Za-z&-]{1,12}(?:\s*\(?[A-Z]{2,}\)?)?,\s*[A-Z][A-Za-z ]+?)\s+(?:invites|is|has|-)", title)
+        n = notice("DRDO", title, url, unit=unit.group(1) if unit else None,
+                   posted=dmy(fields.get("date-publish", "")), deadline=dmy(fields.get("due-date", "")),
+                   links=[{"label": "Details", "url": url}])
+        if advt:
+            n["posts"] = None
+            n["advt"] = advt
+        out.append(n)
+    return out
+
+
+# ------------------------------------------------------------------ BHEL
+
+def fetch_bhel():
+    base = "https://careers.bhel.in/index.jsp"
+    s = re.sub(r"<!--.*?-->", "", get(base, verify=False).text, flags=re.S)  # old openings are commented out
+    # Only the live sections: from "Regular Recruitment" down to "Why BHEL?" (archives come later).
+    i = s.find("Regular Recruitment")
+    j = s.find("Why BHEL", max(i, 0))
+    s = s[i if i >= 0 else 0: j if j > i else len(s)]
+    out = []
+    for seg in s.split("arrow3.gif")[1:]:
+        seg = seg[:8000].split("arrow3.gif")[0]
+        m = re.search(r"<b>(.*?)</b>", seg, re.S)
+        if not m:
+            continue
+        title = text(m.group(1))
+        links = []
+        for href, inner in re.findall(r'<a[^>]+href="?([^"\s>]+(?:[^">]*\.pdf)?)"?[^>]*>(.*?)</a>', seg, re.S):
+            label = text(inner)
+            if href == "#" or not label or label == title:
+                continue
+            links.append({"label": label[:45], "url": urljoin(base, html.unescape(href))})
+        main = re.search(r'<a href="([^"#][^"]*)"\s*>\s*<b>', seg)
+        url = urljoin(base, main.group(1)) if main else (links[0]["url"] if links else base)
+        out.append(notice("BHEL", title, url, links=links[:8] or [{"label": "Details", "url": url}]))
+    return out
+
+
+# ------------------------------------------------------------------ NTPC
+
+def fetch_ntpc():
+    base = "https://careers.ntpc.co.in/recruitment/"
+    s = get(base).text
+    out = []
+    for blk in re.split(r'<div class="job-post-info">', s)[1:]:
+        blk = blk[:6000]
+        m = re.search(r"<h5>(.*?)</h5>", blk, re.S)
+        if not m:
+            continue
+        title = text(m.group(1))
+        if re.match(r"Advt\.? No\.?\s*[\d/]+\s*-\s*(Open|Closed)", title, re.I):
+            continue  # status rows duplicating the advertisement above them
+        body = text(blk)
+        advt = re.search(r"Advt\.? No\.?\s*(\d+/\d+)", body)
+        links = []
+        for href, inner in re.findall(r'<a href="([^"]+)"[^>]*>(.*?)</a>', blk, re.S):
+            href = re.sub(r"^chrome-extension://[^/]+/", "", html.unescape(href))
+            label = text(inner)
+            if "hindi" in label.lower():
+                continue
+            links.append({"label": ("Advertisement" if re.search(r"adv", label, re.I) else label)[:40],
+                          "url": urljoin(base, href)})
+        start = re.search(r"Start dt:\s*([\d-]+)", body)
+        end = re.search(r"End dt:\s*([\d-]+)", body)
+        posted = re.search(r"Posting date\s*:\s*([\d-]+)", body)
+        iso = lambda m: m.group(1) if m and re.match(r"\d{4}-\d\d-\d\d", m.group(1)) else None
+        when = iso(posted) or iso(start)
+        if not when or when < (NOW - timedelta(days=120)).date().isoformat():
+            continue  # the page keeps years of history; recent items only
+        out.append(notice("NTPC", title, links[0]["url"] if links else base,
+                          unit=f"Advt {advt.group(1)}" if advt else None,
+                          posted=iso(posted) or iso(start), deadline=iso(end), links=links[:6]))
+    return out
+
+
+# ------------------------------------------------------------------ ONGC
+
+def fetch_ongc():
+    out = []
+    cutoff = (NOW - timedelta(days=400)).date().isoformat()
+    for page, unit in (("recruitment-notice", None), ("apprenticeship-opportunities", "Apprenticeship")):
+        base = f"https://ongcindia.com/web/eng/career/{page}"
+        s = get(base).text
+        for item in re.findall(r'<li class="list-group-item">(.*?)</li>', s, re.S):
+            m = re.search(r'<a[^>]+href="?([^"\s>]+)"?[^>]*>\s*<(?:p|span) class="list-group-title">(.*?)</(?:p|span)>', item, re.S)
+            if not m:
+                continue
+            d = re.search(r'list-group-subtitle[^>]*>(.*?)</p>', item, re.S)
+            posted = dmy(text(d.group(1))) if d else None
+            if posted and posted < cutoff:
+                continue
+            url = urljoin(base, html.unescape(m.group(1)))
+            out.append(notice("ONGC", text(m.group(2)), url, unit=unit, posted=posted,
+                              links=[{"label": "Advertisement" if url.endswith(".pdf") or "/documents/" in url else "Details",
+                                      "url": url}]))
+    return out
+
+
+# ------------------------------------------------------------------ SEBI
+
+def fetch_sebi():
+    base = "https://www.sebi.gov.in/sebiweb/about/AboutAction.do?doVacancies=yes"
+    s = get(base).text
+    cutoff = (NOW - timedelta(days=400)).date().isoformat()
+    out = []
+    for tr in re.findall(r"<tr[^>]*>(.*?)</tr>", s, re.S):
+        m = re.search(r'<a[^>]+href="([^"]*careerdetail[^"]*)"[^>]*>(.*?)</a>', tr, re.S)
+        if not m:
+            continue
+        posted = dmy(text(tr))
+        if not posted or posted < cutoff:
+            continue
+        url = urljoin("https://www.sebi.gov.in/", html.unescape(m.group(1)))
+        out.append(notice("SEBI", text(m.group(2)), url, posted=posted, links=[{"label": "Details", "url": url}]))
+    return out
+
+
+SOURCES = {"AAI": fetch_aai, "ISRO": fetch_isro, "BEL": fetch_bel, "HAL": fetch_hal, "DRDO": fetch_drdo,
+           "BHEL": fetch_bhel, "NTPC": fetch_ntpc, "ONGC": fetch_ongc, "SEBI": fetch_sebi}
 
 
 def main():

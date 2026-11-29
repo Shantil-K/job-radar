@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-29T19:04+00:00",
+"updated": "2026-11-29T19:58+00:00",
 "orgs": {
 "AAI": {
 "ok": true,
@@ -19,6 +19,31 @@
 "HAL": {
 "ok": true,
 "count": 10,
+"checked": "2026-11-29"
+},
+"DRDO": {
+"ok": true,
+"count": 12,
+"checked": "2026-11-29"
+},
+"BHEL": {
+"ok": true,
+"count": 19,
+"checked": "2026-11-29"
+},
+"NTPC": {
+"ok": true,
+"count": 40,
+"checked": "2026-11-29"
+},
+"ONGC": {
+"ok": true,
+"count": 52,
+"checked": "2026-11-29"
+},
+"SEBI": {
+"ok": true,
+"count": 11,
 "checked": "2026-11-29"
 }
 },
@@ -112,6 +137,192 @@
 "changed": "2026-11-29"
 },
 {
+"org": "ONGC",
+"title": "List of Candidates called for Medical Examination for the Recruitment of Geologists and Engineers at E1 level vide Advertisement No. 02/2026 (R&P)",
+"url": "https://ongcindia.com/documents/77751/2660534/CandidatesCalled-MedicalExamination26.pdf/d158b084-afa2-29f2-573d-270ac155e467",
+"unit": null,
+"posted": "2026-11-28",
+"deadline": null,
+"updated": "2026-11-28",
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://ongcindia.com/documents/77751/2660534/CandidatesCalled-MedicalExamination26.pdf/d158b084-afa2-29f2-573d-270ac155e467"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-11-28\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "DRDO",
+"title": "CABS, Bengaluru invites applications for walk-in-Interview for the Award of Junior Research Fellow (JRF)",
+"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/cabs-bengaluru-invites-applications-walk-interview-award-junior-research-fellow",
+"unit": "CABS, Bengaluru",
+"posted": "2026-11-27",
+"deadline": "2027-01-29",
+"updated": "2026-11-27",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/cabs-bengaluru-invites-applications-walk-interview-award-junior-research-fellow"
+}
+],
+"relevant": true,
+"advt": "CABS/JRF/2027/01",
+"first_seen": "2026-11-29",
+"sig": "[\"2026-11-27\", \"2027-01-29\", null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "DRDO",
+"title": "CABS, Bengaluru invites application for engagement of Retired Government Employees as 'Consultant' on contract basis",
+"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/cabs-bengaluru-invites-application-engagement-retired-government-employees",
+"unit": "CABS, Bengaluru",
+"posted": "2026-11-27",
+"deadline": "2026-12-17",
+"updated": "2026-11-27",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/cabs-bengaluru-invites-application-engagement-retired-government-employees"
+}
+],
+"relevant": false,
+"advt": "DRDO/CABS/HRD/Consultants/001/2026-27",
+"first_seen": "2026-11-29",
+"sig": "[\"2026-11-27\", \"2026-12-17\", null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "DRDO",
+"title": "DEAL, Dehradun invites applications for the Award of Junior Research Fellow (JRF)",
+"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/deal-dehradun-invites-applications-award-junior-research-fellow-jrf",
+"unit": "DEAL, Dehradun",
+"posted": "2026-11-27",
+"deadline": "2026-12-27",
+"updated": "2026-11-27",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/deal-dehradun-invites-applications-award-junior-research-fellow-jrf"
+}
+],
+"relevant": true,
+"advt": "DEAL/HRD/JRF-2026",
+"first_seen": "2026-11-29",
+"sig": "[\"2026-11-27\", \"2026-12-27\", null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "DRDO",
+"title": "Advertisement for the Post of Director, DIA-CoE, Mizoram University",
+"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/advertisement-post-director-dia-coe-mizoram-university",
+"unit": null,
+"posted": "2026-11-27",
+"deadline": "2026-12-11",
+"updated": "2026-11-27",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/advertisement-post-director-dia-coe-mizoram-university"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-11-27\", \"2026-12-11\", null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "NTPC",
+"title": "Online interviews for the post of Assistant Manager (Operation/Maintenance) -Mechanical against Advt.13/26 Special Recruitment Drive will be conducted tentatively on 04.12.2026. List of provisionally shortlisted candidates along with Interview Schedule is available here.",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=Tlk5NzU0REhqNVJmek94NG5leVBpdTB2N21FNkVVbWJKZ0NjMXZLVC9rR3dQZDFIOHFVU1JjZjlBSzFjY2RpQWs1ckJOQnhwaUlWUVlnYTQ5RnJyYjlESHBSWWxDcDJDN2Y3NW5TVE5pU3VrcWRDelhScUU5aEhzTUx2YmxpWVZXUzd1UFdqWkp5ZjBtcUV1b29wYlM2U3pmeHNxaDdCSzAxRURuRjNoMEF3PTo6d3g0ankyOTBXcXRmeWFqcUFNY3ZGQT09",
+"unit": null,
+"posted": "2026-11-27",
+"deadline": null,
+"updated": "2026-11-27",
+"posts": null,
+"links": [
+{
+"label": "Online Interview Schedule",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=Tlk5NzU0REhqNVJmek94NG5leVBpdTB2N21FNkVVbWJKZ0NjMXZLVC9rR3dQZDFIOHFVU1JjZjlBSzFjY2RpQWs1ckJOQnhwaUlWUVlnYTQ5RnJyYjlESHBSWWxDcDJDN2Y3NW5TVE5pU3VrcWRDelhScUU5aEhzTUx2YmxpWVZXUzd1UFdqWkp5ZjBtcUV1b29wYlM2U3pmeHNxaDdCSzAxRURuRjNoMEF3PTo6d3g0ankyOTBXcXRmeWFqcUFNY3ZGQT09"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-11-27\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "DRDO",
+"title": "LRDE, Bengaluru invites applications for engaging Apprentice Trainees for the FY 2026-27",
+"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/lrde-bengaluru-invites-applications-engaging-apprentice-trainees-fy-2026-27",
+"unit": "LRDE, Bengaluru",
+"posted": "2026-11-26",
+"deadline": "2026-12-16",
+"updated": "2026-11-26",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/lrde-bengaluru-invites-applications-engaging-apprentice-trainees-fy-2026-27"
+}
+],
+"relevant": true,
+"advt": "LRDE/APP-TRG/2026-27/W-1",
+"first_seen": "2026-11-29",
+"sig": "[\"2026-11-26\", \"2026-12-16\", null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "DRDO",
+"title": "DIHAR, Leh Ladakh invites application for paid internships for B.E./B.Tech/M.Tech Students",
+"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/dihar-leh-ladakh-invites-application-paid-internships-bebtechmtech-students",
+"unit": "DIHAR, Leh Ladakh",
+"posted": "2026-11-26",
+"deadline": "2026-12-08",
+"updated": "2026-11-26",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/dihar-leh-ladakh-invites-application-paid-internships-bebtechmtech-students"
+}
+],
+"relevant": false,
+"advt": "DIHAR/HRD/PDINTERN/2026/01",
+"first_seen": "2026-11-29",
+"sig": "[\"2026-11-26\", \"2026-12-08\", null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "DRDO",
+"title": "Extension of last date : Engagement of Retired Govt. Officials as \"CONSULTANT\" in LRDE DRDO on Contract Basis-2026",
+"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/extension-last-date-engagement-retired-govt-officials-consultant-lrde-drdo",
+"unit": null,
+"posted": "2026-11-26",
+"deadline": "2026-12-18",
+"updated": "2026-11-26",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/extension-last-date-engagement-retired-govt-officials-consultant-lrde-drdo"
+}
+],
+"relevant": false,
+"advt": "DRDO/LRDE/KRMD/Consultant/001/2026",
+"first_seen": "2026-11-29",
+"sig": "[\"2026-11-26\", \"2026-12-18\", null, 1]",
+"changed": "2026-11-29"
+},
+{
 "org": "HAL",
 "title": "Engagement of X-Ray Technician Part time / Visit Basis in Industrial Health Center HAL Bangalore",
 "url": "https://hal-india.co.in/backend/wp-content/uploads/career/X-Ray HAL WEBSITE_1795579022.pdf",
@@ -157,6 +368,26 @@
 "relevant": false,
 "first_seen": "2026-11-29",
 "sig": "[\"2026-11-25\", \"2026-12-10\", null, 2]",
+"changed": "2026-11-29"
+},
+{
+"org": "DRDO",
+"title": "DRDE, Gwalior invites applications for walk-in-Interview for the Award of Junior Research Fellow (JRF)",
+"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/drde-gwalior-invites-applications-walk-interview-award-junior-research-fellow",
+"unit": "DRDE, Gwalior",
+"posted": "2026-11-25",
+"deadline": "2027-01-06",
+"updated": "2026-11-25",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/drde-gwalior-invites-applications-walk-interview-award-junior-research-fellow"
+}
+],
+"relevant": true,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-11-25\", \"2027-01-06\", null, 1]",
 "changed": "2026-11-29"
 },
 {
@@ -252,6 +483,61 @@
 "changed": "2026-11-29"
 },
 {
+"org": "NTPC",
+"title": "The 2nd Stage Online Technical Test (CBT) for Diploma Engineer Trainee (Mechanical/Electrical/CI) under Special recruitment drive for ST & OBC-NCL candidates for Backlog Vacancies against Advt. No. NTPC WR-II HQ 01/2023 for candidates shortlisted in 1st Stage Online Aptitude Test (CBT) is scheduled at Raipur on 29.11.2026. Link to download Admit Card is given below. Please check & ensure your eligibility w.r.t. the advertised requirement before appearing for the Test",
+"url": "https://ntpc.onlineregistrationforms.com",
+"unit": null,
+"posted": "2026-11-22",
+"deadline": null,
+"updated": "2026-11-22",
+"posts": null,
+"links": [
+{
+"label": "Link to download Admit Card",
+"url": "https://ntpc.onlineregistrationforms.com"
+}
+],
+"relevant": true,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-11-22\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "NTPC",
+"title": "Reference is made to Advertisement No. 12/26 for recruitment of Assistant Officer (Corporate Communication), published on NTPC careers’ portal vide notice dated 18.09.2026. This is to inform all concerned applicants that the selection process for the said recruitment has been cancelled due to administrative reasons. Application fee will be refunded only to those candidates who have made the payment towards the application. Only such applicants are requested to check registered e-mail ID for further instructions towards the refund process.",
+"url": "https://careers.ntpc.co.in/recruitment/",
+"unit": null,
+"posted": "2026-11-21",
+"deadline": null,
+"updated": "2026-11-21",
+"posts": null,
+"links": [],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-11-21\", null, null, 0]",
+"changed": "2026-11-29"
+},
+{
+"org": "NTPC",
+"title": "Online interviews for the post of Deputy Manager (C and I Erection) against Advt. 14/26 will be conducted tentatively on 25.11.2026. List of provisionally shortlisted candidates along with Interview Schedule is available here.",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=cTU4TDdhZ2hoNURVcnJNZzJCYzJ3Zm1HOUtkak9iUkhXeW5ybmpBQVp3UnFYMFIrZmMrV2dwcG13RmRIYnppTmRRc1dGQ05Uc1dWc1hLaW5ENTdTd3lYTWdjalBEcnExYUZxcmxTc1dVbkpkR0pQUUViLy9CNWh3UXlqcVJDRklEY1JOWmU3aTFwRG43ZS9OR3A2aFg4NjlhOG52RVY3b3kzaU50UC9TMlNjPTo6d0JqZzVLeDliaDQ4eUZjTGVBanZ1UT09",
+"unit": null,
+"posted": "2026-11-20",
+"deadline": null,
+"updated": "2026-11-20",
+"posts": null,
+"links": [
+{
+"label": "Online Interview Schedule",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=cTU4TDdhZ2hoNURVcnJNZzJCYzJ3Zm1HOUtkak9iUkhXeW5ybmpBQVp3UnFYMFIrZmMrV2dwcG13RmRIYnppTmRRc1dGQ05Uc1dWc1hLaW5ENTdTd3lYTWdjalBEcnExYUZxcmxTc1dVbkpkR0pQUUViLy9CNWh3UXlqcVJDRklEY1JOWmU3aTFwRG43ZS9OR3A2aFg4NjlhOG52RVY3b3kzaU50UC9TMlNjPTo6d0JqZzVLeDliaDQ4eUZjTGVBanZ1UT09"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-11-20\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
 "org": "HAL",
 "title": "Engagement of Physiotherapist on Part Time / Visit Basis for Industrial Health Centre IHC HAL Aircraft Division Nasik",
 "url": "https://hal-india.co.in/backend/wp-content/uploads/career/Application Form for Physiotherapist_1795062708.pdf",
@@ -277,6 +563,55 @@
 "relevant": false,
 "first_seen": "2026-11-29",
 "sig": "[\"2026-11-19\", \"2026-12-03\", null, 3]",
+"changed": "2026-11-29"
+},
+{
+"org": "NTPC",
+"title": "Recruitment of experienced professionals in Finance, Advt.18/26. Online application portal will remain open from 19-11-2026 to 03-12-2026 (till 6 PM). Please keep the required documents ready for upload at the time of application submission.",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=ZmpFNGYrdXZ3VHRueWRhR2pLbXBrRTROVUY0T3pwaVA1Zmk3eVZrZmdhVG5RTTlFU2NnWFRTdGdEUDRIUTNFRzdnejdPVEtTN1Yrdzk0YU5zS2NIQ2IvdTFVY3ZId2F4Z1JvS25qL2EzdnM9OjpVbGxCbkJETUYrakY2bit4YTd2T1BnPT0%3D",
+"unit": "Advt 18/26",
+"posted": "2026-11-19",
+"deadline": "2026-12-03",
+"updated": "2026-11-19",
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=ZmpFNGYrdXZ3VHRueWRhR2pLbXBrRTROVUY0T3pwaVA1Zmk3eVZrZmdhVG5RTTlFU2NnWFRTdGdEUDRIUTNFRzdnejdPVEtTN1Yrdzk0YU5zS2NIQ2IvdTFVY3ZId2F4Z1JvS25qL2EzdnM9OjpVbGxCbkJETUYrakY2bit4YTd2T1BnPT0%3D"
+},
+{
+"label": "Short Ad",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=VkM3Q2NDWDZKbDB4N0srRUhENDRFc3RDa2lkdzNrU2xkZE9wQjdkK0ZMOXB2d3RtWDBLb2NOWGhRdTZ1YmtFbnZHcWVoNVFMNkFvQzhReU14NDhtTlV1S0tYekNnQ0dRODBLdk03WUFzejg9OjoyTUpOYUtwNTZjS1VBSzhlQkpIekpRPT0%3D"
+},
+{
+"label": "Apply",
+"url": "https://careers.ntpc.co.in/recruitment/login.php"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-11-19\", \"2026-12-03\", null, 3]",
+"changed": "2026-11-29"
+},
+{
+"org": "DRDO",
+"title": "PXE, Chandipur invites application for the post of Research Associate (RA) and Junior Research Fellowship (JRF)",
+"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/pxe-chandipur-invites-application-post-research-associate-ra-and-junior",
+"unit": "PXE, Chandipur",
+"posted": "2026-11-18",
+"deadline": "2026-12-16",
+"updated": "2026-11-18",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/pxe-chandipur-invites-application-post-research-associate-ra-and-junior"
+}
+],
+"relevant": true,
+"advt": "PXE/HRD/RF/01/2026",
+"first_seen": "2026-11-29",
+"sig": "[\"2026-11-18\", \"2026-12-16\", null, 1]",
 "changed": "2026-11-29"
 },
 {
@@ -383,6 +718,108 @@
 "changed": "2026-11-29"
 },
 {
+"org": "DRDO",
+"title": "ACEM,Nasik invites application for Paid Internship for pursuing Engg/Science UG/PG Students",
+"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/acemnasik-invites-application-paid-internship-pursuing-enggscience-ugpg",
+"unit": "ACEM,Nasik",
+"posted": "2026-11-17",
+"deadline": "2026-12-11",
+"updated": "2026-11-17",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/acemnasik-invites-application-paid-internship-pursuing-enggscience-ugpg"
+}
+],
+"relevant": false,
+"advt": "ACEM/HRD/PDINTERN/2027/I",
+"first_seen": "2026-11-29",
+"sig": "[\"2026-11-17\", \"2026-12-11\", null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "DRDO",
+"title": "VRDE, Ahilyanagar invites application for Paid Internship for pursuing Engg B.E./B.Tech Students",
+"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/vrde-ahilyanagar-invites-application-paid-internship-pursuing-engg-bebtech",
+"unit": "VRDE, Ahilyanagar",
+"posted": "2026-11-17",
+"deadline": "2026-12-12",
+"updated": "2026-11-17",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/vrde-ahilyanagar-invites-application-paid-internship-pursuing-engg-bebtech"
+}
+],
+"relevant": false,
+"advt": "VRDE/HRD/PDINTERN/2026/01",
+"first_seen": "2026-11-29",
+"sig": "[\"2026-11-17\", \"2026-12-12\", null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "NTPC",
+"title": "Online interviews for the post of Assistant Officer (Safety) against Advt.13/26 Special Recruitment Drive will be conducted tentatively on 23.11.2026. List of provisionally shortlisted candidates along with Interview Schedule is available here.",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=ZzIyTXUreHFxbFdZQ1FnTDFMSEh4UEk1YkpiSlROSXBDWDRTYzJpdWhpNFhScVBwRGlFQnVMKzVIeGFBM3FTWUNJd3hTaEFNVmVQN3ovVDNUQVV3czI2RFZqcStJcENoM0pMVlJKQWFPSW5rOFJ5S2YwZ2VVUVRuQk93bmNodzRIbnpnQTB3ai80VGR4Z2UyTFFFYWUwYXQ1L0tsVEFBTWswMHFzVWdhUU5zPTo6M2c0SVNIekM1Sit5OU9yRCtTTzF1UT09",
+"unit": null,
+"posted": "2026-11-17",
+"deadline": null,
+"updated": "2026-11-17",
+"posts": null,
+"links": [
+{
+"label": "Online Interview Schedule",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=ZzIyTXUreHFxbFdZQ1FnTDFMSEh4UEk1YkpiSlROSXBDWDRTYzJpdWhpNFhScVBwRGlFQnVMKzVIeGFBM3FTWUNJd3hTaEFNVmVQN3ovVDNUQVV3czI2RFZqcStJcENoM0pMVlJKQWFPSW5rOFJ5S2YwZ2VVUVRuQk93bmNodzRIbnpnQTB3ai80VGR4Z2UyTFFFYWUwYXQ1L0tsVEFBTWswMHFzVWdhUU5zPTo6M2c0SVNIekM1Sit5OU9yRCtTTzF1UT09"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-11-17\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "NTPC",
+"title": "The 2nd Stage Online Technical Test (CBT) for Diploma Engineer Trainee (Mechanical/Electrical/CI) under Special recruitment drive for ST & OBC-NCL candidates for Backlog Vacancies against Advt. No. NTPC WR-II HQ 01/2023 for candidates shortlisted in 1st Stage Online Aptitude Test (CBT) is scheduled at Raipur on 29.11.2026. Above candidates are required to submit soft copy of requisite documents as per attached list on e-mail id: ntpcwr2rect@gmail.com latest by 19.11.2026.",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=a2hkQWRiQ282dGhqWGxJK3czT2Q4ZFNES29sNjBKS3dXOUlYSlNQUDRDUWwvaTRUaVQvMmhHR3QrRGFKY1AxRndRVWsrVjB1WjJMdzNkQ1RTV1ZqeUUvQkxzSlRoVktQbWgwNWNVaHpjNFBZcEd4QWpkcy9HSWRxRjZxbmQrYzNKODJvYVZQeTMyNlVxQ2laYk5JaEkzWXpNZ0pKZzlYbjFzRzVKcjA1ODRBPTo6U3NoY1U4ajFNalA2bVdBYWJsbGlsZz09",
+"unit": null,
+"posted": "2026-11-16",
+"deadline": null,
+"updated": "2026-11-16",
+"posts": null,
+"links": [
+{
+"label": "List of documents",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=a2hkQWRiQ282dGhqWGxJK3czT2Q4ZFNES29sNjBKS3dXOUlYSlNQUDRDUWwvaTRUaVQvMmhHR3QrRGFKY1AxRndRVWsrVjB1WjJMdzNkQ1RTV1ZqeUUvQkxzSlRoVktQbWgwNWNVaHpjNFBZcEd4QWpkcy9HSWRxRjZxbmQrYzNKODJvYVZQeTMyNlVxQ2laYk5JaEkzWXpNZ0pKZzlYbjFzRzVKcjA1ODRBPTo6U3NoY1U4ajFNalA2bVdBYWJsbGlsZz09"
+}
+],
+"relevant": true,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-11-16\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "SEBI",
+"title": "Applications invited for the post of Part-Time Counsellor (on contract basis)",
+"url": "https://www.sebi.gov.in/sebiweb/other/careerdetail.jsp?careerId=447",
+"unit": null,
+"posted": "2026-11-16",
+"deadline": null,
+"updated": "2026-11-16",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.sebi.gov.in/sebiweb/other/careerdetail.jsp?careerId=447"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-11-16\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
 "org": "AAI",
 "title": "Advertisement No.15/2026/CHQ/AD Engagement of Advisors in Airports Authority of India in ATM Directorate on Contract basis",
 "url": "https://www.aai.aero/en/recruitment/release/761837",
@@ -401,6 +838,47 @@
 "relevant": false,
 "first_seen": "2026-11-29",
 "sig": "[\"2026-11-13\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "DRDO",
+"title": "DLRL, Hyderabad invites application for engagement of Retired Government Employees as 'Consultant' on contract basis",
+"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/dlrl-hyderabad-invites-application-engagement-retired-government-employees",
+"unit": "DLRL, Hyderabad",
+"posted": "2026-11-13",
+"deadline": "2026-12-04",
+"updated": "2026-11-13",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/dlrl-hyderabad-invites-application-engagement-retired-government-employees"
+}
+],
+"relevant": false,
+"advt": "DLRL/HRD/Consultant/2026/001",
+"first_seen": "2026-11-29",
+"sig": "[\"2026-11-13\", \"2026-12-04\", null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "NTPC",
+"title": "Recruitment of experienced professional, Advt.17/26. Online application portal will remain open from 13-11-2026 to 27-11-2026 (till 6 PM). Please keep the required documents ready for upload at the time of application submission.",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=bk14WHZlUFJ2UndQZUxHa0tjQmR0eXJaVEpobXBvWnJ2aG5mZHVVTjQvMkNWNDhCczRkY3ZXejFYRUZHYnRhc2pmbU40UjRPaStQeVgrUy9jY0ZWRE1zUy9BRnE2YXFia2pseWtUdXlqMXc9OjpmNjdHczB1SlJCck9VZlZqTlUvWC9BPT0%3D",
+"unit": "Advt 17/26",
+"posted": "2026-11-13",
+"deadline": "2026-11-27",
+"updated": "2026-11-13",
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=bk14WHZlUFJ2UndQZUxHa0tjQmR0eXJaVEpobXBvWnJ2aG5mZHVVTjQvMkNWNDhCczRkY3ZXejFYRUZHYnRhc2pmbU40UjRPaStQeVgrUy9jY0ZWRE1zUy9BRnE2YXFia2pseWtUdXlqMXc9OjpmNjdHczB1SlJCck9VZlZqTlUvWC9BPT0%3D"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-11-13\", \"2026-11-27\", null, 1]",
 "changed": "2026-11-29"
 },
 {
@@ -507,6 +985,61 @@
 "changed": "2026-11-29"
 },
 {
+"org": "NTPC",
+"title": "Recruitment of Senior level experienced professional on Fixed Term basis for Gas Engine based power project at Great Nicobar Island (GNI), Advt.16/26. Online application portal will remain open from 06-11-2026 to 20-11-2026 (till 6 PM). Please keep the required documents ready for upload at the time of application submission.",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=dG0xUWFJdUdnVjRUeGNlenlyUExwVVVzRGhOSzRrdjN6eVRsaXV2K0s2SzhSaEE1U3pQZS9TRkRzZnB1UDNnU2ticnBpYU9mVEkzd0VrWUZlekYyTnBreGlpMVNxSUY3a1RsT3phcGxzOUE9OjpaUmVEdmVkRGtJdjJwYWR6OExLV2JnPT0%3D",
+"unit": "Advt 16/26",
+"posted": "2026-11-06",
+"deadline": "2026-11-20",
+"updated": "2026-11-06",
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=dG0xUWFJdUdnVjRUeGNlenlyUExwVVVzRGhOSzRrdjN6eVRsaXV2K0s2SzhSaEE1U3pQZS9TRkRzZnB1UDNnU2ticnBpYU9mVEkzd0VrWUZlekYyTnBreGlpMVNxSUY3a1RsT3phcGxzOUE9OjpaUmVEdmVkRGtJdjJwYWR6OExLV2JnPT0%3D"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-11-06\", \"2026-11-20\", null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "NTPC",
+"title": "Advt No. 16/26 - FTE",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=UUVpZjBsbHlvL0FRVk5MYnJKT3dQQ1k5VDl1TGhqRHl4cU5SWkd5eTlEM3VCYWYrUExXRmFZUzZKUFNOQzRBd25YbjBna2c4OUZJK0dFVkFCam83dGFxVzZDdFZDd29yVkZUdEdWQ1J6T289Ojo5bE5JUDFOTFU2YndSV3ZwWVZlOWR3PT0%3D",
+"unit": "Advt 16/26",
+"posted": "2026-11-06",
+"deadline": "2026-11-20",
+"updated": "2026-11-06",
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=UUVpZjBsbHlvL0FRVk5MYnJKT3dQQ1k5VDl1TGhqRHl4cU5SWkd5eTlEM3VCYWYrUExXRmFZUzZKUFNOQzRBd25YbjBna2c4OUZJK0dFVkFCam83dGFxVzZDdFZDd29yVkZUdEdWQ1J6T289Ojo5bE5JUDFOTFU2YndSV3ZwWVZlOWR3PT0%3D"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-11-06\", \"2026-11-20\", null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "NTPC",
+"title": "The 2nd Stage Online Technical Test (CBT) for Diploma Engineer Trainee (Mechanical/Electrical/CI) under Special recruitment drive for ST & OBC-NCL candidates for Backlog Vacancies against Advt. No. NTPC WR-II HQ 01/2023 for candidates shortlisted in 1st Stage Online Aptitude Test (CBT) is scheduled at Raipur on 29.11.2026. Admit card for 2nd Stage Online Technical Test (CBT) shall be made available at careers.ntpc.co.in from 22.11.2026.",
+"url": "https://careers.ntpc.co.in/recruitment/",
+"unit": null,
+"posted": "2026-11-04",
+"deadline": null,
+"updated": "2026-11-04",
+"posts": null,
+"links": [],
+"relevant": true,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-11-04\", null, null, 0]",
+"changed": "2026-11-29"
+},
+{
 "org": "AAI",
 "title": "DIRECT RECRUITMENT OF JUNIOR EXECUTIVES (AIR TRAFFIC CONTROL) IN AIRPORTS AUTHORITY OF INDIA UNDER ADVERTISEMENT No. 02/2025/CHQ",
 "url": "https://www.aai.aero/en/recruitment/release/580603",
@@ -609,6 +1142,66 @@
 "changed": "2026-11-29"
 },
 {
+"org": "NTPC",
+"title": "Result of 1st stage Online Test for the post of Diploma Engineer Trainee under Special recruitment drive for ST OBC-NCL candidates for Backlog Vacancies against Advt. No. NTPC WR-II HQ 01/2023 conducted on 25.10.2026. Details regarding Date & Test City for 2nd Stage Online Test shall be made available shortly",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=V3RramNMQVMrdG1sQWZGemg3Y2k3SDFuZFlvbE0yUmF2ZmpJd0hZL2t5SU1GZVRvcjZrYmlPaTUycUVUdTBCVWJZKzJnRDY3bTZrZWNnYVpHc0tteVFzU1RiN3RER0pLb04vTlgxcTNPUkVtTVJIUmdFTDlSbjduSGRpYUh6REtUY2JEeG5kY2pZbkxXbHdpUEN4NVB4RVo3TkhXWUNDTVBtS1BNNTFRTElLZVQxLzhCWWJmWEJrSU5oQTNYRDN1eTFVWEU0eFVCTnNoV053aHBLdnpQUT09OjpxYVhGN1NEYkdFWW10NWM4NnJoTXFnPT0%3D",
+"unit": null,
+"posted": "2026-10-30",
+"deadline": null,
+"updated": "2026-10-30",
+"posts": null,
+"links": [
+{
+"label": "Result",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=V3RramNMQVMrdG1sQWZGemg3Y2k3SDFuZFlvbE0yUmF2ZmpJd0hZL2t5SU1GZVRvcjZrYmlPaTUycUVUdTBCVWJZKzJnRDY3bTZrZWNnYVpHc0tteVFzU1RiN3RER0pLb04vTlgxcTNPUkVtTVJIUmdFTDlSbjduSGRpYUh6REtUY2JEeG5kY2pZbkxXbHdpUEN4NVB4RVo3TkhXWUNDTVBtS1BNNTFRTElLZVQxLzhCWWJmWEJrSU5oQTNYRDN1eTFVWEU0eFVCTnNoV053aHBLdnpQUT09OjpxYVhGN1NEYkdFWW10NWM4NnJoTXFnPT0%3D"
+}
+],
+"relevant": true,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-10-30\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "NTPC",
+"title": "Result of 1st stage Online Test for the post of ITI Trainee under Special recruitment drive for ST OBC-NCL candidates for Backlog Vacancies against Advt. No. NTPC WR-II HQ 01/2023 conducted on 25.10.2026. Details regarding Date & Test City for Skill Test shall be made available shortly",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=YlpoMlVjZ0owMkVtenMrckVHM1lWaWRKWXVpQW9kZU5lQzZNUUN2TjQ0elZ3OGlUdlN3NlVOaldDSlMyamdIMTJseFN3UGxGck5SZ2tEcXh3SXpvSTBJQzlCQ1ZtSm5NRGtnZFY1MC9jZmgvWklVVHNJNXBNZVdyTjB5UFRXZktaR0JvU012OHJueEIvY0hzQytvUjhFYTM2SkJUdEJFTEIxb0l5RjRIeGdJPTo6QWROZU9UdkQxVHdzTEZ5SkI3MFlOQT09",
+"unit": null,
+"posted": "2026-10-30",
+"deadline": null,
+"updated": "2026-10-30",
+"posts": null,
+"links": [
+{
+"label": "Result",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=YlpoMlVjZ0owMkVtenMrckVHM1lWaWRKWXVpQW9kZU5lQzZNUUN2TjQ0elZ3OGlUdlN3NlVOaldDSlMyamdIMTJseFN3UGxGck5SZ2tEcXh3SXpvSTBJQzlCQ1ZtSm5NRGtnZFY1MC9jZmgvWklVVHNJNXBNZVdyTjB5UFRXZktaR0JvU012OHJueEIvY0hzQytvUjhFYTM2SkJUdEJFTEIxb0l5RjRIeGdJPTo6QWROZU9UdkQxVHdzTEZ5SkI3MFlOQT09"
+}
+],
+"relevant": true,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-10-30\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "NTPC",
+"title": "Advt No. 15/26 - FTE",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=c09lYXJycXhCaEJNRGprSFdqRHErMjR2Y2ZYMTVlVHJYRkh4bXpXTlEva2dFeHhZZHNsU0tXMkNnbkVxeDZMSnN1UVJnSkk0eEFSS0l1Y0kvMzdjNy83bzJUS3NaNkh1Z1NzRHJBYXpxQnM9OjpxamtFRzcrMHIvcGVSS21rL3lIMTFBPT0%3D",
+"unit": "Advt 15/26",
+"posted": "2026-10-30",
+"deadline": "2026-11-16",
+"updated": "2026-10-30",
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=c09lYXJycXhCaEJNRGprSFdqRHErMjR2Y2ZYMTVlVHJYRkh4bXpXTlEva2dFeHhZZHNsU0tXMkNnbkVxeDZMSnN1UVJnSkk0eEFSS0l1Y0kvMzdjNy83bzJUS3NaNkh1Z1NzRHJBYXpxQnM9OjpxamtFRzcrMHIvcGVSS21rL3lIMTFBPT0%3D"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-10-30\", \"2026-11-16\", null, 1]",
+"changed": "2026-11-29"
+},
+{
 "org": "AAI",
 "title": "ENGAGEMENT OF MEDICAL CONSULTANT (NON-SPECIALIST DOCTOR) ON CONTRACT BASIS AT AIRPORTS AUTHORITY OF INDIA, REGIONAL HEAD QUARTERS, SOUTHERN REGION, CHENNAI",
 "url": "https://www.aai.aero/en/recruitment/release/748316",
@@ -632,6 +1225,26 @@
 "relevant": false,
 "first_seen": "2026-11-29",
 "sig": "[\"2026-10-29\", null, null, 2]",
+"changed": "2026-11-29"
+},
+{
+"org": "NTPC",
+"title": "Recruitment of experienced professionals on Fixed Term Basis for Gas Engine based power project at Great Nicobar Island (GNI), Advt.15/26. Online application portal will remain open from 30-10-2026 to 13-11-2026 (till 6 PM). Please keep the required documents ready for upload at the time of application submission. The last date of online application window has been extended till 16-11-2026 (till 6 PM)",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=M0hNNTIwaU42bzl2UzFqbUZlNWVGR3oxc3BBbmoyeXloSkk4S2x5T2lTR2E5UzVoMDRrVmxBU09sWFNETmsyRUVqbERydHIwdXQzeHRUd2ZUcmorMmpIRnNSdkpLNXVkRFZJSmswUEsrS2s9OjoxbnBOcjlzUThnOUNzWnJJdmhxTVVRPT0%3D",
+"unit": "Advt 15/26",
+"posted": "2026-10-29",
+"deadline": "2026-11-16",
+"updated": "2026-10-29",
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=M0hNNTIwaU42bzl2UzFqbUZlNWVGR3oxc3BBbmoyeXloSkk4S2x5T2lTR2E5UzVoMDRrVmxBU09sWFNETmsyRUVqbERydHIwdXQzeHRUd2ZUcmorMmpIRnNSdkpLNXVkRFZJSmswUEsrS2s9OjoxbnBOcjlzUThnOUNzWnJJdmhxTVVRPT0%3D"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-10-29\", \"2026-11-16\", null, 1]",
 "changed": "2026-11-29"
 },
 {
@@ -674,6 +1287,26 @@
 "updates": [],
 "first_seen": "2026-11-29",
 "sig": "[\"2026-10-24\", null, [], 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "ONGC",
+"title": "Opportunity for a 12 / 18 months CA/CMA Industrial Training in ONGC",
+"url": "https://ongcindia.com/documents/77751/2660534/Advertisement26-CACMA_IndustrialTrainee.pdf/43144617-01e6-d2ff-d5ce-6c88deffb436",
+"unit": null,
+"posted": "2026-10-23",
+"deadline": null,
+"updated": "2026-10-23",
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://ongcindia.com/documents/77751/2660534/Advertisement26-CACMA_IndustrialTrainee.pdf/43144617-01e6-d2ff-d5ce-6c88deffb436"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-10-23\", null, null, 1]",
 "changed": "2026-11-29"
 },
 {
@@ -749,6 +1382,26 @@
 "changed": "2026-11-29"
 },
 {
+"org": "NTPC",
+"title": "The Computer Based Test (CBT) for the post of Assistant Officer (Corporate Communication) against Advt. 12/26 is scheduled on 01.11.2026. Link to download admit card is shared below. Candidates are advised to appear for the CBT only if they fully meet the prescribed eligibility criteria and other conditions stipulated in the advertisement.",
+"url": "https://ibtexamination.com/secuAdmitcard/AdmitCard04_NTPC",
+"unit": null,
+"posted": "2026-10-21",
+"deadline": null,
+"updated": "2026-10-21",
+"posts": null,
+"links": [
+{
+"label": "Download Admit Card",
+"url": "https://ibtexamination.com/secuAdmitcard/AdmitCard04_NTPC"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-10-21\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
 "org": "ISRO",
 "title": "ADVT NO. SDSC SHAR/RMT/03/2026 Dated 19.10.2026 Recruitment to the post of Technical Assistant, Scientific Assistant, Library Assistant ‘A’, Nurse ‘B’, Technician ‘B’/Draughtsman ‘B’, Fireman ‘A’, LVD ‘A’ & HVD ‘A’, Multi-Tasking Staff in SDSC SHAR.",
 "url": "https://www.isro.gov.in/SDSCRecruitment26.html",
@@ -767,6 +1420,70 @@
 "updates": [],
 "first_seen": "2026-11-29",
 "sig": "[\"2026-10-19\", null, [], 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "ONGC",
+"title": "Advertisement for the posts of Associate & Junior Consultants at Well Services, ONGC Assam Asset",
+"url": "https://ongcindia.com/documents/77751/2660534/AdvetisementFormat_ONGCPortals2026.pdf/019de7df-e026-b81e-a130-ba0653abe9e1",
+"unit": null,
+"posted": "2026-10-16",
+"deadline": null,
+"updated": "2026-10-16",
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://ongcindia.com/documents/77751/2660534/AdvetisementFormat_ONGCPortals2026.pdf/019de7df-e026-b81e-a130-ba0653abe9e1"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-10-16\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "NTPC",
+"title": "Special Recruitment Drive for OBC Candidates against Advt.14/26. Online application portal will remain open from 16.10.2026 to 30.10.2026 (till 6 PM) Please keep all the required documents ready for upload at the time of application submission",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=dVR2Lzl0ek9xdE9UVnJzekxac05nbGdsYndjL3U3Sy9EQW01TUlzdFBhVVI0c2hhUFdsRmlnRHhLUmtwRTdJTDE4bFpZYjI4Z2g1R2V2TkNjTFByZjdUdnZTZEZEcEU5RXpxTDA1d0F6QVk9OjpVbngzM1p0Tm5LWXh4VkNxVVplQWZ3PT0%3D",
+"unit": "Advt 14/26",
+"posted": "2026-10-15",
+"deadline": "2026-10-30",
+"updated": "2026-10-15",
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=dVR2Lzl0ek9xdE9UVnJzekxac05nbGdsYndjL3U3Sy9EQW01TUlzdFBhVVI0c2hhUFdsRmlnRHhLUmtwRTdJTDE4bFpZYjI4Z2g1R2V2TkNjTFByZjdUdnZTZEZEcEU5RXpxTDA1d0F6QVk9OjpVbngzM1p0Tm5LWXh4VkNxVVplQWZ3PT0%3D"
+},
+{
+"label": "Advertisement",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=S1NoSDUwL2dkS2IvbkZPSHNFTW51ZTYxSHRxQTF5UWVkTE0vWTE0WnpjczhGVCszTWc2RWZCK1BZRkU4WHkwbFhMREtudUN3Q1JlSWpvSk1MdUlyTkdTeVo3Y1dIdXNoSVRoZGNJVVVSTytzVW9nN1VDbUdnd0p3WWVlRVZlUG46Ok9ERUk2elZQdXpNMmFuakNVenlnUVE9PQ%3D%3D"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-10-15\", \"2026-10-30\", null, 2]",
+"changed": "2026-11-29"
+},
+{
+"org": "NTPC",
+"title": "The Computer Based Test (CBT) for Candidates Shortlisted against posts notified vide Advt. No. NTPC WR-II HQ 01/2023 is scheduled on 25.10.2026. Link to download Admit Card is given below. Please check ensure your eligibility w.r.t. the advertised requirement before appearing for the Test",
+"url": "https://ntpc.onlineregistrationforms.com",
+"unit": null,
+"posted": "2026-10-15",
+"deadline": null,
+"updated": "2026-10-15",
+"posts": null,
+"links": [
+{
+"label": "Admit card Download Link",
+"url": "https://ntpc.onlineregistrationforms.com"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-10-15\", null, null, 1]",
 "changed": "2026-11-29"
 },
 {
@@ -808,6 +1525,26 @@
 "relevant": true,
 "first_seen": "2026-11-29",
 "sig": "[\"2026-10-14\", null, null, 5]",
+"changed": "2026-11-29"
+},
+{
+"org": "NTPC",
+"title": "The Computer Based Test (CBT) for the post of Assistant Officer (Corporate Communication) against Advt. No. 12/26 is tentatively scheduled to be held on 1st November, 2026. The indicative syllabus is available here. Candidates are advised to appear for the CBT only if they fully meet the prescribed eligibility criteria and other conditions stipulated in the advertisement.",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=VjRGZTJpR25hZWJNYVdtamc4ZW5CRmpZTWJOeTJlY1JjME1nSm4yNm1sMnRtWmpWQ3FSTnZYTEpna3dGZy9OUk1Oc0cwVFcyaHdXcWROeU1uU1pqbTRUUzNMZVFOMHFydmFZZ0ZsY25BSEo1V0hobnoyVDB1S2k4TWkvRytpWjhYdkRIMjhmaktXK2ZNTUc0OTkzVDdnPT06OmJzeXBtYm0wb1l6bkZrUEIzN2FkdXc9PQ%3D%3D",
+"unit": "Advt 12/26",
+"posted": "2026-10-12",
+"deadline": null,
+"updated": "2026-10-12",
+"posts": null,
+"links": [
+{
+"label": "Indicative Syllabus",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=VjRGZTJpR25hZWJNYVdtamc4ZW5CRmpZTWJOeTJlY1JjME1nSm4yNm1sMnRtWmpWQ3FSTnZYTEpna3dGZy9OUk1Oc0cwVFcyaHdXcWROeU1uU1pqbTRUUzNMZVFOMHFydmFZZ0ZsY25BSEo1V0hobnoyVDB1S2k4TWkvRytpWjhYdkRIMjhmaktXK2ZNTUc0OTkzVDdnPT06OmJzeXBtYm0wb1l6bkZrUEIzN2FkdXc9PQ%3D%3D"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-10-12\", null, null, 1]",
 "changed": "2026-11-29"
 },
 {
@@ -857,6 +1594,30 @@
 "changed": "2026-11-29"
 },
 {
+"org": "NTPC",
+"title": "Link to view Individual Score for the CBT conducted for the post of Assistant Chemist Trainee(ACT) against Advt. 09/26",
+"url": "https://testresult-ntpc.examresponse.in/login.php?logout=success",
+"unit": null,
+"posted": "2026-10-09",
+"deadline": null,
+"updated": "2026-10-09",
+"posts": null,
+"links": [
+{
+"label": "Link for individual Scorecard",
+"url": "https://testresult-ntpc.examresponse.in/login.php?logout=success"
+},
+{
+"label": "Cut off",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=OUdvejFxQXJJWHFab2xJejNnSkN5dW9TS3J0Yk8vK1M2Q0lMejl1SUMxYlhmeHk5dlZSQU9tS3B3SU5TR3FCRG1EUUJwcnNXL2E3eDlnbmt6S2tDZGFzbHZiMTE5aHVWMy9nT1V6ejRsQnRqcGVFR3BXUHRjVWRuR0RzbW1HLytoWlhaQ1FVcndpTFhWZkJMR1E0ekhnPT06Onh4bjJBTTVTZ1l4dUx3SWJjMFFuL3c9PQ%3D%3D"
+}
+],
+"relevant": true,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-10-09\", null, null, 2]",
+"changed": "2026-11-29"
+},
+{
 "org": "AAI",
 "title": "ENGAGEMENT OF CONSULTANTS FOR CORPORATE COMMUNICATIONS (CC) DIRECTORATE IN AIRPORTS AUTHORITY OF INDIA (AAI) ON CONTRACT BASIS",
 "url": "https://www.aai.aero/en/recruitment/release/751327",
@@ -883,6 +1644,26 @@
 "changed": "2026-11-29"
 },
 {
+"org": "ONGC",
+"title": "Interview call letter for shortlisted candidates for recruitment against Advertisement No. 02/2026 (R&P)",
+"url": "https://ongcindia.com/web/eng/detail?assetEntry=86767062&assetClassPK=86767057",
+"unit": null,
+"posted": "2026-10-07",
+"deadline": null,
+"updated": "2026-10-07",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://ongcindia.com/web/eng/detail?assetEntry=86767062&assetClassPK=86767057"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-10-07\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
 "org": "AAI",
 "title": "Advertisement for Hiring of Quality Manager/Compliance Monitoring Manager on contracts basis at Flight Inspection Unit, AAI",
 "url": "https://www.aai.aero/en/recruitment/release/748307",
@@ -901,6 +1682,26 @@
 "relevant": false,
 "first_seen": "2026-11-29",
 "sig": "[\"2026-10-06\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "NTPC",
+"title": "Interviews for the post of Assistant Chemist Trainee (ACT) against Advt. 09/26 are scheduled from 07.10.2026. Interviews will be conducted online through VC Mode. Details are mailed to shortlisted candidates.",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=MUZ6K013NDMrK2VzbmZnbllqWXZiYVlrY3pxdU1vUExRK0FBeVNITEZ1ZmpVTEphb2R1bjF6SjA5M3hVYWJWbVRTWGlyc2FvSklCcDFzNjRzdW13cHRBa0xKZ245R0hFZ280ZnBKTnlnOU9SQnZvUVJkcDdTby9jaEd1VXRWVHNUTEFuME4wZHBta3MxZTlqZ1RBekNBPT06OlppRDh3Mk1lbHZZQkVxZCtpTHR6V3c9PQ%3D%3D",
+"unit": null,
+"posted": "2026-10-01",
+"deadline": null,
+"updated": "2026-10-01",
+"posts": null,
+"links": [
+{
+"label": "Interview Schedule",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=MUZ6K013NDMrK2VzbmZnbllqWXZiYVlrY3pxdU1vUExRK0FBeVNITEZ1ZmpVTEphb2R1bjF6SjA5M3hVYWJWbVRTWGlyc2FvSklCcDFzNjRzdW13cHRBa0xKZ245R0hFZ280ZnBKTnlnOU9SQnZvUVJkcDdTby9jaEd1VXRWVHNUTEFuME4wZHBta3MxZTlqZ1RBekNBPT06OlppRDh3Mk1lbHZZQkVxZCtpTHR6V3c9PQ%3D%3D"
+}
+],
+"relevant": true,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-10-01\", null, null, 1]",
 "changed": "2026-11-29"
 },
 {
@@ -948,6 +1749,58 @@
 "changed": "2026-11-29"
 },
 {
+"org": "NTPC",
+"title": "Special Recruitment Drive for SC/ST Candidates, Advt.13/26. Online application portal will remain open from 29-09-2026 to 13-10-2026. Please keep all the required documents ready for upload at the time of application submission.",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=RHpvLzFXNlpnc3YxNUxpSER1MlhsanFGNTV5N0JiUklwa0VCU0JOcVJ1ZFlUSHVyU1JFbVRiRXFxNnNBUzVpL29JeWQyNjZXQWVVUStrcVJESFcwd0tpRXFXeFlGVTZxUUJyTGVuM0Y1L3M9OjpDMnlFNUFES3lSTlRSWDZ5ZWJ6V0dBPT0%3D",
+"unit": "Advt 13/26",
+"posted": "2026-09-28",
+"deadline": "2026-10-13",
+"updated": "2026-09-28",
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=RHpvLzFXNlpnc3YxNUxpSER1MlhsanFGNTV5N0JiUklwa0VCU0JOcVJ1ZFlUSHVyU1JFbVRiRXFxNnNBUzVpL29JeWQyNjZXQWVVUStrcVJESFcwd0tpRXFXeFlGVTZxUUJyTGVuM0Y1L3M9OjpDMnlFNUFES3lSTlRSWDZ5ZWJ6V0dBPT0%3D"
+},
+{
+"label": "Short Ad - English",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=cVNaRlpZeElOMW1jRW45TmVvWStOdE1Ba09TZjV4WlRWcEw1Vk5KY0dMRlBka0UvcFQ1QTVIYVA1TzJiUm1ZK1dGMk0yN1VPTDlqcU1NWGNGdUtoUnF0QS9ZZnhub0luZlBXV3ZESDFhQVVxbEJaMGZKeUEzeUhTK0ZPdG5tZlA6OkFrcnlyRVhRRzh1TGlxRVNyZllSOXc9PQ%3D%3D"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-09-28\", \"2026-10-13\", null, 2]",
+"changed": "2026-11-29"
+},
+{
+"org": "NTPC",
+"title": "The Computer Based Test (CBT) for Candidates Shortlisted against posts notified vide Advt. No. NTPC WR-II HQ 01/2023 is scheduled on 25.10.2026. Important Information, Provisional List of Shortlisted Candidates Indicative Syllabus is attached herewith. In case of any query, please E-mail to ntpcwr2rect(at)gmail.com or Call to 0771-2515217 (Monday to Friday, 09 30 AM to 06 00 PM).",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=a0JLVzBaYzNYejFvL3dQa1BabTlXMnpVUklyYkd3QnY2RWJyTkpkODl2WWtjTXJYSmgvdEFUQzdhenE4cDVSOGJLRFlndmw1MVF2OVJ1a202T3ZvMHlPMkxpbkVvVkJ2cmFRUkszaTJmVGRqdG1oZ3B3R0tRNFJkOURvVEhNSnJRT21SendwSUdhc1liWmpSVmNhdVZ3PT06OlVubytrMGo1OFYyYTF0dHNNOTdvd0E9PQ%3D%3D",
+"unit": null,
+"posted": "2026-09-28",
+"deadline": null,
+"updated": "2026-09-28",
+"posts": null,
+"links": [
+{
+"label": "Important Information",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=a0JLVzBaYzNYejFvL3dQa1BabTlXMnpVUklyYkd3QnY2RWJyTkpkODl2WWtjTXJYSmgvdEFUQzdhenE4cDVSOGJLRFlndmw1MVF2OVJ1a202T3ZvMHlPMkxpbkVvVkJ2cmFRUkszaTJmVGRqdG1oZ3B3R0tRNFJkOURvVEhNSnJRT21SendwSUdhc1liWmpSVmNhdVZ3PT06OlVubytrMGo1OFYyYTF0dHNNOTdvd0E9PQ%3D%3D"
+},
+{
+"label": "Indicative Syllabus",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=Q0RHYi9hZnBWWllGMDBndXQzTjFRU25VNlcvcitWYnNIUktJRlREMFFKNDRKazFsS2tFS3h3V21taVRXbjFxK2RlR1YyNVdQbG4zem1McHMyb2w4M044TVNhT1c0WHZpT3U2UUh5M1UrSktyU2w0TktUblRqSVdMWW9sTHNnMHRVNWdXSnp5WllwNStYV0pyaFpTQStRPT06OlBCdm1uYWQ4WGg5WnFqdDdRRWxQU2c9PQ%3D%3D"
+},
+{
+"label": "Provisional List of Shortlisted Candidat",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=ZnV6WTJIRFN6SDhOSVlkN1ZPaGtwQXNjditadzQ2M1BXc0swU3JZM051ckNjeU1YaWtQVmRzSTBpakcyY0xKaW5uYWN2OWliWmVLbUlzVTdzekd6T1g3dTRCbDFqQ0ZOK2RiSlFhNjBSSWVSSUZtZU9oNm0ydnNiVDQ5SzVnVzlUR2dDQ2xJdCtuTXdLQ1o1VXI4VWhEVzBLMkptelBjMVpMSVJ1NHovM1RyTm1JOEhsTTA2OWlLM0E0dUp6cXloOjp3bnZieWZSTDhPa2I4aUZ6bzNmQ2lBPT0%3D"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-09-28\", null, null, 3]",
+"changed": "2026-11-29"
+},
+{
 "org": "ISRO",
 "title": "Advt. No. LPSC/03/2026 dated 26.09.2026 - Recruitment to the post of Scientist / Engineer 'SC'",
 "url": "https://www.isro.gov.in/LPSCRecruitment14.html",
@@ -966,6 +1819,90 @@
 "updates": [],
 "first_seen": "2026-11-29",
 "sig": "[\"2026-09-26\", null, [], 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "NTPC",
+"title": "Result for the post of GDMO against Advt. No- 04/26",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=d1VWZFNKcDRxWGJTcVFWcUVKRFhrYUxvSWdTSCtkVlJvcWFCWkVjWlB1UU5NV0dyNmNjUnEyU3lpeGNqc3ZxRmNyekhlblZLVGY3R0w5eGtMTW5nVmdLTko4MlZQeGVBRFhscGtIMXYxV3JpTk9zVUhRWG44SStWRTlwMmxqMzNFYnZYalI1QjlZYWJBVTR5OGtrVDJnPT06OmJLZis4d2YweGw1bFAxa2tyZVB4Tnc9PQ%3D%3D",
+"unit": null,
+"posted": "2026-09-22",
+"deadline": null,
+"updated": "2026-09-22",
+"posts": null,
+"links": [
+{
+"label": "Result",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=d1VWZFNKcDRxWGJTcVFWcUVKRFhrYUxvSWdTSCtkVlJvcWFCWkVjWlB1UU5NV0dyNmNjUnEyU3lpeGNqc3ZxRmNyekhlblZLVGY3R0w5eGtMTW5nVmdLTko4MlZQeGVBRFhscGtIMXYxV3JpTk9zVUhRWG44SStWRTlwMmxqMzNFYnZYalI1QjlZYWJBVTR5OGtrVDJnPT06OmJLZis4d2YweGw1bFAxa2tyZVB4Tnc9PQ%3D%3D"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-09-22\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "NTPC",
+"title": "Result for experienced professionals on fixed term basis - Ad. 08/26",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=ZDFWSlo4YUZCNE9uUzR4c2lGTkxvL0tPNXVNUWprMXhaZ1pDNEhteE5hMWRDTnlFUzhwTnUweGF5b1ZacWNOa1ZwMzZ0eExSK01LNHF0UWJLSkhYVVpXZVkralF1N3J5ODFUb2VvSFI2anl5TkRsb1RIemVxdjVYMmptanRSNm86OnZhVUFqaXJFU1ZWM2dzdGhQcElmd0E9PQ%3D%3D",
+"unit": null,
+"posted": "2026-09-18",
+"deadline": null,
+"updated": "2026-09-18",
+"posts": null,
+"links": [
+{
+"label": "Result",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=ZDFWSlo4YUZCNE9uUzR4c2lGTkxvL0tPNXVNUWprMXhaZ1pDNEhteE5hMWRDTnlFUzhwTnUweGF5b1ZacWNOa1ZwMzZ0eExSK01LNHF0UWJLSkhYVVpXZVkralF1N3J5ODFUb2VvSFI2anl5TkRsb1RIemVxdjVYMmptanRSNm86OnZhVUFqaXJFU1ZWM2dzdGhQcElmd0E9PQ%3D%3D"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-09-18\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "NTPC",
+"title": "Recruitment of Assistant Officer (Corporate Communication), Advt.12/26. Online application portal will remain open from 21.09.2026 to 05.10.2026. Please keep all the required documents ready for upload at the time of application submission.",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=MGlYRFlJY2lPUUEwRnpTVktqRk1TeWN6QjZBV1pzNEduYTBPSnVzLzV3NFhDM3VBdDBCWWhUQlo3Zlp2VUlQRllaRmlXTzhvT2tmMUhRVGd6aE81cFZVd1N6VDNnc2o1eFllcllVTGFFUlU9OjpQeHd0bjJTZjVjOHM2Qm0yU0lCWnpRPT0%3D",
+"unit": "Advt 12/26",
+"posted": "2026-09-18",
+"deadline": "2026-10-05",
+"updated": "2026-09-18",
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=MGlYRFlJY2lPUUEwRnpTVktqRk1TeWN6QjZBV1pzNEduYTBPSnVzLzV3NFhDM3VBdDBCWWhUQlo3Zlp2VUlQRllaRmlXTzhvT2tmMUhRVGd6aE81cFZVd1N6VDNnc2o1eFllcllVTGFFUlU9OjpQeHd0bjJTZjVjOHM2Qm0yU0lCWnpRPT0%3D"
+},
+{
+"label": "Short Ad - English",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=NVRHcXUreGg3clR3T1B3aktEUlRvMzJQZGpBeHM5dEk1UEN5SnJza0M3dWNCQlJvUS9oYm1KZ0g2NVNIWW9LYmtnMjVla2MrK0JhMEtrUDJlNHFtUmIyb0tNdU8rS3V4RlE4SmZHWWVCMGZFT09rZ1piRHpmU3AvaVk0Y090QjQyNDdhTXZPclB0UlpiV21BbitINzJnPT06OmRVZDJ3bGNWcE9tUGJlbXU2SGZReUE9PQ%3D%3D"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-09-18\", \"2026-10-05\", null, 2]",
+"changed": "2026-11-29"
+},
+{
+"org": "NTPC",
+"title": "Advt No. Kudgi/02/2026 - Open",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=VGNwNEpPQVZLZ3FtSENoN0xoeUYxVCthNjVkYjV2WFpsRlhydFpNRnlpUFlwRGthRFpZZldIV3FoV3Q4M0xvZ1h5V0RKVjBuc2hrZTdUamhxVWRWVzlnNy9HMkJmVXJzb0NqVjd0bkNzUkw1dlN0NzYzZG5DaTM0V1lEMTN0emc6Old2bDd0S0FVQWxRdEV5M1Z1OTZDelE9PQ%3D%3D",
+"unit": null,
+"posted": "2026-09-18",
+"deadline": "2026-10-03",
+"updated": "2026-09-18",
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=VGNwNEpPQVZLZ3FtSENoN0xoeUYxVCthNjVkYjV2WFpsRlhydFpNRnlpUFlwRGthRFpZZldIV3FoV3Q4M0xvZ1h5V0RKVjBuc2hrZTdUamhxVWRWVzlnNy9HMkJmVXJzb0NqVjd0bkNzUkw1dlN0NzYzZG5DaTM0V1lEMTN0emc6Old2bDd0S0FVQWxRdEV5M1Z1OTZDelE9PQ%3D%3D"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-09-18\", \"2026-10-03\", null, 1]",
 "changed": "2026-11-29"
 },
 {
@@ -1032,10 +1969,50 @@
 "url": "https://www.isro.gov.in/SACRecruitment21.html"
 }
 ],
-"relevant": false,
+"relevant": true,
 "updates": [],
 "first_seen": "2026-11-29",
 "sig": "[\"2026-09-10\", null, [], 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "NTPC",
+"title": "Special Recruitment Drive to fill-up ST backlog vacancy in Diploma Engineer(Control and Instrumentation) discipline at NTPC Kudgi Date of application 18.09.2026 to 03.10.2026",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=Z3BJNXdUZUlRQU5qc2ZEM2RCbDlyejVwdW5NQ0l2Nm9TMnI1STFxSU5kQUVUMlhmQXd3NEY3OUxzUmYrUkIxN1gyMGpBdUcwZGp4dWo4aS93WHBtQmlsRDNVL2dyNXBqaFFEMmFlVzlza3lYY1YyMXVZY3k2bStqaEIwRHdSYWo6OnJWMjhlM3FhWjVTT2pYM05PelBHN2c9PQ%3D%3D",
+"unit": null,
+"posted": "2026-09-10",
+"deadline": "2026-10-03",
+"updated": "2026-09-10",
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=Z3BJNXdUZUlRQU5qc2ZEM2RCbDlyejVwdW5NQ0l2Nm9TMnI1STFxSU5kQUVUMlhmQXd3NEY3OUxzUmYrUkIxN1gyMGpBdUcwZGp4dWo4aS93WHBtQmlsRDNVL2dyNXBqaFFEMmFlVzlza3lYY1YyMXVZY3k2bStqaEIwRHdSYWo6OnJWMjhlM3FhWjVTT2pYM05PelBHN2c9PQ%3D%3D"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-09-10\", \"2026-10-03\", null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "ONGC",
+"title": "Notification for the post of Director (Technology & Field Services), ONGC",
+"url": "https://ongcindia.com/documents/77751/2660534/director-tfs090926.pdf/33985762-7e94-2b62-3817-71945c7b9bb9",
+"unit": null,
+"posted": "2026-09-10",
+"deadline": null,
+"updated": "2026-09-10",
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://ongcindia.com/documents/77751/2660534/director-tfs090926.pdf/33985762-7e94-2b62-3817-71945c7b9bb9"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-09-10\", null, null, 1]",
 "changed": "2026-11-29"
 },
 {
@@ -1060,6 +2037,110 @@
 "changed": "2026-11-29"
 },
 {
+"org": "NTPC",
+"title": "Link for downloading Admit cards for Special Recruitment Drive for Land Oustees of NTPC Kudgi for Artisan Trainees Post (Advt. No. Kudgi/01/2026)",
+"url": "https://jobapply.in/NTPC2026KudgiADMIT/NTPC2026KudgiADMIT.aspx",
+"unit": null,
+"posted": "2026-09-07",
+"deadline": null,
+"updated": "2026-09-07",
+"posts": null,
+"links": [
+{
+"label": "Download Admit Cards here.",
+"url": "https://jobapply.in/NTPC2026KudgiADMIT/NTPC2026KudgiADMIT.aspx"
+}
+],
+"relevant": true,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-09-07\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "NTPC",
+"title": "Individual Scorecard and Cut-off Score of Computer Based Test (CBT) conducted for the post of Assistant Executive (Operation) on fixed term basis against Advt. 05/26",
+"url": "https://jobapply.in/ntpc2026juneAdmitCard/NTPC2026JuneResult.aspx",
+"unit": null,
+"posted": "2026-09-02",
+"deadline": null,
+"updated": "2026-09-02",
+"posts": null,
+"links": [
+{
+"label": "Link to check score",
+"url": "https://jobapply.in/ntpc2026juneAdmitCard/NTPC2026JuneResult.aspx"
+},
+{
+"label": "Cut-off",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=UTVFdnB6Y3lMZk9lQkc5TEs4dnp2S091VSt4VXZUQzU0cGhjQWFuZXZSVHZCTFhuVGsxVExYcy9ZbzJRaUlPT2IrQXpTRlczUWdKVGZ0a0h4VXJ3NjVvRXExRW44OVA5YVBZTCtUVWxCRGV1SGFrRXl2NVJ4dWRkQWFRMW1jek06OmtIOGxsT3V3M2E4b2lBQytSVW54MXc9PQ%3D%3D"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-09-02\", null, null, 2]",
+"changed": "2026-11-29"
+},
+{
+"org": "NTPC",
+"title": "Result for the post of Assistant Executive (Operation) on fixed term basis - Ad. 05/26",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=TTYxWDBHaDdTTWpZdDRoOHAzZlpQb3JTZnl0TGMwbDlSTm5OS1RaYldXRVJYUDFsdXVaM3dhYzdpTThSaHZKSTROWFN1bmhXK0taa29aWGlWVGU1Zng4S2hMWmgzVytnRXpON0pqQ0hTVmhFeHBxcFZ4OUZWUnJZeWczcGJ5RW86OlNtYWRBSjFTNmIxT01TaHlMY3BDcFE9PQ%3D%3D",
+"unit": null,
+"posted": "2026-09-02",
+"deadline": null,
+"updated": "2026-09-02",
+"posts": null,
+"links": [
+{
+"label": "Result",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=TTYxWDBHaDdTTWpZdDRoOHAzZlpQb3JTZnl0TGMwbDlSTm5OS1RaYldXRVJYUDFsdXVaM3dhYzdpTThSaHZKSTROWFN1bmhXK0taa29aWGlWVGU1Zng4S2hMWmgzVytnRXpON0pqQ0hTVmhFeHBxcFZ4OUZWUnJZeWczcGJ5RW86OlNtYWRBSjFTNmIxT01TaHlMY3BDcFE9PQ%3D%3D"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-09-02\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "NTPC",
+"title": "Result for the post of Assistant Officer (Environment Management) - Ad. 06A/26",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=cFdYSEs0NEUyc0dDTy9reVBrRHRZNURUQUZZelJmREpqUTZZV0syeEZnK1dyM1NWeTNBU2ZNczVkemFnQ0lENUxmWXNuclQrcHpObVpubDlNZGdSemdLYU8waDdEdGl6UHpqU292N3liWjk2N2RHV3JsMTB5WUZnMGVRL3RKdEY6OnBHOGQyVEJxMUIzNng0OWxRR2gxYmc9PQ%3D%3D",
+"unit": null,
+"posted": "2026-09-02",
+"deadline": null,
+"updated": "2026-09-02",
+"posts": null,
+"links": [
+{
+"label": "Result",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=cFdYSEs0NEUyc0dDTy9reVBrRHRZNURUQUZZelJmREpqUTZZV0syeEZnK1dyM1NWeTNBU2ZNczVkemFnQ0lENUxmWXNuclQrcHpObVpubDlNZGdSemdLYU8waDdEdGl6UHpqU292N3liWjk2N2RHV3JsMTB5WUZnMGVRL3RKdEY6OnBHOGQyVEJxMUIzNng0OWxRR2gxYmc9PQ%3D%3D"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-09-02\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "NTPC",
+"title": "CBT for the post of post of Assistant Chemist Trainee against Advt. 09/26 is planned for 13.09.2026. Link to download Admit card is live now.",
+"url": "https://ibtexamination.com/secuAdmitcard/AdmitCard02_NTPC/index",
+"unit": null,
+"posted": "2026-08-31",
+"deadline": null,
+"updated": "2026-08-31",
+"posts": null,
+"links": [
+{
+"label": "LINK to download Admit Card",
+"url": "https://ibtexamination.com/secuAdmitcard/AdmitCard02_NTPC/index"
+}
+],
+"relevant": true,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-08-31\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
 "org": "ISRO",
 "title": "Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: - Link for raising Objections on Answer Keys",
 "url": "https://www.isro.gov.in/ICRB_Recruitment13.html",
@@ -1081,6 +2162,114 @@
 ],
 "first_seen": "2026-11-29",
 "sig": "[\"2026-08-27\", null, [\"Advt. No. ISRO:ICRB:03(EMC):2026 Dated 27-08-2026 - Date of conduct of Computer Based Test (CBT) is postponed to 29.10.2026 (Thursday)\", \"Advt. No. ISRO:ICRB:03(EMC):2026 Dated 27-08-2026 - Date of conducting CBT - 19th October, 2026\"], 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "NTPC",
+"title": "Result of Interviews for the post of Engineer (Contracts and Materials) against Advt. 06B/26",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=MDBTM3lFdVVEZDNTSjdzUjVBNmpETzlwdjJ5ZmVsaElzZ3ZheTNSRVdlSmgzYU9pczh2UUNnbVdmUEFmcHBoUU56S1crNXgyZGlzeW5oVUtaRDA0Wm5tV0ZOckRVdVNKN29CanBTRjNZektZSDlJQXEzNk82SldqTEFkbGNRQVk6OlJsRnJGMEduK1VRUE1OU1FZb1lEWWc9PQ%3D%3D",
+"unit": null,
+"posted": "2026-08-25",
+"deadline": null,
+"updated": "2026-08-25",
+"posts": null,
+"links": [
+{
+"label": "Result",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=MDBTM3lFdVVEZDNTSjdzUjVBNmpETzlwdjJ5ZmVsaElzZ3ZheTNSRVdlSmgzYU9pczh2UUNnbVdmUEFmcHBoUU56S1crNXgyZGlzeW5oVUtaRDA0Wm5tV0ZOckRVdVNKN29CanBTRjNZektZSDlJQXEzNk82SldqTEFkbGNRQVk6OlJsRnJGMEduK1VRUE1OU1FZb1lEWWc9PQ%3D%3D"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-08-25\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "ONGC",
+"title": "Engagement of Retired Revenue Officials (Surveyor) as Junior Consultant For Land Acquisition/ ROU related jobs on contract basis",
+"url": "https://ongcindia.com/documents/77751/2660534/rou2508256.pdf/06f15d80-5131-121f-2683-4bdca444a1f1",
+"unit": null,
+"posted": "2026-08-25",
+"deadline": null,
+"updated": "2026-08-25",
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://ongcindia.com/documents/77751/2660534/rou2508256.pdf/06f15d80-5131-121f-2683-4bdca444a1f1"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-08-25\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "NTPC",
+"title": "Result of CBT and Interview Schedule for the post of GDMO against Advt. 04/26",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=WG12bnhyWUhKYlR5R0tZeG9YM2tOUWQ0OUlXSU5SbG5FL2hXMXptVDhIWkxWU0VhazBZTXUvQ21wM1NOc3FmVExSeFZaTXVaK1djWk5oQlhTVHJ6bkJVaTNlVE9pOU1JajBGNmcwZGtCaloyZ2U1Q2tEQ0xNSlZlcWF4b2N6U29VR1RmMzkyMElDSFZKc2hPTUpaVFZnPT06Olc5YlBta3ZWZXlkNEJQYVJIU1JUY0E9PQ%3D%3D",
+"unit": null,
+"posted": "2026-08-24",
+"deadline": null,
+"updated": "2026-08-24",
+"posts": null,
+"links": [
+{
+"label": "Interview Schedule",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=WG12bnhyWUhKYlR5R0tZeG9YM2tOUWQ0OUlXSU5SbG5FL2hXMXptVDhIWkxWU0VhazBZTXUvQ21wM1NOc3FmVExSeFZaTXVaK1djWk5oQlhTVHJ6bkJVaTNlVE9pOU1JajBGNmcwZGtCaloyZ2U1Q2tEQ0xNSlZlcWF4b2N6U29VR1RmMzkyMElDSFZKc2hPTUpaVFZnPT06Olc5YlBta3ZWZXlkNEJQYVJIU1JUY0E9PQ%3D%3D"
+},
+{
+"label": "CBT Cut off for Interview",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=THdseVBjY1E1UVdob1BkUTRlUFozYWlsb05kbE9MNkpFYTlUR2lpNkJQaEUxcVlQT3pTU3JHS3FXVXpBWWUycjZyOEx4dUR2VmJsaWJoUi9vZ2kzdlkwNWJpckVZRTF3c21pbFNKSHEyeFBKR3F1SU5FcFdFYkNKaVhaNXBlMTQ6OlZoYzV3RGY0eWxVdzJEVDB6NGl1WGc9PQ%3D%3D"
+},
+{
+"label": "Link for Individual Score",
+"url": "https://result-ntpc.examresponse.in/login.php"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-08-24\", null, null, 3]",
+"changed": "2026-11-29"
+},
+{
+"org": "ONGC",
+"title": "Advertisement for engagement of retired ONGCians as Junior/Associate Consultant for PMIS interns at ONGC Tripura Asset",
+"url": "https://ongcindia.com/documents/77751/2660534/PMIS-interns240826.pdf/11408c04-1918-b963-3eae-300062f62f63",
+"unit": null,
+"posted": "2026-08-24",
+"deadline": null,
+"updated": "2026-08-24",
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://ongcindia.com/documents/77751/2660534/PMIS-interns240826.pdf/11408c04-1918-b963-3eae-300062f62f63"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-08-24\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "ONGC",
+"title": "Call Letter for CBT to be held on 6th September 2026 for Computer Based Test for Recruitment of Geologists and Engineers at E1 Level",
+"url": "https://ongcindia.com/web/eng/detail?assetEntry=85961408&assetClassPK=85961403",
+"unit": null,
+"posted": "2026-08-22",
+"deadline": null,
+"updated": "2026-08-22",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://ongcindia.com/web/eng/detail?assetEntry=85961408&assetClassPK=85961403"
+}
+],
+"relevant": true,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-08-22\", null, null, 1]",
 "changed": "2026-11-29"
 },
 {
@@ -1147,6 +2336,66 @@
 "changed": "2026-11-29"
 },
 {
+"org": "NTPC",
+"title": "Recruitment of Engineering Executive Trainees-2027 through GATE-2027 against Ad-11/26",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=VExzQVl1T29BNXJxTjlsb3VCSUdob1lkbnJnY1QrUi9wMk9xRGUydHdhZ1NqUTJHK3BnOEFKQzlaaHpjaGNnTGFmU09NK0xBVmNvSzNKSHlsRUhyQVgyaEczb0ZraUlRNExhUDNtV1RBdlVsbUJRK09zM1pZWEJhdVZicmtOL0w6OkJ0VXRvT2VLTFArbVhOTVhHS2FJRUE9PQ%3D%3D",
+"unit": null,
+"posted": "2026-08-14",
+"deadline": null,
+"updated": "2026-08-14",
+"posts": null,
+"links": [
+{
+"label": "English Ad",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=VExzQVl1T29BNXJxTjlsb3VCSUdob1lkbnJnY1QrUi9wMk9xRGUydHdhZ1NqUTJHK3BnOEFKQzlaaHpjaGNnTGFmU09NK0xBVmNvSzNKSHlsRUhyQVgyaEczb0ZraUlRNExhUDNtV1RBdlVsbUJRK09zM1pZWEJhdVZicmtOL0w6OkJ0VXRvT2VLTFArbVhOTVhHS2FJRUE9PQ%3D%3D"
+}
+],
+"relevant": true,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-08-14\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "SEBI",
+"title": "SEBI - Recruitment of Security Coordinator on (on Contract basis)",
+"url": "https://www.sebi.gov.in/sebiweb/other/careerdetail.jsp?careerId=445",
+"unit": null,
+"posted": "2026-08-14",
+"deadline": null,
+"updated": "2026-08-14",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.sebi.gov.in/sebiweb/other/careerdetail.jsp?careerId=445"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-08-14\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "ONGC",
+"title": "Walk - in Interview for Retired Revenue Officials on contract basis, at ONGC Cauvery Asset, Karaikal",
+"url": "https://ongcindia.com/documents/77751/2660534/RRO2026.pdf/7b340a07-c030-4ce5-7427-767f6434594a",
+"unit": null,
+"posted": "2026-08-13",
+"deadline": null,
+"updated": "2026-08-13",
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://ongcindia.com/documents/77751/2660534/RRO2026.pdf/7b340a07-c030-4ce5-7427-767f6434594a"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-08-13\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
 "org": "AAI",
 "title": "Notification for Engagement of Medical Consultant (Non-Specialist Doctor) at Airports Authority of India, Regional Head Quarters, Eastern Region, Kolkata",
 "url": "https://www.aai.aero/en/recruitment/release/727419",
@@ -1168,6 +2417,74 @@
 "changed": "2026-11-29"
 },
 {
+"org": "NTPC",
+"title": "Online interviews for the post of Assistant Officer (Environment Management) against Advt.06A/26 will be conducted tentatively on 18.08.2026. List of provisionally shortlisted candidates along with Interview Schedule is available here.",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=UUZ2dDg1cDF4b094dVVQak5Na0w5Q3hST3hiOUlqUnZhYVU4Qk5yczRQNW00VEc4TDlEbm5yVGtab0FFa0tQVWRkR3EycGJMajZiOVlHc3dJaEcrYnJ1QkV3bWFOWFg1R0NVcTVhTlhTcDJhd3VGOWdyNXliWGt2SkRmZ2NjQi9UTUNRaGpZOW1tck1nMEdaZjk0dTh4M1kyVmsvdmx1ZVJlWmpSeStIcU5RPTo6d3pHS2R4NG00enlJMkVrR3lMZ1cwQT09",
+"unit": null,
+"posted": "2026-08-12",
+"deadline": null,
+"updated": "2026-08-12",
+"posts": null,
+"links": [
+{
+"label": "Online Interview Schedule",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=UUZ2dDg1cDF4b094dVVQak5Na0w5Q3hST3hiOUlqUnZhYVU4Qk5yczRQNW00VEc4TDlEbm5yVGtab0FFa0tQVWRkR3EycGJMajZiOVlHc3dJaEcrYnJ1QkV3bWFOWFg1R0NVcTVhTlhTcDJhd3VGOWdyNXliWGt2SkRmZ2NjQi9UTUNRaGpZOW1tck1nMEdaZjk0dTh4M1kyVmsvdmx1ZVJlWmpSeStIcU5RPTo6d3pHS2R4NG00enlJMkVrR3lMZ1cwQT09"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-08-12\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "NTPC",
+"title": "Indicative Syllabus for the post of Assistant Chemist Trainee against Advt. No 09/26. The Computer Based Test is being tentatively scheduled in the month of September 2026.",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=T0kzQ1o2MGtlcFAwWTBpMnhRdWkvbzRjVnNKVjBUSmFnb25HSXg1VjhJVDNvTGdMVTRxYVZtNUJlcTFHZmhZSTRqY0s0aEtvSm9qZ2dCQVpyMFd0a01UMG14NFRWTzBDM3dOOGFkY2l2VCtyVUR0UjIrMmh6SXFRU1pkeGMrRzlmdmpXTkJVR0x3ZkkwbFJDZTFraTdBPT06OkdBbGJQcmJrYkRySm5veFN2VE9QQ3c9PQ%3D%3D",
+"unit": "Advt 09/26",
+"posted": "2026-08-07",
+"deadline": null,
+"updated": "2026-08-07",
+"posts": null,
+"links": [
+{
+"label": "Indicative Syllabus",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=T0kzQ1o2MGtlcFAwWTBpMnhRdWkvbzRjVnNKVjBUSmFnb25HSXg1VjhJVDNvTGdMVTRxYVZtNUJlcTFHZmhZSTRqY0s0aEtvSm9qZ2dCQVpyMFd0a01UMG14NFRWTzBDM3dOOGFkY2l2VCtyVUR0UjIrMmh6SXFRU1pkeGMrRzlmdmpXTkJVR0x3ZkkwbFJDZTFraTdBPT06OkdBbGJQcmJrYkRySm5veFN2VE9QQ3c9PQ%3D%3D"
+}
+],
+"relevant": true,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-08-07\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "NTPC",
+"title": "Recruitment of Deputy Managers in the disciplines of Electrical, Mechanical and CnI, Advt.10/26. Online application portal will remain open from 12.08.2026 to 26.08.2026. Please keep all the required documents ready for upload at the time of application submission.",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=Q29FK0xjOHcvaHd4Y3UzSFFOWVBYNW85TnJsUWJxNlJVTmtCMG41UXlIZzVUc3hzSEkwdFkvK1g0aHpBcldFV0Q0VlpRQlYrZ20rN3paYmoxdzJja3M2MVFYczRXWC9oTjdncldkOVBuU2M9OjpoOE9mTXRJWE4vUjhmemVjclN5UElnPT0%3D",
+"unit": "Advt 10/26",
+"posted": "2026-08-06",
+"deadline": "2026-08-26",
+"updated": "2026-08-06",
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=Q29FK0xjOHcvaHd4Y3UzSFFOWVBYNW85TnJsUWJxNlJVTmtCMG41UXlIZzVUc3hzSEkwdFkvK1g0aHpBcldFV0Q0VlpRQlYrZ20rN3paYmoxdzJja3M2MVFYczRXWC9oTjdncldkOVBuU2M9OjpoOE9mTXRJWE4vUjhmemVjclN5UElnPT0%3D"
+},
+{
+"label": "Short Ad - English",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=MXNvek5JU1NUTUhZL2JJSC9vdytnc1dBSWNtc1ZMUUFnYTEwSkttREMzOEdLTGxXSG45bTNKcXhtOWVuTFRhWlBjUXo1d00rcXMzTTRuNWhwWU5LTFJIWVBpOVJOSStmMmIwZGxlZU9KZU9OZVV6czJMSkFCZTRFbThXaGg1OVk6OlBqZmRtY3NjVW80S0tUWlFGTWRBZkE9PQ%3D%3D"
+},
+{
+"label": "Corrigendum",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=eVBMTzBJRVkwKzNyemdYeXI4NlhxZWUvMmRldkI0dGpmSkw2dDBSQ0gwV0ROdWJQd1VRUXk1YnRiMnE0ZjFVQTdQWmdRVVNmUFNVdDRSaTgrYm90QTA4ZkIzOXV1VUE5cktNNEhrMUdwQS93K2lTaHB4UXY1aDNBNmxxbXc2VDZtTUUzb2pqY0N0c3BvU3grZ2xtcHJ3PT06OkdlcmRxRGErZUhGYzloVlFyTjVLRXc9PQ%3D%3D"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-08-06\", \"2026-08-26\", null, 3]",
+"changed": "2026-11-29"
+},
+{
 "org": "AAI",
 "title": "NOTIFICATION FOR ENGAGEMENT OF MEDICAL CONSULTANT(Non-Specialist Doctor) ON CONTRACTUAL BASIS AT AIRPORTS AUTHORITY OF INDIA NORTH EASTERN REGION GUWAHATI- Advt. No.01/2026/Medical Consultant/NER",
 "url": "https://www.aai.aero/en/recruitment/release/723832",
@@ -1186,6 +2503,46 @@
 "relevant": false,
 "first_seen": "2026-11-29",
 "sig": "[\"2026-08-05\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "NTPC",
+"title": "Online interviews for the post of Engineer (Contracts and Materials) against Advt. 06B/26 will be conducted from 11th to 14th August 2026. List of provisionally shortlisted candidates along with Interview Schedule is available here.",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=QVRta2lYajFqblh5QkRmNmpIUkxuVDZ6UWpoYlRzQ1lPeGpCVDdZbFZ2T0ZUcjNGY3NORVU5d29xSnpQc3BiZWNsWWFyTERrWDRpamJmMmlhSDh3ckNSS3hTNmw0NEVzWjhJNE9PV0xsRDVVazc0dUc2clB5SklSaTNpMEZpeWc2N1RHMDc0Z0thVHcrRkszVGUxQk42Z3F4aS9QMXlkUk9vY0VTYVFjWTg0PTo6SW5LYTk5VkxOekV3RmVGZDNJbU12Zz09",
+"unit": null,
+"posted": "2026-08-05",
+"deadline": null,
+"updated": "2026-08-05",
+"posts": null,
+"links": [
+{
+"label": "Online Interview Schedule",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=QVRta2lYajFqblh5QkRmNmpIUkxuVDZ6UWpoYlRzQ1lPeGpCVDdZbFZ2T0ZUcjNGY3NORVU5d29xSnpQc3BiZWNsWWFyTERrWDRpamJmMmlhSDh3ckNSS3hTNmw0NEVzWjhJNE9PV0xsRDVVazc0dUc2clB5SklSaTNpMEZpeWc2N1RHMDc0Z0thVHcrRkszVGUxQk42Z3F4aS9QMXlkUk9vY0VTYVFjWTg0PTo6SW5LYTk5VkxOekV3RmVGZDNJbU12Zz09"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-08-05\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "ONGC",
+"title": "Engagement of Doctors on fixed term basis- ADVT. NO. 3/2026 (R&P)",
+"url": "https://ongcindia.com/web/eng/detail?assetEntry=85545687&assetClassPK=85545682",
+"unit": null,
+"posted": "2026-08-04",
+"deadline": null,
+"updated": "2026-08-04",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://ongcindia.com/web/eng/detail?assetEntry=85545687&assetClassPK=85545682"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-08-04\", null, null, 1]",
 "changed": "2026-11-29"
 },
 {
@@ -1375,6 +2732,32 @@
 },
 {
 "org": "AAI",
+"title": "AAI ADVERTISEMENT NO. 01/2026/CHQ/CN ENGAGEMENT OF CONSULTANTS FOR CORPORATE COMMUNICATIONS (CC) DIRECTORATE IN AIRPORTS AUTHORITY OF INDIA (AAI) ON CONTRACT BASIS",
+"url": "https://www.aai.aero/en/recruitment/release/721998",
+"unit": "Human Resource",
+"posted": "2026-07-24",
+"deadline": null,
+"updated": "2026-07-24",
+"posts": "3",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/721998",
+"updated": "2026-07-24"
+},
+{
+"label": "Register",
+"url": "https://cdn.digialm.com/EForms/configuredHtml/1258/101548/Index.html",
+"updated": null
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-07-24\", null, null, 2]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
 "title": "AAI ADVERTISEMENT NO. 10/2026/CHQ/CN ENGAGEMENT OF CONSULTANTS (CLINICAL PSYCHOLOGISTS) IN AIRPORTS AUTHORITY OF INDIA (AAI) ON CONTRACT BASIS",
 "url": "https://www.aai.aero/en/recruitment/release/722001",
 "unit": "Human Resource",
@@ -1426,29 +2809,23 @@
 "changed": "2026-11-29"
 },
 {
-"org": "AAI",
-"title": "AAI ADVERTISEMENT NO. 01/2026/CHQ/CN ENGAGEMENT OF CONSULTANTS FOR CORPORATE COMMUNICATIONS (CC) DIRECTORATE IN AIRPORTS AUTHORITY OF INDIA (AAI) ON CONTRACT BASIS",
-"url": "https://www.aai.aero/en/recruitment/release/721998",
-"unit": "Human Resource",
-"posted": "2026-07-24",
+"org": "ONGC",
+"title": "Recruitment of Geologists and Engineers at E1 Level - Advt. No. 2/2026 (R&P)",
+"url": "https://ongcindia.com/web/eng/detail?assetEntry=84777603&assetClassPK=84777498",
+"unit": null,
+"posted": "2026-07-16",
 "deadline": null,
-"updated": "2026-07-24",
-"posts": "3",
+"updated": "2026-07-16",
+"posts": null,
 "links": [
 {
-"label": "Advertisement",
-"url": "https://www.aai.aero/en/recruitment/release/721998",
-"updated": "2026-07-24"
-},
-{
-"label": "Register",
-"url": "https://cdn.digialm.com/EForms/configuredHtml/1258/101548/Index.html",
-"updated": null
+"label": "Details",
+"url": "https://ongcindia.com/web/eng/detail?assetEntry=84777603&assetClassPK=84777498"
 }
 ],
-"relevant": false,
+"relevant": true,
 "first_seen": "2026-11-29",
-"sig": "[\"2026-07-24\", null, null, 2]",
+"sig": "[\"2026-07-16\", null, null, 1]",
 "changed": "2026-11-29"
 },
 {
@@ -1494,6 +2871,46 @@
 "changed": "2026-11-29"
 },
 {
+"org": "ONGC",
+"title": "Addendum to the Notification for the post of Chairman - ONGC, a schedule 'A' CPSE",
+"url": "https://ongcindia.com/documents/77751/2660534/advt-Addendum020726.pdf/ed491cd9-a9ae-55a8-a63f-30aa8f97ecc1",
+"unit": null,
+"posted": "2026-07-02",
+"deadline": null,
+"updated": "2026-07-02",
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://ongcindia.com/documents/77751/2660534/advt-Addendum020726.pdf/ed491cd9-a9ae-55a8-a63f-30aa8f97ecc1"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-07-02\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "ONGC",
+"title": "Notification for the post of Chairman - ONGC, a schedule 'A' CPSE",
+"url": "https://ongcindia.com/documents/77751/2660534/chairman-300626.pdf/4849b774-4795-faab-5060-7f21e4f05331",
+"unit": null,
+"posted": "2026-06-30",
+"deadline": null,
+"updated": "2026-06-30",
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://ongcindia.com/documents/77751/2660534/chairman-300626.pdf/4849b774-4795-faab-5060-7f21e4f05331"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-06-30\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
 "org": "ISRO",
 "title": "Advt No.ISTRAC:02:2026 dated 27.06.2026 - Download Skill Test Admit Card for shortlisted candidates",
 "url": "https://www.isro.gov.in/ISTRACRecruitment4.html",
@@ -1516,6 +2933,26 @@
 ],
 "first_seen": "2026-11-29",
 "sig": "[\"2026-06-27\", null, [\"Advt No.ISTRAC:02:2026 dated 27.06.2026,Date of conducting the Skill Test: 07-16 December 2026.\", \"ADVT NO. ISTRAC:02:2026 dated 27.06.2026: - Revised Answer Key and Post-Objection Response Sheets\", \"Advertisement No. ISTRAC:02:2026 dated 27.06.2026 - The Computer Based Test (CBT) was successfully conducted on 25.09.2026. Candidates may now access their response sheets and can object to the published QP/Answer Key.\"], 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "SEBI",
+"title": "SEBI Recruitment Exercise - Recruitment of Executive Director on Deputation / Contract",
+"url": "https://www.sebi.gov.in/sebiweb/other/careerdetail.jsp?careerId=433",
+"unit": null,
+"posted": "2026-06-26",
+"deadline": null,
+"updated": "2026-06-26",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.sebi.gov.in/sebiweb/other/careerdetail.jsp?careerId=433"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-06-26\", null, null, 1]",
 "changed": "2026-11-29"
 },
 {
@@ -1567,6 +3004,58 @@
 "relevant": false,
 "first_seen": "2026-11-29",
 "sig": "[\"2026-06-19\", null, null, 7]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "ADVERTISEMENT NO. 08/2026/CHQ/CN ENGAGEMENT OF CONSULTANTS IN CSR DIRECTORATE, AIRPORTS AUTHORITY OF INDIA (AAI) ON CONTRACT BASIS",
+"url": "https://www.aai.aero/en/recruitment/release/711270",
+"unit": "Human Resource",
+"posted": "2026-06-12",
+"deadline": null,
+"updated": "2026-06-12",
+"posts": "2",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/711270",
+"updated": "2026-06-12"
+},
+{
+"label": "Register",
+"url": "https://cdn.digialm.com/EForms/configuredHtml/1258/100651/Index.html",
+"updated": null
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-06-12\", null, null, 2]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "ADVERTISEMENT NO. 04/2026/CHQ/CN - ENGAGEMENT OF CONSULTANTS IN PLANNING DIRECTORATE, AIRPORTS AUTHORITY OF INDIA (AAI) ON CONTRACT BASIS",
+"url": "https://www.aai.aero/en/recruitment/release/711267",
+"unit": "Human Resource",
+"posted": "2026-06-12",
+"deadline": null,
+"updated": "2026-06-12",
+"posts": "9",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/711267",
+"updated": "2026-06-12"
+},
+{
+"label": "Register",
+"url": "https://cdn.digialm.com/EForms/configuredHtml/1258/100651/Index.html",
+"updated": null
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-06-12\", null, null, 2]",
 "changed": "2026-11-29"
 },
 {
@@ -1648,55 +3137,23 @@
 "changed": "2026-11-29"
 },
 {
-"org": "AAI",
-"title": "ADVERTISEMENT NO. 08/2026/CHQ/CN ENGAGEMENT OF CONSULTANTS IN CSR DIRECTORATE, AIRPORTS AUTHORITY OF INDIA (AAI) ON CONTRACT BASIS",
-"url": "https://www.aai.aero/en/recruitment/release/711270",
-"unit": "Human Resource",
-"posted": "2026-06-12",
+"org": "ONGC",
+"title": "Advertisement for the post of Junior/Associate Consultants at ONGC Well Services, Ahmedabad Asset",
+"url": "https://ongcindia.com/documents/77751/2659209/Consultants040626.pdf/16a21ea6-f980-6b6d-0c74-015b89b30716",
+"unit": null,
+"posted": "2026-06-04",
 "deadline": null,
-"updated": "2026-06-12",
-"posts": "2",
+"updated": "2026-06-04",
+"posts": null,
 "links": [
 {
 "label": "Advertisement",
-"url": "https://www.aai.aero/en/recruitment/release/711270",
-"updated": "2026-06-12"
-},
-{
-"label": "Register",
-"url": "https://cdn.digialm.com/EForms/configuredHtml/1258/100651/Index.html",
-"updated": null
+"url": "https://ongcindia.com/documents/77751/2659209/Consultants040626.pdf/16a21ea6-f980-6b6d-0c74-015b89b30716"
 }
 ],
 "relevant": false,
 "first_seen": "2026-11-29",
-"sig": "[\"2026-06-12\", null, null, 2]",
-"changed": "2026-11-29"
-},
-{
-"org": "AAI",
-"title": "ADVERTISEMENT NO. 04/2026/CHQ/CN - ENGAGEMENT OF CONSULTANTS IN PLANNING DIRECTORATE, AIRPORTS AUTHORITY OF INDIA (AAI) ON CONTRACT BASIS",
-"url": "https://www.aai.aero/en/recruitment/release/711267",
-"unit": "Human Resource",
-"posted": "2026-06-12",
-"deadline": null,
-"updated": "2026-06-12",
-"posts": "9",
-"links": [
-{
-"label": "Advertisement",
-"url": "https://www.aai.aero/en/recruitment/release/711267",
-"updated": "2026-06-12"
-},
-{
-"label": "Register",
-"url": "https://cdn.digialm.com/EForms/configuredHtml/1258/100651/Index.html",
-"updated": null
-}
-],
-"relevant": false,
-"first_seen": "2026-11-29",
-"sig": "[\"2026-06-12\", null, null, 2]",
+"sig": "[\"2026-06-04\", null, null, 1]",
 "changed": "2026-11-29"
 },
 {
@@ -1751,6 +3208,26 @@
 "changed": "2026-11-29"
 },
 {
+"org": "ONGC",
+"title": "Advertisement for engagement of Mentors for PMIS Interns for 2026–27 Session at Assam Asset",
+"url": "https://ongcindia.com/documents/77751/2660534/PMISMentorsRound3_2026-2027.pdf/aa14ed3a-ea64-a221-8aab-7f42966e913c",
+"unit": null,
+"posted": "2026-05-27",
+"deadline": null,
+"updated": "2026-05-27",
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://ongcindia.com/documents/77751/2660534/PMISMentorsRound3_2026-2027.pdf/aa14ed3a-ea64-a221-8aab-7f42966e913c"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-05-27\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
 "org": "AAI",
 "title": "Advertisement No. 09/2026/CHQ/AD Engagement of an Advisor in Airports Authority of India in CAP Directorate on Contract basis",
 "url": "https://www.aai.aero/en/recruitment/release/705923",
@@ -1769,6 +3246,26 @@
 "relevant": false,
 "first_seen": "2026-11-29",
 "sig": "[\"2026-05-26\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "ONGC",
+"title": "Empanelment of retired officers as Inquiry Officers for conducting Departmental Inquiries against delinquent officials",
+"url": "https://ongcindia.com/documents/77751/2660534/retrired-officers190526.pdf/57110574-930f-4fc7-7356-910c8f243006",
+"unit": null,
+"posted": "2026-05-19",
+"deadline": null,
+"updated": "2026-05-19",
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://ongcindia.com/documents/77751/2660534/retrired-officers190526.pdf/57110574-930f-4fc7-7356-910c8f243006"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-05-19\", null, null, 1]",
 "changed": "2026-11-29"
 },
 {
@@ -1793,6 +3290,46 @@
 "changed": "2026-11-29"
 },
 {
+"org": "ONGC",
+"title": "Advertisement for the post of Associate Consultant at ONGC Jorhat on contract basis",
+"url": "https://ongcindia.com/documents/77751/2660534/DetailedAdvertisementPMIS_3JorhatAssam.pdf/413e301c-04a4-f031-fd8b-4bee6982cf7d",
+"unit": null,
+"posted": "2026-05-14",
+"deadline": null,
+"updated": "2026-05-14",
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://ongcindia.com/documents/77751/2660534/DetailedAdvertisementPMIS_3JorhatAssam.pdf/413e301c-04a4-f031-fd8b-4bee6982cf7d"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-05-14\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "ONGC",
+"title": "Call for applications for the 5 vacant positions in various projects of ONGC Energy Centre",
+"url": "https://ongcindia.com/documents/77751/2660534/AdvtUranium-Projects2026.pdf/c782163c-c724-ecba-3104-106095572a29",
+"unit": null,
+"posted": "2026-05-04",
+"deadline": null,
+"updated": "2026-05-04",
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://ongcindia.com/documents/77751/2660534/AdvtUranium-Projects2026.pdf/c782163c-c724-ecba-3104-106095572a29"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-05-04\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
 "org": "AAI",
 "title": "RECRUITMENT NOTIFICATION No. 2/2026: FOR THE HIRING OF ILHBS SCREENERS (FRESHER) ON FIXED TERM CONTRACT BASIS",
 "url": "https://www.aai.aero/en/recruitment/release/695618",
@@ -1814,6 +3351,66 @@
 "changed": "2026-11-29"
 },
 {
+"org": "SEBI",
+"title": "Recruitment of Officer Grade A (Assistant Manager) 2025 - Call Letter for Interview",
+"url": "https://www.sebi.gov.in/sebiweb/other/careerdetail.jsp?careerId=422",
+"unit": null,
+"posted": "2026-04-17",
+"deadline": null,
+"updated": "2026-04-17",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.sebi.gov.in/sebiweb/other/careerdetail.jsp?careerId=422"
+}
+],
+"relevant": true,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-04-17\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "ONGC",
+"title": "Advertisement for engaging Associate Consultant for LAQ/RoU on contract basis",
+"url": "https://ongcindia.com/documents/77751/2660534/laq150426.pdf/62fba0ac-3610-d892-e07e-e7b4b8a33c57",
+"unit": null,
+"posted": "2026-04-15",
+"deadline": null,
+"updated": "2026-04-15",
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://ongcindia.com/documents/77751/2660534/laq150426.pdf/62fba0ac-3610-d892-e07e-e7b4b8a33c57"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-04-15\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "SEBI",
+"title": "Application for the post of Part-Time Counsellor (on contract basis)",
+"url": "https://www.sebi.gov.in/sebiweb/other/careerdetail.jsp?careerId=419",
+"unit": null,
+"posted": "2026-04-10",
+"deadline": null,
+"updated": "2026-04-10",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.sebi.gov.in/sebiweb/other/careerdetail.jsp?careerId=419"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-04-10\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
 "org": "AAI",
 "title": "Advt. No. 05/2026/CHQ/AD - Engagement of Advisor in Airports Authority of India in JVC Directorate at CHQ, on Contract basis",
 "url": "https://www.aai.aero/en/recruitment/release/691982",
@@ -1832,6 +3429,26 @@
 "relevant": false,
 "first_seen": "2026-11-29",
 "sig": "[\"2026-04-08\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "ONGC",
+"title": "Notification of corrigendum regarding the hiring of Associate Consultants at Hazira Plant",
+"url": "https://ongcindia.com/documents/77751/2660534/Corrigendum_HaziraPlant_06042026.pdf/7a331138-2d30-cd38-a4c2-07e20b8d70c3",
+"unit": null,
+"posted": "2026-04-06",
+"deadline": null,
+"updated": "2026-04-06",
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://ongcindia.com/documents/77751/2660534/Corrigendum_HaziraPlant_06042026.pdf/7a331138-2d30-cd38-a4c2-07e20b8d70c3"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-04-06\", null, null, 1]",
 "changed": "2026-11-29"
 },
 {
@@ -1902,6 +3519,46 @@
 "changed": "2026-11-29"
 },
 {
+"org": "ONGC",
+"title": "Hiring of Fixed Term Employees as Head (Catering), Head (Housekeeping), Head (Concierge & Overall Experience), Head (Horticulture) and Head (Training & Diving) at Advanced Training Institute (ATI), Goa - Advt. No. 1/2026 (R&P)",
+"url": "https://ongcindia.com/web/eng/detail?assetEntry=81250002&assetClassPK=81249797",
+"unit": null,
+"posted": "2026-03-03",
+"deadline": null,
+"updated": "2026-03-03",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://ongcindia.com/web/eng/detail?assetEntry=81250002&assetClassPK=81249797"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-03-03\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "ONGC",
+"title": "Advertisement for the hiring of Associate Consultants at Hazira Plant",
+"url": "https://ongcindia.com/documents/77751/2660534/Hazira240226.pdf/3c8edbe3-c3b1-57cd-7ae2-05055d1ab579",
+"unit": null,
+"posted": "2026-02-24",
+"deadline": null,
+"updated": "2026-02-24",
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://ongcindia.com/documents/77751/2660534/Hazira240226.pdf/3c8edbe3-c3b1-57cd-7ae2-05055d1ab579"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-02-24\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
 "org": "AAI",
 "title": "NOTIFICATION FOR ENGAGEMENT OF MEDICAL CONSULTANT (NON-SPECIALIST DOCTOR) ON CONTRACTUAL BASIS AT AIRPORTS AUTHORITY OF INDIA, INA MEDICAL CENTRE, NEW DELHI-Advertisement No. 02/2026/CHQ",
 "url": "https://www.aai.aero/en/recruitment/release/677838",
@@ -1944,6 +3601,66 @@
 "changed": "2026-11-29"
 },
 {
+"org": "SEBI",
+"title": "Recruitment of Officer Grade A (Assistant Manager) 2025 - General Stream, Legal Stream, Information Technology Stream,Research Stream,Official Language Stream,Engineering Electrical Stream and Engineering Civil Stream - Information Handout for Phase II and Scribe Declaration forms",
+"url": "https://www.sebi.gov.in/sebiweb/other/careerdetail.jsp?careerId=413",
+"unit": null,
+"posted": "2026-02-12",
+"deadline": null,
+"updated": "2026-02-12",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.sebi.gov.in/sebiweb/other/careerdetail.jsp?careerId=413"
+}
+],
+"relevant": true,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-02-12\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "SEBI",
+"title": "Recruitment of Officer Grade A (Assistant Manager) 2025 - General Stream, Legal Stream, Information Technology Stream, Research Stream, Official Language Stream, Engineering (Electrical) Stream and Engineering (Civil) Stream - Call Letter for Phase II",
+"url": "https://www.sebi.gov.in/sebiweb/other/careerdetail.jsp?careerId=415",
+"unit": null,
+"posted": "2026-02-12",
+"deadline": null,
+"updated": "2026-02-12",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.sebi.gov.in/sebiweb/other/careerdetail.jsp?careerId=415"
+}
+],
+"relevant": true,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-02-12\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "ONGC",
+"title": "Engagement of Associate Consultant/Junior Consultant for LAQ/RoU/ Forest Clearance related jobs",
+"url": "https://ongcindia.com/documents/77751/2660534/LAQ090226.pdf/e3fd1ef8-4ec3-89e0-8113-d669684a3eca",
+"unit": null,
+"posted": "2026-02-09",
+"deadline": null,
+"updated": "2026-02-09",
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://ongcindia.com/documents/77751/2660534/LAQ090226.pdf/e3fd1ef8-4ec3-89e0-8113-d669684a3eca"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-02-09\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
 "org": "AAI",
 "title": "ENGAGEMENT OF MEDICAL CONSULTANT (NON-SPECIALIST DOCTOR) AT AIRPORTS AUTHORITY OF INDIA, CHENNAI AIRPORT, CHENNAI-600016.",
 "url": "https://www.aai.aero/en/recruitment/release/668344",
@@ -1967,6 +3684,32 @@
 "relevant": false,
 "first_seen": "2026-11-29",
 "sig": "[\"2026-02-05\", null, null, 2]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "ADVERTISEMENT NO. 12/2025/CHQ ENGAGEMENT OF PRINCIPAL CONSULTANT AND SENIOR CONSULTANT IN CAP DIRECTORATE FOR AIRPORTS AUTHORITY OF INDIA (AAI) ON CONTRACT BASIS",
+"url": "https://www.aai.aero/en/recruitment/release/670042",
+"unit": "Human Resource",
+"posted": "2026-01-29",
+"deadline": null,
+"updated": "2026-01-29",
+"posts": "2",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/670042",
+"updated": "2026-01-29"
+},
+{
+"label": "Register",
+"url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96928/Index.html",
+"updated": null
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-01-29\", null, null, 2]",
 "changed": "2026-11-29"
 },
 {
@@ -2023,32 +3766,6 @@
 },
 {
 "org": "AAI",
-"title": "ADVERTISEMENT NO. 12/2025/CHQ ENGAGEMENT OF PRINCIPAL CONSULTANT AND SENIOR CONSULTANT IN CAP DIRECTORATE FOR AIRPORTS AUTHORITY OF INDIA (AAI) ON CONTRACT BASIS",
-"url": "https://www.aai.aero/en/recruitment/release/670042",
-"unit": "Human Resource",
-"posted": "2026-01-29",
-"deadline": null,
-"updated": "2026-01-29",
-"posts": "2",
-"links": [
-{
-"label": "Advertisement",
-"url": "https://www.aai.aero/en/recruitment/release/670042",
-"updated": "2026-01-29"
-},
-{
-"label": "Register",
-"url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96928/Index.html",
-"updated": null
-}
-],
-"relevant": false,
-"first_seen": "2026-11-29",
-"sig": "[\"2026-01-29\", null, null, 2]",
-"changed": "2026-11-29"
-},
-{
-"org": "AAI",
 "title": "Advertisement for Hiring of Co-Pilots (P2)- B350/B360 on contracts basis at Flight Inspection Unit, AAI",
 "url": "https://www.aai.aero/en/recruitment/release/669874",
 "unit": "",
@@ -2070,27 +3787,6 @@
 },
 {
 "org": "AAI",
-"title": "ADVT. NO. 2/2025/AAC/APPRENTICE-GRADUATE/DIPLOMA/ AAI-NSCBI AIRPORT: Notification for Engagement of Graduate/Diploma (under Apprentices Act, 1961) for year 2025-26 at Airports Authority of India, NSCBI Airport, Kolkata",
-"url": "https://www.aai.aero/en/recruitment/release/669301",
-"unit": "Human Resource",
-"posted": "2026-01-27",
-"deadline": null,
-"updated": "2026-01-27",
-"posts": "6",
-"links": [
-{
-"label": "Advertisement",
-"url": "https://www.aai.aero/en/recruitment/release/669301",
-"updated": "2026-01-27"
-}
-],
-"relevant": true,
-"first_seen": "2026-11-29",
-"sig": "[\"2026-01-27\", null, null, 1]",
-"changed": "2026-11-29"
-},
-{
-"org": "AAI",
 "title": "Advertisement No.01/2026/NR: Notification for Engagement of Medical Consultant (Non Specialist Doctor) on Contractual Basis at Airports Authority of India Regional Headquarters Northern Region NATS Building IGI Airport New Delhi -110037",
 "url": "https://www.aai.aero/en/recruitment/release/669318",
 "unit": "Human Resource",
@@ -2106,6 +3802,27 @@
 }
 ],
 "relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-01-27\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "ADVT. NO. 2/2025/AAC/APPRENTICE-GRADUATE/DIPLOMA/ AAI-NSCBI AIRPORT: Notification for Engagement of Graduate/Diploma (under Apprentices Act, 1961) for year 2025-26 at Airports Authority of India, NSCBI Airport, Kolkata",
+"url": "https://www.aai.aero/en/recruitment/release/669301",
+"unit": "Human Resource",
+"posted": "2026-01-27",
+"deadline": null,
+"updated": "2026-01-27",
+"posts": "6",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/669301",
+"updated": "2026-01-27"
+}
+],
+"relevant": true,
 "first_seen": "2026-11-29",
 "sig": "[\"2026-01-27\", null, null, 1]",
 "changed": "2026-11-29"
@@ -2181,6 +3898,46 @@
 "changed": "2026-11-29"
 },
 {
+"org": "SEBI",
+"title": "Recruitment of Officer Grade A (Assistant Manager) 2025 - General Stream, Legal Stream, Information Technology Stream, Research Stream, Official Language Stream, Engineering (Electrical) Stream and Engineering (Civil) Stream - Information Handout",
+"url": "https://www.sebi.gov.in/sebiweb/other/careerdetail.jsp?careerId=397",
+"unit": null,
+"posted": "2026-01-03",
+"deadline": null,
+"updated": "2026-01-03",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.sebi.gov.in/sebiweb/other/careerdetail.jsp?careerId=397"
+}
+],
+"relevant": true,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-01-03\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "SEBI",
+"title": "Recruitment of Officer Grade A (Assistant Manager) 2025 - General Stream, Legal Stream, Information Technology Stream, Research Stream, Official Language Stream, Engineering (Electrical) Stream and Engineering (Civil) Stream - Call Letter for Phase I",
+"url": "https://www.sebi.gov.in/sebiweb/other/careerdetail.jsp?careerId=401",
+"unit": null,
+"posted": "2026-01-03",
+"deadline": null,
+"updated": "2026-01-03",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.sebi.gov.in/sebiweb/other/careerdetail.jsp?careerId=401"
+}
+],
+"relevant": true,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-01-03\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
 "org": "AAI",
 "title": "Advt. No. 15/2025/CHQ Engagement of Advisors in AAI in Land Management Directorate on Contract basis for a period of 11 Months",
 "url": "https://www.aai.aero/en/recruitment/release/658585",
@@ -2202,6 +3959,146 @@
 "changed": "2026-11-29"
 },
 {
+"org": "ONGC",
+"title": "Engagement of Contract Doctors at ONGC Agartala - Advt. No. 6/2025 (R&P)",
+"url": "https://ongcindia.com/web/eng/detail?assetEntry=78998340&assetClassPK=78998335",
+"unit": null,
+"posted": "2025-12-22",
+"deadline": null,
+"updated": "2025-12-22",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://ongcindia.com/web/eng/detail?assetEntry=78998340&assetClassPK=78998335"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2025-12-22\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "ONGC",
+"title": "Corrigendum to Advt. No. ONGC/APPR/1/2025: Delay in Result due to technical issues",
+"url": "https://ongcindia.com/documents/77751/2660534/Notification2122025.pdf/c93cfa3f-247c-e8b3-00ac-438609815cd8",
+"unit": null,
+"posted": "2025-12-02",
+"deadline": null,
+"updated": "2025-12-02",
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://ongcindia.com/documents/77751/2660534/Notification2122025.pdf/c93cfa3f-247c-e8b3-00ac-438609815cd8"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2025-12-02\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "ONGC",
+"title": "Corrigendum regarding additional vacancies under Apprenticeship engagement program for FY26-27",
+"url": "https://ongcindia.com/documents/77751/2660534/Corrigendum4_20112025.pdf/6dda4d2b-63ef-e992-1450-6a885e7fa52c",
+"unit": null,
+"posted": "2025-11-20",
+"deadline": null,
+"updated": "2025-11-20",
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://ongcindia.com/documents/77751/2660534/Corrigendum4_20112025.pdf/6dda4d2b-63ef-e992-1450-6a885e7fa52c"
+}
+],
+"relevant": true,
+"first_seen": "2026-11-29",
+"sig": "[\"2025-11-20\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "ONGC",
+"title": "Corrigendum to Advt. No. ONGC/APPR/1/2025: Updated Result Dates for NAPS & NATS",
+"url": "https://ongcindia.com/documents/77751/2660534/Corrigendum3A191125-revised.pdf/dca619ae-d12b-22aa-4c25-3d2a5b5ff18b",
+"unit": null,
+"posted": "2025-11-19",
+"deadline": null,
+"updated": "2025-11-19",
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://ongcindia.com/documents/77751/2660534/Corrigendum3A191125-revised.pdf/dca619ae-d12b-22aa-4c25-3d2a5b5ff18b"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2025-11-19\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "ONGC",
+"title": "Engagement of retired ONGC Drilling personnel as Domain Experts for Fishing Operations",
+"url": "https://ongcindia.com/documents/77751/2660534/drilling18112501.pdf/e76a5814-7284-6df1-49d3-bd96ccf6db8b",
+"unit": null,
+"posted": "2025-11-18",
+"deadline": null,
+"updated": "2025-11-18",
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://ongcindia.com/documents/77751/2660534/drilling18112501.pdf/e76a5814-7284-6df1-49d3-bd96ccf6db8b"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2025-11-18\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "ONGC",
+"title": "Corrigendum regarding apprenticeship engagement for 26-27",
+"url": "https://ongcindia.com/documents/77751/2660534/Corrigendum171125final.pdf/f849d57b-2735-01ce-f3f7-e3ac67d43f46",
+"unit": null,
+"posted": "2025-11-17",
+"deadline": null,
+"updated": "2025-11-17",
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://ongcindia.com/documents/77751/2660534/Corrigendum171125final.pdf/f849d57b-2735-01ce-f3f7-e3ac67d43f46"
+}
+],
+"relevant": true,
+"first_seen": "2026-11-29",
+"sig": "[\"2025-11-17\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "SEBI",
+"title": "Addendum - Recruitment of Officer Grade A (Assistant Manager) 2025",
+"url": "https://www.sebi.gov.in/sebiweb/other/careerdetail.jsp?careerId=394",
+"unit": null,
+"posted": "2025-11-14",
+"deadline": null,
+"updated": "2025-11-14",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.sebi.gov.in/sebiweb/other/careerdetail.jsp?careerId=394"
+}
+],
+"relevant": true,
+"first_seen": "2026-11-29",
+"sig": "[\"2025-11-14\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
 "org": "AAI",
 "title": "Engagement of Apprenticeship - AAI - RCDU-2025-26 dt 07.11.2025",
 "url": "https://www.aai.aero/en/recruitment/release/644737",
@@ -2220,6 +4117,66 @@
 "relevant": true,
 "first_seen": "2026-11-29",
 "sig": "[\"2025-11-07\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "ONGC",
+"title": "Last date for submission of applications under NAPS & NATS (Engagement of Apprentices) has been extended to 17.11.2025",
+"url": "https://ongcindia.com/web/eng/detail?assetEntry=77985988&assetClassPK=77985983",
+"unit": null,
+"posted": "2025-11-07",
+"deadline": null,
+"updated": "2025-11-07",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://ongcindia.com/web/eng/detail?assetEntry=77985988&assetClassPK=77985983"
+}
+],
+"relevant": true,
+"first_seen": "2026-11-29",
+"sig": "[\"2025-11-07\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "ONGC",
+"title": "Advertisement for engagement of Junior/Associate Consultants from Production & Drilling disciplines at ONGC Cambay Asset",
+"url": "https://ongcindia.com/documents/77751/2660534/Cambay071125.pdf/03757061-f737-057e-3207-f6203b90a388",
+"unit": null,
+"posted": "2025-11-07",
+"deadline": null,
+"updated": "2025-11-07",
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://ongcindia.com/documents/77751/2660534/Cambay071125.pdf/03757061-f737-057e-3207-f6203b90a388"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2025-11-07\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "SEBI",
+"title": "Recruitment of Officer Grade A (Assistant Manager) 2025 - General Stream, Legal Stream, Information Technology Stream, Research Stream, Official Language Stream, Engineering (Electrical) Stream and Engineering (Civil) Stream",
+"url": "https://www.sebi.gov.in/sebiweb/other/careerdetail.jsp?careerId=392",
+"unit": null,
+"posted": "2025-10-30",
+"deadline": null,
+"updated": "2025-10-30",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.sebi.gov.in/sebiweb/other/careerdetail.jsp?careerId=392"
+}
+],
+"relevant": true,
+"first_seen": "2026-11-29",
+"sig": "[\"2025-10-30\", null, null, 1]",
 "changed": "2026-11-29"
 },
 {
@@ -2479,6 +4436,826 @@
 "relevant": true,
 "first_seen": "2026-11-29",
 "sig": "[null, \"2026-11-26\", null, 4]",
+"changed": "2026-11-29"
+},
+{
+"org": "BHEL",
+"title": "Recruitment of Medical Professionals - 2027",
+"url": "https://bpl.bhel.com/bplweb_new/careers/recruitment/recruitment.html",
+"unit": null,
+"posted": null,
+"deadline": null,
+"updated": null,
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://bpl.bhel.com/bplweb_new/careers/recruitment/recruitment.html"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[null, null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "BHEL",
+"title": "Engineer Trainees & Supervisor Trainees Recruitment – 2027",
+"url": "https://careers.bhel.in/et_st_2027/ET Detailed AD 2026.pdf",
+"unit": null,
+"posted": null,
+"deadline": null,
+"updated": null,
+"posts": null,
+"links": [
+{
+"label": "Detailed Advertisement – Engineer/Executive T",
+"url": "https://careers.bhel.in/et_st_2027/ET Detailed AD 2026.pdf"
+},
+{
+"label": "Detailed Advertisement – Supervisor Trainees",
+"url": "https://careers.bhel.in/et_st_2027/ST Detailed AD 2026.pdf"
+},
+{
+"label": "English",
+"url": "https://careers.bhel.in/et_st_2027/Employment News AD_English.pdf"
+},
+{
+"label": "Hindi",
+"url": "https://careers.bhel.in/et_st_2027/Employment News AD_Hindi.pdf"
+},
+{
+"label": "Compassionate Consideration (Supervisor Train",
+"url": "https://careers.bhel.in/et_st_2027/Compassionate Consideration (Supervisor Trainees).pdf"
+},
+{
+"label": "BHEL Medical Examination Rules",
+"url": "https://careers.bhel.in/et_st_2027/Bhel_medical_examination_rules.pdf"
+},
+{
+"label": "FAQs-Updated",
+"url": "https://careers.bhel.in/et_st_2027/FAQs ET & ST.pdf"
+},
+{
+"label": "Apply Online",
+"url": "https://cdn.digialm.com/EForms/configuredHtml/33192/103379/HHccs0RNZAobMPyMcO/Index.html"
+}
+],
+"relevant": true,
+"first_seen": "2026-11-29",
+"sig": "[null, null, null, 8]",
+"changed": "2026-11-29"
+},
+{
+"org": "BHEL",
+"title": "Artisan Recruitment – 2027",
+"url": "https://careers.bhel.in/index.jsp",
+"unit": null,
+"posted": null,
+"deadline": null,
+"updated": null,
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://careers.bhel.in/index.jsp"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[null, null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "BHEL",
+"title": "Engagement of Consultants for various projects of BHEL – HPEP, Hyderabad - Extension",
+"url": "https://careers1.bhel.in/lateral2020/jsp/et_eng_index.jsp",
+"unit": null,
+"posted": null,
+"deadline": null,
+"updated": null,
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://careers1.bhel.in/lateral2020/jsp/et_eng_index.jsp"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[null, null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "BHEL",
+"title": "Advertisement for engagement of Part Time Medical Consultants at BHEL, HEEP, Haridwar (02/2026) :",
+"url": "https://careers.bhel.in/static/Detailed Advertisement_Engagement of PTMC HEEP (02-2026).pdf",
+"unit": null,
+"posted": null,
+"deadline": null,
+"updated": null,
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://careers.bhel.in/static/Detailed Advertisement_Engagement of PTMC HEEP (02-2026).pdf"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[null, null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "BHEL",
+"title": "Engagement of Engineers and Supervisors on Fixed Tenure Appointment (FTA) basis for SBD Bengaluru :",
+"url": "https://careers.bhel.in/static/Advertisement SBD 25112026.pdf",
+"unit": null,
+"posted": null,
+"deadline": null,
+"updated": null,
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://careers.bhel.in/static/Advertisement SBD 25112026.pdf"
+},
+{
+"label": "Apply online",
+"url": "https://sbdapp.bhel.in/FTARecruitment/home.jsp"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[null, null, null, 2]",
+"changed": "2026-11-29"
+},
+{
+"org": "BHEL",
+"title": "REQUIREMENT OF PROJECT ENGINEERS/SUPERVISORS ON FIXED TENURE BASIS- FOR VARIOUS FUNCTIONS OF BHEL ELECTRONICS DIVISION, BANGALORE",
+"url": "https://ednnet.bhel.in/FTARecruitment/",
+"unit": null,
+"posted": null,
+"deadline": null,
+"updated": null,
+"posts": null,
+"links": [
+{
+"label": "Click here",
+"url": "https://ednnet.bhel.in/FTARecruitment/"
+}
+],
+"relevant": true,
+"first_seen": "2026-11-29",
+"sig": "[null, null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "BHEL",
+"title": "Recruitment Of Experienced Hindi Translator on Fixed Tenure Basis for 2 Years at BHEL PSSR Chennai :",
+"url": "https://careers.bhel.in/static/Advertisement_FTA_English Version_PSSR.pdf",
+"unit": null,
+"posted": null,
+"deadline": null,
+"updated": null,
+"posts": null,
+"links": [
+{
+"label": "Advt. English",
+"url": "https://careers.bhel.in/static/Advertisement_FTA_English Version_PSSR.pdf"
+},
+{
+"label": "Hindi",
+"url": "https://careers.bhel.in/static/Advertisement_FTA_Hindi Version_PSSR.pdf"
+},
+{
+"label": "Last Date for Application Extended",
+"url": "https://careers.bhel.in/static/CORRIGENDUM FTA HT_PSSR.pdf"
+},
+{
+"label": "Click here to apply",
+"url": "https://careers.bhel.in/'https:/pssr.bhel.com/FTA_Hindi/home.jsp'"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[null, null, null, 4]",
+"changed": "2026-11-29"
+},
+{
+"org": "BHEL",
+"title": "Engagement for the Post of HINDI TRANSLATOR GR III on Fixed Tenure Basis at BHEL, BAP Ranipet :",
+"url": "https://careers.bhel.in/static/Advertisement_FTA_English Version_BAP_Ranipet_V1_12.11.2026.pdf",
+"unit": null,
+"posted": null,
+"deadline": null,
+"updated": null,
+"posts": null,
+"links": [
+{
+"label": "Advt. English",
+"url": "https://careers.bhel.in/static/Advertisement_FTA_English Version_BAP_Ranipet_V1_12.11.2026.pdf"
+},
+{
+"label": "Hindi",
+"url": "https://careers.bhel.in/static/Advertisement_FTA_Hindi Version_BAP_Ranipet_V1.pdf"
+},
+{
+"label": "Click here to apply",
+"url": "https://careers.bhel.in/'https:/bap.bhel.com/fta_hindi/home.jsp'"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[null, null, null, 3]",
+"changed": "2026-11-29"
+},
+{
+"org": "BHEL",
+"title": "Engagement of Part-Time Medical Consultant (PTMC-SPECIALIST) for BHEL PSER Kolkata :",
+"url": "https://careers.bhel.in/static/Avertisement Copy - BHEL-PSER-PTMC-2026-02.pdf",
+"unit": null,
+"posted": null,
+"deadline": null,
+"updated": null,
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://careers.bhel.in/static/Avertisement Copy - BHEL-PSER-PTMC-2026-02.pdf"
+},
+{
+"label": "Application Form",
+"url": "https://careers.bhel.in/static/Application"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[null, null, null, 2]",
+"changed": "2026-11-29"
+},
+{
+"org": "BHEL",
+"title": "Recruitment for the post of FTA- Translator Gr.III at BHEL, CFP, Rudrapur",
+"url": "https://careers.bhel.in/static/Detailed ad of Recruitment for the post of FTA Translator Gr.III in BHEL, CFP, Rudrapur.pdf",
+"unit": null,
+"posted": null,
+"deadline": null,
+"updated": null,
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://careers.bhel.in/static/Detailed ad of Recruitment for the post of FTA Translator Gr.III in BHEL, CFP, Rudrapur.pdf"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[null, null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "BHEL",
+"title": "Engagement of FTA HSE - BHEL, TBG",
+"url": "https://bplcareers.bhel.com/fta_tbg/career.jsp",
+"unit": null,
+"posted": null,
+"deadline": null,
+"updated": null,
+"posts": null,
+"links": [
+{
+"label": "Advertisement / List of Shortlisted Candidate",
+"url": "https://bplcareers.bhel.com/fta_tbg/career.jsp"
+},
+{
+"label": "List of selected candidates",
+"url": "https://careers.bhel.in/static/TBG_HSE_FTA_List_of_Selected_Candidates_2026.PDF"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[null, null, null, 2]",
+"changed": "2026-11-29"
+},
+{
+"org": "BHEL",
+"title": "Engagement of Part-Time Medical Consultant (PTMC-MBBS) for Delhi/Noida based Dispensaries through Walk-in Interview to be held on 22.10.2026.",
+"url": "https://careers.bhel.in/static/PTMC Advertisement_Oct, 2026.pdf",
+"unit": null,
+"posted": null,
+"deadline": null,
+"updated": null,
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://careers.bhel.in/static/PTMC Advertisement_Oct, 2026.pdf"
+},
+{
+"label": "Biodata Form",
+"url": "https://careers.bhel.in/static/PTMC Biodata Form Oct2026.pdf"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[null, null, null, 2]",
+"changed": "2026-11-29"
+},
+{
+"org": "BHEL",
+"title": "Engagement of Part Time Medical Consultants for Medical Department, Transformer Plant, BHEL Jhansi",
+"url": "https://careers.bhel.in/static/PTMC ADVT PDF Jhansi oct26.pdf",
+"unit": null,
+"posted": null,
+"deadline": null,
+"updated": null,
+"posts": null,
+"links": [
+{
+"label": "Advt.",
+"url": "https://careers.bhel.in/static/PTMC ADVT PDF Jhansi oct26.pdf"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[null, null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "BHEL",
+"title": "Advertisement for the post of Hindi Translator GR III ( Fixed Tenure Appointment) - BHEL, Corp. R&D",
+"url": "https://careers.bhel.in/static/RAJBHASHA FTA LONG AD 2026 Bilingual.pdf",
+"unit": null,
+"posted": null,
+"deadline": null,
+"updated": null,
+"posts": null,
+"links": [
+{
+"label": "Advt.",
+"url": "https://careers.bhel.in/static/RAJBHASHA FTA LONG AD 2026 Bilingual.pdf"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[null, null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "BHEL",
+"title": "Engagement of Part-Time Medical Consultants (PTMCs) at PSSR, Chennai :",
+"url": "https://careers.bhel.in/static/PTMC Advt.- English_PSSR_092026.pdf",
+"unit": null,
+"posted": null,
+"deadline": null,
+"updated": null,
+"posts": null,
+"links": [
+{
+"label": "Advt. English",
+"url": "https://careers.bhel.in/static/PTMC Advt.- English_PSSR_092026.pdf"
+},
+{
+"label": "Hindi",
+"url": "https://careers.bhel.in/static/PTMC Advt- Hindi_PSSR_092026.pdf"
+},
+{
+"label": "Click here to apply",
+"url": "https://careers.bhel.in/'static/Application_PSSR_092026.pdf'"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[null, null, null, 3]",
+"changed": "2026-11-29"
+},
+{
+"org": "BHEL",
+"title": "Engagement of Part-Time Medical Consultant (PTMC)- BHEL, IVP Goindwal",
+"url": "https://careers.bhel.in/static/IVP PTMC Advertisement _2026.pdf",
+"unit": null,
+"posted": null,
+"deadline": null,
+"updated": null,
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://careers.bhel.in/static/IVP PTMC Advertisement _2026.pdf"
+},
+{
+"label": "Corrigenda - Due Date 12.09.2026",
+"url": "https://careers.bhel.in/'static/Corrigenda PTMC IVP 01092026.pdf"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[null, null, null, 2]",
+"changed": "2026-11-29"
+},
+{
+"org": "BHEL",
+"title": "Engagement of Part-Time Medical Consultant (PTMC-SPECIALIST) for Delhi/Noida based Dispensaries through Walk-in Interview to be held on 19.08.2026 :",
+"url": "https://careers.bhel.in/static/PTMC_Advt_Corp_AUG_2026.pdf",
+"unit": null,
+"posted": null,
+"deadline": null,
+"updated": null,
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://careers.bhel.in/static/PTMC_Advt_Corp_AUG_2026.pdf"
+},
+{
+"label": "Biodata Form",
+"url": "https://careers.bhel.in/static/PTMC_Biodata_Form_Corp_AUG_2026.pdf"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[null, null, null, 2]",
+"changed": "2026-11-29"
+},
+{
+"org": "BHEL",
+"title": "Advertisement for engagement of Assistant Technical Consultants for Testing Department, Transformer Plant, BHEL Jhansi :",
+"url": "https://careers.bhel.in/static/Advertisement_assistant_technical_consultant_jhansi.pdf",
+"unit": null,
+"posted": null,
+"deadline": null,
+"updated": null,
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://careers.bhel.in/static/Advertisement_assistant_technical_consultant_jhansi.pdf"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[null, null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "ONGC",
+"title": "Corrigendum regarding apprenticeship engagement under NATS for FY 27-28",
+"url": "https://ongcindia.com/documents/77751/2660534/NATSCorrigendum_201126.pdf/7c6851a9-b8ca-482d-d160-d3ccfae6aa18",
+"unit": "Apprenticeship",
+"posted": null,
+"deadline": null,
+"updated": null,
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://ongcindia.com/documents/77751/2660534/NATSCorrigendum_201126.pdf/7c6851a9-b8ca-482d-d160-d3ccfae6aa18"
+}
+],
+"relevant": true,
+"first_seen": "2026-11-29",
+"sig": "[null, null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "ONGC",
+"title": "Corrigendum regarding Apprenticeship engagement for FY 27-28",
+"url": "https://ongcindia.com/documents/77751/2660534/Corrigendum191126.pdf/177ccb28-2eca-5dd0-5998-1366a4055242",
+"unit": "Apprenticeship",
+"posted": null,
+"deadline": null,
+"updated": null,
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://ongcindia.com/documents/77751/2660534/Corrigendum191126.pdf/177ccb28-2eca-5dd0-5998-1366a4055242"
+}
+],
+"relevant": true,
+"first_seen": "2026-11-29",
+"sig": "[null, null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "ONGC",
+"title": "Advertisement for engagement of apprentices under Apprentices Act, 1961, for FY 2026-27",
+"url": "https://ongcindia.com/documents/77751/2660534/Advertisement021126.pdf/3680ed1d-fcd1-cdde-c5af-1c25fcc3b8c8",
+"unit": "Apprenticeship",
+"posted": null,
+"deadline": null,
+"updated": null,
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://ongcindia.com/documents/77751/2660534/Advertisement021126.pdf/3680ed1d-fcd1-cdde-c5af-1c25fcc3b8c8"
+}
+],
+"relevant": true,
+"first_seen": "2026-11-29",
+"sig": "[null, null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "ONGC",
+"title": "List of students selected for Summer Training at ONGC Assam Asset",
+"url": "https://ongcindia.com/documents/77751/2660534/Summer-Training-2026.pdf/7ec2a12b-2379-b222-758d-e3ed5ea0e591",
+"unit": "Apprenticeship",
+"posted": null,
+"deadline": null,
+"updated": null,
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://ongcindia.com/documents/77751/2660534/Summer-Training-2026.pdf/7ec2a12b-2379-b222-758d-e3ed5ea0e591"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[null, null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "ONGC",
+"title": "Final Merit List of shortlisted candidates for document verification – NAPS & NATS (Advt. No. ONGC/APPR/1/2025, Dated 16.10.2025) - ONGC Vadodara",
+"url": "https://ongcindia.com/documents/77751/2660534/Vadodara230126.pdf/5bee5651-92bd-17f9-10bf-9169b341a8c3",
+"unit": "Apprenticeship",
+"posted": null,
+"deadline": null,
+"updated": null,
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://ongcindia.com/documents/77751/2660534/Vadodara230126.pdf/5bee5651-92bd-17f9-10bf-9169b341a8c3"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[null, null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "ONGC",
+"title": "Revised Final Merit List of shortlisted candidates for document verification – NAPS & NATS (Advt. No. ONGC/APPR/1/2025, Dated 16.10.2025) - Assam Asset",
+"url": "https://ongcindia.com/documents/77751/2660534/AssamAsset-2026.pdf/85986b84-d6ce-a8b7-acbf-adcd4b2a1c95",
+"unit": "Apprenticeship",
+"posted": null,
+"deadline": null,
+"updated": null,
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://ongcindia.com/documents/77751/2660534/AssamAsset-2026.pdf/85986b84-d6ce-a8b7-acbf-adcd4b2a1c95"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[null, null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "ONGC",
+"title": "List of shortlisted candidates for document verification – NAPS & NATS (Advt. No. ONGC/APPR/1/2025, Dated 16.10.2025) - ONGC Videsh Ltd., Delhi",
+"url": "https://ongcindia.com/documents/77751/2660534/ovl130126.pdf/ca3062ea-b18c-cdad-912e-369891a45430",
+"unit": "Apprenticeship",
+"posted": null,
+"deadline": null,
+"updated": null,
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://ongcindia.com/documents/77751/2660534/ovl130126.pdf/ca3062ea-b18c-cdad-912e-369891a45430"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[null, null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "ONGC",
+"title": "Final Merit list of shortlisted candidates under NATS (Advt. No. ONGC/APPR/1/2025, Dated 16.10.2025) - ONGC Mumbai",
+"url": "https://ongcindia.com/documents/77751/2660534/NATS120126.pdf/bd633176-34fd-e74f-0b47-0b1f07088ab0",
+"unit": "Apprenticeship",
+"posted": null,
+"deadline": null,
+"updated": null,
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://ongcindia.com/documents/77751/2660534/NATS120126.pdf/bd633176-34fd-e74f-0b47-0b1f07088ab0"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[null, null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "ONGC",
+"title": "Final Merit list of shortlisted candidates under NAPS (Advt. No. ONGC/APPR/1/2025, Dated 16.10.2025) - ONGC Mumbai",
+"url": "https://ongcindia.com/documents/77751/2660534/NAPS120126.pdf/a964f8c4-6636-b64f-1bc3-a5af43ae7719",
+"unit": "Apprenticeship",
+"posted": null,
+"deadline": null,
+"updated": null,
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://ongcindia.com/documents/77751/2660534/NAPS120126.pdf/a964f8c4-6636-b64f-1bc3-a5af43ae7719"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[null, null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "ONGC",
+"title": "List of shortlisted candidates for document verification – NAPS (Advt. No. ONGC/APPR/1/2025, Dated 16.10.2025) - Ahmedabad Asset",
+"url": "https://ongcindia.com/documents/77751/2660534/Electrician070126.pdf/fe3124c9-5d0e-7b97-d748-30a0a40405af",
+"unit": "Apprenticeship",
+"posted": null,
+"deadline": null,
+"updated": null,
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://ongcindia.com/documents/77751/2660534/Electrician070126.pdf/fe3124c9-5d0e-7b97-d748-30a0a40405af"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[null, null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "ONGC",
+"title": "List of shortlisted candidates for document verification – NAPS & NATS (Advt. No. ONGC/APPR/1/2025, Dated 16.10.2025) - ONGC Delhi",
+"url": "https://ongcindia.com/documents/77751/2660534/NATS&NAPS2025_22122025.pdf/23d0b6e6-755a-ce9f-f067-d7f9a188ff3a",
+"unit": "Apprenticeship",
+"posted": null,
+"deadline": null,
+"updated": null,
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://ongcindia.com/documents/77751/2660534/NATS&NAPS2025_22122025.pdf/23d0b6e6-755a-ce9f-f067-d7f9a188ff3a"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[null, null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "ONGC",
+"title": "List of shortlisted candidates for document verification – NAPS (Advt. No. ONGC/APPR/1/2025, Dated 16.10.2025) - ONGC Jorhat",
+"url": "https://ongcindia.com/documents/77751/2660534/SelectedCandidates-Jorha_18122025.pdf/12aa3ef1-f608-ae14-8890-7a28a8ef186e",
+"unit": "Apprenticeship",
+"posted": null,
+"deadline": null,
+"updated": null,
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://ongcindia.com/documents/77751/2660534/SelectedCandidates-Jorha_18122025.pdf/12aa3ef1-f608-ae14-8890-7a28a8ef186e"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[null, null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "ONGC",
+"title": "List of shortlisted candidates for document verification – NAPS & NATS (Advt. No. ONGC/APPR/1/2025, Dated 16.10.2025) - Assam Asset",
+"url": "https://ongcindia.com/documents/77751/2593733/Fshortlistedcandidates-ssamAsset26.pdf/11b1047b-1b86-3a2f-9143-07ee8f365ca2",
+"unit": "Apprenticeship",
+"posted": null,
+"deadline": null,
+"updated": null,
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://ongcindia.com/documents/77751/2593733/Fshortlistedcandidates-ssamAsset26.pdf/11b1047b-1b86-3a2f-9143-07ee8f365ca2"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[null, null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "ONGC",
+"title": "List of shortlisted candidates for document verification – NATS (Advt. No. ONGC/APPR/1/2025, Dated 16.10.2025) - Ahmedabad Asset",
+"url": "https://ongcindia.com/documents/77751/2660534/NATS-ahmedabad151225.pdf/7f5fd7d3-384a-ff5f-b72b-bea9146f2d73",
+"unit": "Apprenticeship",
+"posted": null,
+"deadline": null,
+"updated": null,
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://ongcindia.com/documents/77751/2660534/NATS-ahmedabad151225.pdf/7f5fd7d3-384a-ff5f-b72b-bea9146f2d73"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[null, null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "ONGC",
+"title": "List of shortlisted candidates for document verification – NAPS & NATS (Advt. No. ONGC/APPR/1/2025, Dated 16.10.2025) - Cambay Asset",
+"url": "https://ongcindia.com/documents/77751/2660534/cambay151225.pdf/035adc59-dae4-cf2e-fb09-a0db166c4a02",
+"unit": "Apprenticeship",
+"posted": null,
+"deadline": null,
+"updated": null,
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://ongcindia.com/documents/77751/2660534/cambay151225.pdf/035adc59-dae4-cf2e-fb09-a0db166c4a02"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[null, null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "ONGC",
+"title": "Updated list of shortlisted candidates for document verification – NAPS (Advt. No. ONGC/APPR/1/2025, Dated 16.10.2025) - Kolkata",
+"url": "https://ongcindia.com/documents/77751/2660534/kolkata121225.pdf/d81c5743-9f90-ce12-f97a-d4739b39678c",
+"unit": "Apprenticeship",
+"posted": null,
+"deadline": null,
+"updated": null,
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://ongcindia.com/documents/77751/2660534/kolkata121225.pdf/d81c5743-9f90-ce12-f97a-d4739b39678c"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[null, null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "ONGC",
+"title": "List of shortlisted candidates for document verification – NATS (Advt. No. ONGC/APPR/1/2025, Dated 16.10.2025) - Ankleshwar Asset",
+"url": "https://ongcindia.com/documents/77751/2660534/NATSAnkleshwar091225.pdf/5a0cb701-b2c7-533e-f177-2f27b2652bc5",
+"unit": "Apprenticeship",
+"posted": null,
+"deadline": null,
+"updated": null,
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://ongcindia.com/documents/77751/2660534/NATSAnkleshwar091225.pdf/5a0cb701-b2c7-533e-f177-2f27b2652bc5"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[null, null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "ONGC",
+"title": "List of shortlisted candidates for document verification – NAPS (Advt. No. ONGC/APPR/1/2025, Dated 16.10.2025) - Ankleshwar Asset",
+"url": "https://ongcindia.com/documents/77751/2660534/NAPSAnkleshwar091225.pdf/ebe4129d-8f15-b91c-8ad4-7196a2c47cac",
+"unit": "Apprenticeship",
+"posted": null,
+"deadline": null,
+"updated": null,
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://ongcindia.com/documents/77751/2660534/NAPSAnkleshwar091225.pdf/ebe4129d-8f15-b91c-8ad4-7196a2c47cac"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[null, null, null, 1]",
 "changed": "2026-11-29"
 }
 ]
