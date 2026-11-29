@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-29T19:04+00:00",
+"updated": "2026-11-29T20:01+00:00",
 "jobs": [
 {
 "title": "AI-Engineer (GenAI / Agentic AI)",
@@ -1617,7 +1617,7 @@
 "url": "https://www.linkedin.com/jobs/view/4434696815",
 "source": "linkedin",
 "posted": "2026-11-29",
-"level": "open",
+"level": "fresher",
 "skills": [
 "Python"
 ],
@@ -1672,6 +1672,8 @@
 "level": "open",
 "skills": [
 "AI/ML",
+"Arduino/IoT",
+"Embedded C",
 "Java",
 "Python"
 ],
@@ -1699,11 +1701,11 @@
 "posted": "2026-11-29",
 "level": "open",
 "skills": [
-"Python",
-"Java",
-"SQL",
+"AI/ML",
 "HTML/CSS",
-"AI/ML"
+"Java",
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -1755,9 +1757,9 @@
 "posted": "2026-11-29",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "JavaScript",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -1783,9 +1785,9 @@
 "posted": "2026-11-29",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "JavaScript",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -1811,9 +1813,9 @@
 "posted": null,
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -1839,9 +1841,9 @@
 "posted": null,
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -1867,8 +1869,8 @@
 "posted": null,
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -1894,8 +1896,8 @@
 "posted": null,
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -1973,8 +1975,8 @@
 "posted": null,
 "level": "fresher",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -2026,8 +2028,8 @@
 "posted": null,
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -2105,10 +2107,10 @@
 "posted": null,
 "level": "open",
 "skills": [
-"JavaScript",
-"React",
+"AI/ML",
 "HTML/CSS",
-"AI/ML"
+"JavaScript",
+"React"
 ],
 "experience": null,
 "salary": null,
@@ -2208,9 +2210,9 @@
 "posted": null,
 "level": "fresher",
 "skills": [
+"AI/ML",
 "Java",
-"React",
-"AI/ML"
+"React"
 ],
 "experience": null,
 "salary": null,
@@ -2262,9 +2264,9 @@
 "posted": null,
 "level": "fresher",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -2366,8 +2368,8 @@
 "posted": "2026-11-29",
 "level": "open",
 "skills": [
-"SQL",
-"HTML/CSS"
+"HTML/CSS",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -2469,10 +2471,10 @@
 "posted": null,
 "level": "open",
 "skills": [
-"Python",
+"HTML/CSS",
 "JavaScript",
-"React",
-"HTML/CSS"
+"Python",
+"React"
 ],
 "experience": null,
 "salary": null,
@@ -2577,8 +2579,8 @@
 "posted": null,
 "level": "open",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -2654,8 +2656,8 @@
 "posted": "2026-11-29",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -2756,8 +2758,8 @@
 "posted": "2026-11-29",
 "level": "open",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -2985,8 +2987,8 @@
 "posted": null,
 "level": "open",
 "skills": [
-"Python",
-"Java"
+"Java",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -3012,9 +3014,9 @@
 "posted": null,
 "level": "open",
 "skills": [
-"Python",
 "Java",
 "JavaScript",
+"Python",
 "SQL"
 ],
 "experience": null,
@@ -3067,9 +3069,9 @@
 "posted": "2026-11-29",
 "level": "open",
 "skills": [
+"HTML/CSS",
 "JavaScript",
-"React",
-"HTML/CSS"
+"React"
 ],
 "experience": null,
 "salary": null,
@@ -3095,8 +3097,8 @@
 "posted": null,
 "level": "fresher",
 "skills": [
-"JavaScript",
-"AI/ML"
+"AI/ML",
+"JavaScript"
 ],
 "experience": null,
 "salary": null,
@@ -3134,6 +3136,251 @@
 {
 "source": "careers",
 "url": "https://job-boards.greenhouse.io/northpointtechnology/jobs/8964627002"
+}
+]
+},
+{
+"title": "Full Stack Developer – Fresher Program",
+"company": "AltissAdvance Technologies Private Limited",
+"location": "MH, India",
+"url": "https://in.indeed.com/viewjob?jk=b0894c95068cffaf",
+"source": "indeed",
+"posted": "2026-11-29",
+"level": "fresher",
+"skills": [
+"HTML/CSS",
+"JavaScript",
+"Python",
+"React",
+"SQL"
+],
+"experience": null,
+"salary": "INR 6500.0–6500.0 monthly",
+"remote": false,
+"snippet": "Fresher to Full-Time Opportunity We're looking for passionate and self-motivated Full Stack Developer Freshers who are eager to learn, build, and grow while working on real-world products. This program gives you the flexibility to focus on Frontend, Backend, or Database Development , or explore multiple areas of the stack based on your interests and strengths. You'll work alongside experienced developers, contribute …",
+"id": "fullstackdeveloperfresherprogram|altissadvancetechnologiesprivatelimited",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://in.indeed.com/viewjob?jk=b0894c95068cffaf"
+}
+]
+},
+{
+"title": "Chief Technology Officer",
+"company": "Easemytrip",
+"location": "Gurugram, India",
+"url": "https://www.naukri.com/job-listings-chief-technology-officer-easemytrip-gurugram-10-to-20-years-250825018699",
+"source": "naukri",
+"posted": "2026-11-29",
+"level": "open",
+"skills": [],
+"experience": "10-20 Yrs",
+"salary": "INR 4000000.0–10000000.0 yearly",
+"remote": false,
+"snippet": null,
+"id": "chieftechnologyofficer|easemytrip",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "naukri",
+"url": "https://www.naukri.com/job-listings-chief-technology-officer-easemytrip-gurugram-10-to-20-years-250825018699"
+}
+]
+},
+{
+"title": "Full Stack Engineer (Angular, .Net Core, MSSQL)",
+"company": "Adrta Technologies Private Limited",
+"location": "Ahmedabad, Gujarat, India",
+"url": "https://www.linkedin.com/jobs/view/4494280464",
+"source": "linkedin",
+"posted": "2026-11-29",
+"level": "open",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "fullstackengineerangularnetcoremssql|adrtatechnologiesprivatelimited",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4494280464"
+}
+]
+},
+{
+"title": "Artificial Intelligence & Machine Learning Intern",
+"company": "Nexvia Technologies Pvt Ltd",
+"location": "TS, India",
+"url": "https://in.indeed.com/viewjob?jk=8e92259c79d1fcdb",
+"source": "indeed",
+"posted": "2026-11-29",
+"level": "fresher",
+"skills": [
+"Python",
+"AI/ML"
+],
+"experience": null,
+"salary": "INR 15000.0–25000.0 monthly",
+"remote": false,
+"snippet": "About the Internship Nexvia Technologies is looking for motivated students and freshers interested in Artificial Intelligence and Machine Learning. This internship provides practical exposure to real-world projects and engineering workflows. What You’ll Work On Work on practical AI/ML projects and assigned technical tasks. Apply Python, machine learning, and data-processing concepts to real-world problems. Develop an…",
+"id": "artificialintelligencemachinelearningintern|nexviatechnologiespvtltd",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://in.indeed.com/viewjob?jk=8e92259c79d1fcdb"
+}
+]
+},
+{
+"title": "Artificial Intelligence Intern",
+"company": "ThinkNovaa Pvt. Ltd.",
+"location": "India",
+"url": "https://www.linkedin.com/jobs/view/4495611543",
+"source": "linkedin",
+"posted": "2026-11-29",
+"level": "fresher",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "artificialintelligenceintern|thinknovaapvtltd",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4495611543"
+}
+]
+},
+{
+"title": "AI Engineer / Applied AI Intern",
+"company": "InterviewGod",
+"location": "India",
+"url": "https://www.linkedin.com/jobs/view/4495622014",
+"source": "linkedin",
+"posted": "2026-11-29",
+"level": "fresher",
+"skills": [
+"AI/ML"
+],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "aiengineerappliedaiintern|interviewgod",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4495622014"
+}
+]
+},
+{
+"title": "Artificial Intelligence (AI) Fresher Intern",
+"company": "Innovate IT Media Pvt Ltd.",
+"location": "India",
+"url": "https://www.linkedin.com/jobs/view/4495391919",
+"source": "linkedin",
+"posted": "2026-11-29",
+"level": "fresher",
+"skills": [
+"AI/ML"
+],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "artificialintelligenceaifresherintern|innovateitmediapvtltd",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4495391919"
+}
+]
+},
+{
+"title": "Data Science Intern",
+"company": "Jobs4PanIndia",
+"location": "India",
+"url": "https://www.linkedin.com/jobs/view/4495613425",
+"source": "linkedin",
+"posted": "2026-11-29",
+"level": "fresher",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "datascienceintern|jobs4panindia",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4495613425"
+}
+]
+},
+{
+"title": "Artificial Intelligence Engineer",
+"company": "Zetheta Algorithms Private Limited",
+"location": "India",
+"url": "https://www.linkedin.com/jobs/view/4495613412",
+"source": "linkedin",
+"posted": "2026-11-29",
+"level": "open",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "artificialintelligenceengineer|zethetaalgorithmsprivatelimited",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4495613412"
+}
+]
+},
+{
+"title": "Machine Learning",
+"company": "TalentConnect",
+"location": "India",
+"url": "https://www.linkedin.com/jobs/view/4496087528",
+"source": "linkedin",
+"posted": "2026-11-29",
+"level": "open",
+"skills": [
+"AI/ML"
+],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "machinelearning|talentconnect",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4496087528"
 }
 ]
 },
@@ -4236,8 +4483,8 @@
 "posted": "2026-11-28",
 "level": "fresher",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -4424,8 +4671,11 @@
 "skills": [
 "AI/ML",
 "Embedded C",
+"HTML/CSS",
 "Java",
+"JavaScript",
 "Python",
+"React",
 "SQL"
 ],
 "experience": null,
@@ -4567,6 +4817,52 @@
 {
 "source": "careers",
 "url": "https://jobs.ashbyhq.com/SigNoz/19c0a105-ac7d-445c-bc31-0af3294c694d"
+}
+]
+},
+{
+"title": "The Core Engineering - NFR & Controls Data Eng - Associate - Bengaluru",
+"company": "Goldman Sachs",
+"location": "Bengaluru, Karnataka, India",
+"url": "https://www.linkedin.com/jobs/view/4477531106",
+"source": "linkedin",
+"posted": "2026-11-28",
+"level": "open",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "thecoreengineeringnfrcontrolsdataengassociatebengaluru|goldmansachs",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4477531106"
+}
+]
+},
+{
+"title": "Associate Project Engineer I",
+"company": "Aspen Technology",
+"location": "Bengaluru, Karnataka, India",
+"url": "https://www.linkedin.com/jobs/view/4260729610",
+"source": "linkedin",
+"posted": "2026-11-28",
+"level": "fresher",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "associateprojectengineeri|aspentechnology",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4260729610"
 }
 ]
 },
@@ -5345,7 +5641,7 @@
 "url": "https://equiniti.wd3.myworkdayjobs.com/en-US/Opportunities/job/Chennai---Unit-1/Junior-RPA-Developer_R18255",
 "source": "indeed",
 "posted": "2026-11-27",
-"level": "fresher",
+"level": "open",
 "skills": [
 "AI/ML",
 "SQL"
@@ -5689,12 +5985,12 @@
 "posted": "2026-11-27",
 "level": "fresher",
 "skills": [
-"Python",
+"AI/ML",
+"HTML/CSS",
 "Java",
 "JavaScript",
-"SQL",
-"HTML/CSS",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": "INR 15000.0–28000.0 monthly",
@@ -6544,11 +6840,11 @@
 "posted": "2026-11-27",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "JavaScript",
+"Python",
 "React",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -6624,8 +6920,8 @@
 "posted": "2026-11-27",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -6801,12 +7097,12 @@
 "posted": "2026-11-27",
 "level": "open",
 "skills": [
-"Python",
-"Java",
-"React",
-"SQL",
+"AI/ML",
 "Arduino/IoT",
-"AI/ML"
+"Java",
+"Python",
+"React",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -6832,8 +7128,8 @@
 "posted": "2026-11-27",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -6859,9 +7155,9 @@
 "posted": "2026-11-27",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -6887,8 +7183,8 @@
 "posted": "2026-11-27",
 "level": "fresher",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -6914,8 +7210,8 @@
 "posted": "2026-11-27",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -6941,8 +7237,8 @@
 "posted": "2026-11-27",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -6968,8 +7264,8 @@
 "posted": "2026-11-27",
 "level": "open",
 "skills": [
-"Embedded C",
-"AI/ML"
+"AI/ML",
+"Embedded C"
 ],
 "experience": null,
 "salary": null,
@@ -7742,11 +8038,11 @@
 "posted": "2026-11-27",
 "level": "fresher",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
 "JavaScript",
-"SQL",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -7823,8 +8119,8 @@
 "posted": "2026-11-27",
 "level": "open",
 "skills": [
-"HTML/CSS",
-"AI/ML"
+"AI/ML",
+"HTML/CSS"
 ],
 "experience": null,
 "salary": null,
@@ -7850,12 +8146,12 @@
 "posted": "2026-11-27",
 "level": "open",
 "skills": [
+"AI/ML",
+"HTML/CSS",
 "Java",
 "JavaScript",
 "React",
-"SQL",
-"HTML/CSS",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -7881,9 +8177,9 @@
 "posted": "2026-11-27",
 "level": "open",
 "skills": [
-"SQL",
+"AI/ML",
 "HTML/CSS",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -8258,8 +8554,8 @@
 "posted": "2026-11-27",
 "level": "open",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -8285,10 +8581,10 @@
 "posted": "2026-11-27",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
 "JavaScript",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -8573,10 +8869,10 @@
 "posted": "2026-11-27",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"SQL",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -8602,10 +8898,10 @@
 "posted": "2026-11-27",
 "level": "fresher",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"SQL",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -8655,8 +8951,8 @@
 "posted": "2026-11-27",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -8682,9 +8978,9 @@
 "posted": "2026-11-27",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -8734,10 +9030,10 @@
 "posted": "2026-11-27",
 "level": "open",
 "skills": [
-"Python",
+"HTML/CSS",
 "Java",
-"SQL",
-"HTML/CSS"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -8969,9 +9265,9 @@
 "posted": "2026-11-27",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -9072,10 +9368,10 @@
 "posted": "2026-11-27",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"SQL",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -9230,8 +9526,8 @@
 "posted": "2026-11-27",
 "level": "open",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -9307,8 +9603,8 @@
 "posted": "2026-11-27",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -9432,8 +9728,8 @@
 "posted": "2026-11-27",
 "level": "open",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -9483,8 +9779,8 @@
 "posted": "2026-11-27",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -9616,8 +9912,8 @@
 "posted": "2026-11-27",
 "level": "fresher",
 "skills": [
-"SQL",
-"Arduino/IoT"
+"Arduino/IoT",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -9643,9 +9939,9 @@
 "posted": "2026-11-27",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -9671,10 +9967,10 @@
 "posted": "2026-11-27",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"SQL",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -9714,6 +10010,127 @@
 {
 "source": "careers",
 "url": "https://jobs.lever.co/jobgether/2f861e2b-a1b6-4d36-aa67-791ec6b9ec88"
+}
+]
+},
+{
+"title": "Associate Software Engineer",
+"company": "Park Place Technologies",
+"location": "Hyderabad, Telangana, India",
+"url": "https://www.linkedin.com/jobs/view/4479110158",
+"source": "linkedin",
+"posted": "2026-11-27",
+"level": "fresher",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "associatesoftwareengineer|parkplacetechnologies",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4479110158"
+}
+]
+},
+{
+"title": "Full Stack Java Developer Junior",
+"company": "Citi",
+"location": "Chennai, Tamil Nadu, India",
+"url": "https://www.linkedin.com/jobs/view/4486919636",
+"source": "linkedin",
+"posted": "2026-11-27",
+"level": "fresher",
+"skills": [
+"Java"
+],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "fullstackjavadeveloperjunior|citi",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4486919636"
+}
+]
+},
+{
+"title": "AI Agent Engineer Intern",
+"company": "Lexsi Labs",
+"location": "Mumbai Metropolitan Region",
+"url": "https://www.linkedin.com/jobs/view/4495337462",
+"source": "linkedin",
+"posted": "2026-11-27",
+"level": "fresher",
+"skills": [
+"AI/ML"
+],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "aiagentengineerintern|lexsilabs",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4495337462"
+}
+]
+},
+{
+"title": "Software Engineering Internship – SI & Open-Source Construction Ecosystem",
+"company": "JERRNI",
+"location": "Bengaluru, Karnataka, India",
+"url": "https://www.linkedin.com/jobs/view/4495355051",
+"source": "linkedin",
+"posted": "2026-11-27",
+"level": "fresher",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "softwareengineeringinternshipsiopensourceconstructionecosystem|jerrni",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4495355051"
+}
+]
+},
+{
+"title": "Software Development and AI Engineering Intern",
+"company": "Curavolv",
+"location": "India",
+"url": "https://www.linkedin.com/jobs/view/4495581034",
+"source": "linkedin",
+"posted": "2026-11-27",
+"level": "fresher",
+"skills": [
+"AI/ML"
+],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "softwaredevelopmentandaiengineeringintern|curavolv",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4495581034"
 }
 ]
 },
@@ -10217,9 +10634,9 @@
 "posted": "2026-11-26",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -10245,11 +10662,11 @@
 "posted": "2026-11-26",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
 "JavaScript",
-"SQL",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -10460,8 +10877,8 @@
 "posted": "2026-11-26",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -10616,8 +11033,8 @@
 "posted": "2026-11-26",
 "level": "open",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -10643,8 +11060,8 @@
 "posted": "2026-11-26",
 "level": "fresher",
 "skills": [
-"Embedded C",
-"AI/ML"
+"AI/ML",
+"Embedded C"
 ],
 "experience": null,
 "salary": null,
@@ -10694,9 +11111,9 @@
 "posted": "2026-11-26",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -10877,8 +11294,8 @@
 "posted": "2026-11-26",
 "level": "open",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -10904,10 +11321,10 @@
 "posted": "2026-11-26",
 "level": "open",
 "skills": [
-"SQL",
-"HTML/CSS",
+"AI/ML",
 "Embedded C",
-"AI/ML"
+"HTML/CSS",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -10933,10 +11350,10 @@
 "posted": "2026-11-26",
 "level": "open",
 "skills": [
-"SQL",
-"HTML/CSS",
+"AI/ML",
 "Embedded C",
-"AI/ML"
+"HTML/CSS",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -10962,9 +11379,9 @@
 "posted": "2026-11-26",
 "level": "open",
 "skills": [
-"SQL",
+"AI/ML",
 "HTML/CSS",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -10990,11 +11407,11 @@
 "posted": "2026-11-26",
 "level": "open",
 "skills": [
-"Python",
-"Java",
-"SQL",
+"AI/ML",
 "HTML/CSS",
-"AI/ML"
+"Java",
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -11020,9 +11437,9 @@
 "posted": "2026-11-26",
 "level": "open",
 "skills": [
-"SQL",
+"AI/ML",
 "HTML/CSS",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -11244,8 +11661,8 @@
 "posted": "2026-11-26",
 "level": "fresher",
 "skills": [
-"Python",
-"Java"
+"Java",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -11347,9 +11764,9 @@
 "posted": "2026-11-26",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -11522,8 +11939,8 @@
 "posted": "2026-11-26",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -11597,8 +12014,8 @@
 "posted": "2026-11-26",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -11650,8 +12067,8 @@
 "posted": "2026-11-26",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -11677,8 +12094,8 @@
 "posted": "2026-11-26",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -11704,10 +12121,10 @@
 "posted": "2026-11-26",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"React",
-"AI/ML"
+"Python",
+"React"
 ],
 "experience": null,
 "salary": null,
@@ -11733,10 +12150,10 @@
 "posted": "2026-11-26",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"React",
-"AI/ML"
+"Python",
+"React"
 ],
 "experience": null,
 "salary": null,
@@ -11975,9 +12392,9 @@
 "posted": "2026-11-26",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -12003,9 +12420,9 @@
 "posted": "2026-11-26",
 "level": "fresher",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -12031,10 +12448,10 @@
 "posted": "2026-11-26",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"SQL",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -12086,10 +12503,10 @@
 "posted": "2026-11-26",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"SQL",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -12141,11 +12558,11 @@
 "posted": "2026-11-26",
 "level": "fresher",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
 "JavaScript",
-"SQL",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -12171,9 +12588,9 @@
 "posted": "2026-11-26",
 "level": "fresher",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -12199,10 +12616,10 @@
 "posted": "2026-11-26",
 "level": "fresher",
 "skills": [
-"JavaScript",
-"SQL",
+"AI/ML",
 "HTML/CSS",
-"AI/ML"
+"JavaScript",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -12329,9 +12746,9 @@
 "posted": "2026-11-26",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -12383,10 +12800,10 @@
 "posted": "2026-11-26",
 "level": "open",
 "skills": [
+"Embedded C",
 "Python",
 "React",
-"SQL",
-"Embedded C"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -12713,10 +13130,10 @@
 "posted": "2026-11-26",
 "level": "open",
 "skills": [
-"Python",
-"SQL",
+"AI/ML",
 "HTML/CSS",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -12796,9 +13213,9 @@
 "posted": "2026-11-26",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -12975,8 +13392,8 @@
 "posted": "2026-11-26",
 "level": "open",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -13002,11 +13419,11 @@
 "posted": "2026-11-26",
 "level": "fresher",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
 "JavaScript",
-"SQL",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -13058,8 +13475,8 @@
 "posted": "2026-11-26",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -13085,8 +13502,8 @@
 "posted": "2026-11-26",
 "level": "fresher",
 "skills": [
-"Python",
 "Java",
+"Python",
 "SQL"
 ],
 "experience": null,
@@ -13166,9 +13583,9 @@
 "posted": "2026-11-26",
 "level": "open",
 "skills": [
+"AI/ML",
 "JavaScript",
-"React",
-"AI/ML"
+"React"
 ],
 "experience": null,
 "salary": null,
@@ -13250,8 +13667,8 @@
 "posted": "2026-11-26",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -13325,9 +13742,9 @@
 "posted": "2026-11-26",
 "level": "fresher",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -13377,9 +13794,9 @@
 "posted": "2026-11-26",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -13455,8 +13872,8 @@
 "posted": "2026-11-26",
 "level": "open",
 "skills": [
-"React",
-"AI/ML"
+"AI/ML",
+"React"
 ],
 "experience": null,
 "salary": null,
@@ -13628,9 +14045,9 @@
 "posted": "2026-11-26",
 "level": "fresher",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -13730,9 +14147,9 @@
 "posted": "2026-11-26",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -13782,10 +14199,10 @@
 "posted": "2026-11-26",
 "level": "fresher",
 "skills": [
-"JavaScript",
-"React",
+"AI/ML",
 "HTML/CSS",
-"AI/ML"
+"JavaScript",
+"React"
 ],
 "experience": null,
 "salary": null,
@@ -13811,8 +14228,8 @@
 "posted": "2026-11-26",
 "level": "open",
 "skills": [
-"Embedded C",
-"AI/ML"
+"AI/ML",
+"Embedded C"
 ],
 "experience": null,
 "salary": null,
@@ -13838,8 +14255,8 @@
 "posted": "2026-11-26",
 "level": "open",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -13865,8 +14282,8 @@
 "posted": "2026-11-26",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -13892,10 +14309,10 @@
 "posted": "2026-11-26",
 "level": "open",
 "skills": [
+"AI/ML",
 "Java",
 "JavaScript",
-"React",
-"AI/ML"
+"React"
 ],
 "experience": null,
 "salary": null,
@@ -13971,8 +14388,8 @@
 "posted": "2026-11-26",
 "level": "open",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -14098,8 +14515,8 @@
 "posted": "2026-11-26",
 "level": "open",
 "skills": [
-"React",
-"AI/ML"
+"AI/ML",
+"React"
 ],
 "experience": null,
 "salary": null,
@@ -14281,8 +14698,8 @@
 "posted": "2026-11-25",
 "level": "open",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -14565,8 +14982,8 @@
 "posted": "2026-11-25",
 "level": "fresher",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -14592,10 +15009,10 @@
 "posted": "2026-11-25",
 "level": "open",
 "skills": [
-"Python",
-"Embedded C",
+"AI/ML",
 "Arduino/IoT",
-"AI/ML"
+"Embedded C",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -14621,10 +15038,10 @@
 "posted": "2026-11-25",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
 "JavaScript",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -14676,9 +15093,9 @@
 "posted": "2026-11-25",
 "level": "fresher",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -14754,8 +15171,8 @@
 "posted": "2026-11-25",
 "level": "fresher",
 "skills": [
-"Python",
-"Java"
+"Java",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -14981,8 +15398,8 @@
 "posted": "2026-11-25",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -15032,8 +15449,8 @@
 "posted": "2026-11-25",
 "level": "open",
 "skills": [
-"HTML/CSS",
-"AI/ML"
+"AI/ML",
+"HTML/CSS"
 ],
 "experience": null,
 "salary": null,
@@ -15133,9 +15550,9 @@
 "posted": "2026-11-25",
 "level": "open",
 "skills": [
-"Python",
 "Java",
 "JavaScript",
+"Python",
 "SQL"
 ],
 "experience": null,
@@ -15386,9 +15803,9 @@
 "posted": "2026-11-25",
 "level": "fresher",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -15563,8 +15980,8 @@
 "posted": "2026-11-25",
 "level": "open",
 "skills": [
-"HTML/CSS",
-"AI/ML"
+"AI/ML",
+"HTML/CSS"
 ],
 "experience": null,
 "salary": null,
@@ -15693,9 +16110,9 @@
 "posted": "2026-11-25",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -15721,8 +16138,8 @@
 "posted": "2026-11-25",
 "level": "open",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -15748,9 +16165,9 @@
 "posted": "2026-11-25",
 "level": "fresher",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -15776,8 +16193,8 @@
 "posted": "2026-11-25",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -16235,10 +16652,10 @@
 "posted": "2026-11-25",
 "level": "open",
 "skills": [
+"HTML/CSS",
 "Java",
 "JavaScript",
-"SQL",
-"HTML/CSS"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -16264,8 +16681,8 @@
 "posted": "2026-11-25",
 "level": "fresher",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -16441,9 +16858,9 @@
 "posted": "2026-11-25",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -16620,9 +17037,9 @@
 "posted": "2026-11-25",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -16749,9 +17166,9 @@
 "posted": "2026-11-25",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Embedded C",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -16925,10 +17342,10 @@
 "posted": "2026-11-25",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "JavaScript",
-"React",
-"AI/ML"
+"Python",
+"React"
 ],
 "experience": null,
 "salary": null,
@@ -16954,10 +17371,10 @@
 "posted": "2026-11-25",
 "level": "fresher",
 "skills": [
+"AI/ML",
 "Java",
 "JavaScript",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -16983,9 +17400,9 @@
 "posted": "2026-11-25",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -17011,9 +17428,9 @@
 "posted": "2026-11-25",
 "level": "open",
 "skills": [
-"Python",
 "Java",
-"JavaScript"
+"JavaScript",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -17261,9 +17678,9 @@
 "posted": "2026-11-25",
 "level": "fresher",
 "skills": [
-"Python",
 "Java",
-"JavaScript"
+"JavaScript",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -17289,9 +17706,9 @@
 "posted": "2026-11-25",
 "level": "open",
 "skills": [
-"SQL",
+"AI/ML",
 "Embedded C",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -17343,11 +17760,11 @@
 "posted": "2026-11-25",
 "level": "open",
 "skills": [
+"HTML/CSS",
 "Java",
 "JavaScript",
 "React",
-"SQL",
-"HTML/CSS"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -17373,9 +17790,9 @@
 "posted": "2026-11-25",
 "level": "fresher",
 "skills": [
+"AI/ML",
 "Java",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -17401,9 +17818,9 @@
 "posted": "2026-11-25",
 "level": "fresher",
 "skills": [
+"AI/ML",
 "Java",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -17655,9 +18072,9 @@
 "posted": "2026-11-25",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -17707,8 +18124,8 @@
 "posted": "2026-11-25",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -17758,10 +18175,10 @@
 "posted": "2026-11-25",
 "level": "open",
 "skills": [
-"Python",
-"SQL",
+"AI/ML",
 "Embedded C",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -17787,9 +18204,9 @@
 "posted": "2026-11-25",
 "level": "fresher",
 "skills": [
-"React",
+"AI/ML",
 "HTML/CSS",
-"AI/ML"
+"React"
 ],
 "experience": null,
 "salary": null,
@@ -17943,8 +18360,8 @@
 "posted": "2026-11-25",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -18152,8 +18569,8 @@
 "posted": "2026-11-25",
 "level": "open",
 "skills": [
-"Python",
-"Embedded C"
+"Embedded C",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -18179,9 +18596,9 @@
 "posted": "2026-11-25",
 "level": "open",
 "skills": [
-"React",
+"Arduino/IoT",
 "Embedded C",
-"Arduino/IoT"
+"React"
 ],
 "experience": null,
 "salary": null,
@@ -18207,9 +18624,9 @@
 "posted": "2026-11-25",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -18461,13 +18878,13 @@
 "posted": "2026-11-24",
 "level": "fresher",
 "skills": [
-"Python",
+"AI/ML",
+"Arduino/IoT",
+"Embedded C",
 "Java",
 "JavaScript",
-"React",
-"Embedded C",
-"Arduino/IoT",
-"AI/ML"
+"Python",
+"React"
 ],
 "experience": null,
 "salary": null,
@@ -18493,9 +18910,9 @@
 "posted": "2026-11-24",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Embedded C",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -18521,9 +18938,9 @@
 "posted": "2026-11-24",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -18549,8 +18966,8 @@
 "posted": "2026-11-24",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -18679,9 +19096,9 @@
 "posted": "2026-11-24",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -18760,6 +19177,7 @@
 "skills": [
 "AI/ML",
 "Java",
+"Python",
 "React"
 ],
 "experience": null,
@@ -18888,8 +19306,8 @@
 "posted": "2026-11-24",
 "level": "open",
 "skills": [
-"HTML/CSS",
-"AI/ML"
+"AI/ML",
+"HTML/CSS"
 ],
 "experience": null,
 "salary": null,
@@ -18915,8 +19333,8 @@
 "posted": "2026-11-24",
 "level": "open",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -18973,9 +19391,9 @@
 "posted": "2026-11-24",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -19025,7 +19443,8 @@
 "posted": "2026-11-24",
 "level": "open",
 "skills": [
-"AI/ML"
+"AI/ML",
+"Arduino/IoT"
 ],
 "experience": null,
 "salary": null,
@@ -19077,8 +19496,8 @@
 "posted": "2026-11-24",
 "level": "open",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -19184,8 +19603,8 @@
 "posted": "2026-11-24",
 "level": "open",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -19238,8 +19657,8 @@
 "posted": "2026-11-24",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -19265,8 +19684,8 @@
 "posted": "2026-11-24",
 "level": "open",
 "skills": [
-"Python",
 "Java",
+"Python",
 "React"
 ],
 "experience": null,
@@ -19443,9 +19862,9 @@
 "posted": "2026-11-24",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -19651,8 +20070,8 @@
 "posted": "2026-11-24",
 "level": "open",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -19678,10 +20097,10 @@
 "posted": "2026-11-24",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"SQL",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -19733,8 +20152,8 @@
 "posted": "2026-11-24",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -19786,10 +20205,10 @@
 "posted": "2026-11-24",
 "level": "open",
 "skills": [
-"JavaScript",
-"React",
+"AI/ML",
 "HTML/CSS",
-"AI/ML"
+"JavaScript",
+"React"
 ],
 "experience": null,
 "salary": null,
@@ -19897,8 +20316,8 @@
 "posted": "2026-11-24",
 "level": "open",
 "skills": [
-"Python",
-"JavaScript"
+"JavaScript",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -19924,9 +20343,9 @@
 "posted": "2026-11-24",
 "level": "fresher",
 "skills": [
-"Python",
+"AI/ML",
 "Embedded C",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -20178,11 +20597,11 @@
 "posted": "2026-11-24",
 "level": "open",
 "skills": [
+"AI/ML",
+"HTML/CSS",
 "Java",
 "React",
-"SQL",
-"HTML/CSS",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -20308,9 +20727,9 @@
 "posted": "2026-11-24",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -20460,8 +20879,8 @@
 "posted": "2026-11-24",
 "level": "open",
 "skills": [
-"JavaScript",
-"AI/ML"
+"AI/ML",
+"JavaScript"
 ],
 "experience": null,
 "salary": null,
@@ -20535,8 +20954,8 @@
 "posted": "2026-11-24",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -20638,8 +21057,8 @@
 "posted": "2026-11-24",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -20739,8 +21158,8 @@
 "posted": "2026-11-24",
 "level": "open",
 "skills": [
-"SQL",
-"Embedded C"
+"Embedded C",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -20870,8 +21289,8 @@
 "posted": "2026-11-24",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -20969,9 +21388,9 @@
 "posted": "2026-11-24",
 "level": "open",
 "skills": [
+"AI/ML",
 "Java",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -21049,8 +21468,8 @@
 "posted": "2026-11-24",
 "level": "open",
 "skills": [
-"Java",
-"AI/ML"
+"AI/ML",
+"Java"
 ],
 "experience": null,
 "salary": null,
@@ -21076,9 +21495,9 @@
 "posted": "2026-11-24",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "JavaScript",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -21104,9 +21523,9 @@
 "posted": "2026-11-24",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -21132,10 +21551,10 @@
 "posted": "2026-11-24",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"SQL",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -21239,9 +21658,9 @@
 "posted": "2026-11-24",
 "level": "open",
 "skills": [
-"SQL",
+"AI/ML",
 "HTML/CSS",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -21267,10 +21686,10 @@
 "posted": "2026-11-24",
 "level": "open",
 "skills": [
-"JavaScript",
-"React",
+"AI/ML",
 "HTML/CSS",
-"AI/ML"
+"JavaScript",
+"React"
 ],
 "experience": null,
 "salary": null,
@@ -21468,9 +21887,9 @@
 "posted": "2026-11-24",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "JavaScript",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -21522,8 +21941,8 @@
 "posted": "2026-11-24",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -21549,8 +21968,8 @@
 "posted": "2026-11-24",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -21602,8 +22021,8 @@
 "posted": "2026-11-23",
 "level": "open",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -21656,8 +22075,8 @@
 "posted": "2026-11-23",
 "level": "fresher",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -21707,9 +22126,9 @@
 "posted": "2026-11-23",
 "level": "open",
 "skills": [
+"AI/ML",
 "Java",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -21735,10 +22154,10 @@
 "posted": "2026-11-23",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
 "JavaScript",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -21918,9 +22337,9 @@
 "posted": "2026-11-23",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Embedded C",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -22260,8 +22679,8 @@
 "posted": "2026-11-23",
 "level": "fresher",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -22287,9 +22706,9 @@
 "posted": "2026-11-23",
 "level": "fresher",
 "skills": [
-"Python",
+"AI/ML",
 "JavaScript",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -22339,12 +22758,12 @@
 "posted": "2026-11-23",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
 "JavaScript",
+"Python",
 "React",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -22370,8 +22789,8 @@
 "posted": "2026-11-23",
 "level": "open",
 "skills": [
-"JavaScript",
-"AI/ML"
+"AI/ML",
+"JavaScript"
 ],
 "experience": null,
 "salary": null,
@@ -22519,9 +22938,9 @@
 "posted": "2026-11-23",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Arduino/IoT",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -22627,9 +23046,9 @@
 "posted": "2026-11-23",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -22755,10 +23174,10 @@
 "posted": "2026-11-23",
 "level": "open",
 "skills": [
-"Python",
-"Java",
+"AI/ML",
 "HTML/CSS",
-"AI/ML"
+"Java",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -22784,9 +23203,9 @@
 "posted": "2026-11-23",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "JavaScript",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -22890,8 +23309,8 @@
 "posted": "2026-11-23",
 "level": "open",
 "skills": [
-"HTML/CSS",
-"AI/ML"
+"AI/ML",
+"HTML/CSS"
 ],
 "experience": null,
 "salary": null,
@@ -22917,10 +23336,10 @@
 "posted": "2026-11-23",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
 "JavaScript",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -22946,10 +23365,10 @@
 "posted": "2026-11-23",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"SQL",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -22975,9 +23394,9 @@
 "posted": "2026-11-23",
 "level": "open",
 "skills": [
+"AI/ML",
 "Java",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -23080,8 +23499,8 @@
 "posted": "2026-11-23",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -23107,8 +23526,8 @@
 "posted": "2026-11-23",
 "level": "open",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -23208,9 +23627,9 @@
 "posted": "2026-11-23",
 "level": "fresher",
 "skills": [
+"Embedded C",
 "Python",
-"SQL",
-"Embedded C"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -23236,9 +23655,9 @@
 "posted": "2026-11-23",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -23288,8 +23707,8 @@
 "posted": "2026-11-23",
 "level": "open",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -23315,9 +23734,9 @@
 "posted": "2026-11-23",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "JavaScript",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -23343,10 +23762,10 @@
 "posted": "2026-11-23",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "JavaScript",
-"SQL",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -23424,8 +23843,8 @@
 "posted": "2026-11-23",
 "level": "open",
 "skills": [
-"HTML/CSS",
-"AI/ML"
+"AI/ML",
+"HTML/CSS"
 ],
 "experience": null,
 "salary": null,
@@ -23625,8 +24044,8 @@
 "posted": "2026-11-23",
 "level": "fresher",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -23748,9 +24167,9 @@
 "posted": "2026-11-23",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "JavaScript",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -23802,9 +24221,9 @@
 "posted": "2026-11-23",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -23854,8 +24273,8 @@
 "posted": "2026-11-23",
 "level": "fresher",
 "skills": [
-"Python",
 "Java",
+"Python",
 "React",
 "SQL"
 ],
@@ -24089,9 +24508,9 @@
 "posted": "2026-11-23",
 "level": "open",
 "skills": [
+"AI/ML",
 "JavaScript",
-"React",
-"AI/ML"
+"React"
 ],
 "experience": null,
 "salary": null,
@@ -24297,9 +24716,9 @@
 "posted": "2026-11-23",
 "level": "open",
 "skills": [
+"AI/ML",
 "JavaScript",
-"React",
-"AI/ML"
+"React"
 ],
 "experience": null,
 "salary": null,
@@ -24351,9 +24770,9 @@
 "posted": "2026-11-23",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "JavaScript",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -24457,8 +24876,8 @@
 "posted": "2026-11-23",
 "level": "open",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -24664,9 +25083,9 @@
 "posted": "2026-11-21",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Embedded C",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -24814,8 +25233,8 @@
 "posted": "2026-11-21",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -24841,9 +25260,9 @@
 "posted": "2026-11-20",
 "level": "open",
 "skills": [
-"Python",
 "Java",
-"JavaScript"
+"JavaScript",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -24917,13 +25336,13 @@
 "posted": "2026-11-20",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
+"HTML/CSS",
 "Java",
 "JavaScript",
+"Python",
 "React",
-"SQL",
-"HTML/CSS",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -25001,8 +25420,8 @@
 "posted": "2026-11-20",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -25054,8 +25473,8 @@
 "posted": "2026-11-20",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -25182,8 +25601,8 @@
 "posted": "2026-11-20",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -25235,8 +25654,8 @@
 "posted": "2026-11-20",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -25262,9 +25681,9 @@
 "posted": "2026-11-20",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -25437,7 +25856,10 @@
 "level": "open",
 "skills": [
 "AI/ML",
-"Python"
+"Java",
+"JavaScript",
+"Python",
+"React"
 ],
 "experience": null,
 "salary": null,
@@ -25489,8 +25911,8 @@
 "posted": "2026-11-20",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -25614,9 +26036,9 @@
 "posted": "2026-11-20",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "HTML/CSS",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -25642,9 +26064,9 @@
 "posted": "2026-11-20",
 "level": "open",
 "skills": [
-"SQL",
+"AI/ML",
 "HTML/CSS",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -25670,8 +26092,8 @@
 "posted": "2026-11-20",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -25999,10 +26421,10 @@
 "posted": "2026-11-20",
 "level": "open",
 "skills": [
+"AI/ML",
 "Java",
 "JavaScript",
-"React",
-"AI/ML"
+"React"
 ],
 "experience": null,
 "salary": null,
@@ -26028,9 +26450,9 @@
 "posted": "2026-11-20",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -26056,8 +26478,8 @@
 "posted": "2026-11-20",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -26109,9 +26531,9 @@
 "posted": "2026-11-20",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "HTML/CSS",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -26137,12 +26559,12 @@
 "posted": "2026-11-20",
 "level": "fresher",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
 "JavaScript",
+"Python",
 "React",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -26242,8 +26664,8 @@
 "posted": "2026-11-20",
 "level": "fresher",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -26326,9 +26748,9 @@
 "posted": "2026-11-20",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -26380,10 +26802,10 @@
 "posted": "2026-11-20",
 "level": "open",
 "skills": [
-"JavaScript",
-"React",
+"AI/ML",
 "HTML/CSS",
-"AI/ML"
+"JavaScript",
+"React"
 ],
 "experience": null,
 "salary": null,
@@ -26457,8 +26879,8 @@
 "posted": "2026-11-20",
 "level": "open",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -26511,9 +26933,9 @@
 "posted": "2026-11-20",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -26539,12 +26961,12 @@
 "posted": "2026-11-20",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
 "JavaScript",
+"Python",
 "React",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -26796,9 +27218,9 @@
 "posted": "2026-11-20",
 "level": "open",
 "skills": [
+"AI/ML",
 "Java",
-"JavaScript",
-"AI/ML"
+"JavaScript"
 ],
 "experience": null,
 "salary": null,
@@ -26953,9 +27375,9 @@
 "posted": "2026-11-19",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -27031,8 +27453,8 @@
 "posted": "2026-11-19",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -27058,8 +27480,8 @@
 "posted": "2026-11-19",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -27135,8 +27557,8 @@
 "posted": "2026-11-19",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -27212,8 +27634,8 @@
 "posted": "2026-11-19",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -27317,8 +27739,8 @@
 "posted": "2026-11-19",
 "level": "open",
 "skills": [
-"Embedded C",
-"AI/ML"
+"AI/ML",
+"Embedded C"
 ],
 "experience": null,
 "salary": null,
@@ -27368,8 +27790,8 @@
 "posted": "2026-11-19",
 "level": "open",
 "skills": [
-"HTML/CSS",
-"AI/ML"
+"AI/ML",
+"HTML/CSS"
 ],
 "experience": null,
 "salary": null,
@@ -27422,8 +27844,8 @@
 "posted": "2026-11-19",
 "level": "fresher",
 "skills": [
-"HTML/CSS",
-"AI/ML"
+"AI/ML",
+"HTML/CSS"
 ],
 "experience": null,
 "salary": null,
@@ -27449,10 +27871,10 @@
 "posted": "2026-11-19",
 "level": "open",
 "skills": [
-"Python",
-"SQL",
+"AI/ML",
 "HTML/CSS",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -27574,8 +27996,8 @@
 "posted": "2026-11-19",
 "level": "open",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -27681,8 +28103,8 @@
 "posted": "2026-11-19",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -27783,12 +28205,12 @@
 "posted": "2026-11-19",
 "level": "open",
 "skills": [
-"Python",
-"JavaScript",
-"React",
-"SQL",
+"AI/ML",
 "HTML/CSS",
-"AI/ML"
+"JavaScript",
+"Python",
+"React",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -27838,9 +28260,9 @@
 "posted": "2026-11-19",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Embedded C",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -27893,10 +28315,10 @@
 "posted": "2026-11-19",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
 "React",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -27922,8 +28344,8 @@
 "posted": "2026-11-19",
 "level": "open",
 "skills": [
-"Python",
-"Embedded C"
+"Embedded C",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -27949,9 +28371,9 @@
 "posted": "2026-11-19",
 "level": "open",
 "skills": [
+"AI/ML",
 "JavaScript",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -28027,10 +28449,10 @@
 "posted": "2026-11-19",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
 "React",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -28056,10 +28478,10 @@
 "posted": "2026-11-19",
 "level": "open",
 "skills": [
-"Python",
-"SQL",
+"AI/ML",
 "HTML/CSS",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -28111,9 +28533,9 @@
 "posted": "2026-11-19",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -28139,8 +28561,8 @@
 "posted": "2026-11-19",
 "level": "open",
 "skills": [
-"Python",
-"Java"
+"Java",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -28219,10 +28641,10 @@
 "posted": "2026-11-19",
 "level": "fresher",
 "skills": [
-"Python",
+"HTML/CSS",
 "JavaScript",
-"SQL",
-"HTML/CSS"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -28248,10 +28670,10 @@
 "posted": "2026-11-19",
 "level": "open",
 "skills": [
-"Python",
+"HTML/CSS",
 "JavaScript",
-"SQL",
-"HTML/CSS"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -28351,9 +28773,9 @@
 "posted": "2026-11-19",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -28379,9 +28801,9 @@
 "posted": "2026-11-19",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -28407,9 +28829,9 @@
 "posted": "2026-11-19",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -28483,9 +28905,9 @@
 "posted": "2026-11-19",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "JavaScript",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -28511,8 +28933,8 @@
 "posted": "2026-11-19",
 "level": "fresher",
 "skills": [
-"Python",
-"Embedded C"
+"Embedded C",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -28710,9 +29132,9 @@
 "posted": "2026-11-19",
 "level": "fresher",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -28738,12 +29160,12 @@
 "posted": "2026-11-19",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
 "JavaScript",
+"Python",
 "React",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -28769,8 +29191,8 @@
 "posted": "2026-11-19",
 "level": "open",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -28926,8 +29348,8 @@
 "posted": "2026-11-19",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -29204,7 +29626,7 @@
 "url": "https://theapexgroup.wd3.myworkdayjobs.com/apexgroupcareers/job/Bangalore---North/Analyst---Business-Services_JR-0025357-1",
 "source": "careers",
 "posted": "2026-11-18",
-"level": "open",
+"level": "fresher",
 "skills": [],
 "experience": null,
 "salary": null,
@@ -29334,10 +29756,10 @@
 "posted": "2026-11-18",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"SQL",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -29418,10 +29840,10 @@
 "posted": "2026-11-18",
 "level": "open",
 "skills": [
-"Python",
-"SQL",
+"AI/ML",
 "HTML/CSS",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -29447,8 +29869,8 @@
 "posted": "2026-11-18",
 "level": "open",
 "skills": [
-"HTML/CSS",
-"AI/ML"
+"AI/ML",
+"HTML/CSS"
 ],
 "experience": null,
 "salary": null,
@@ -29716,9 +30138,9 @@
 "posted": "2026-11-18",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -29792,9 +30214,9 @@
 "posted": "2026-11-18",
 "level": "fresher",
 "skills": [
-"SQL",
+"AI/ML",
 "Embedded C",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -29844,9 +30266,9 @@
 "posted": "2026-11-18",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -29951,10 +30373,10 @@
 "posted": "2026-11-18",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"SQL",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -30104,8 +30526,8 @@
 "posted": "2026-11-18",
 "level": "open",
 "skills": [
-"HTML/CSS",
-"AI/ML"
+"AI/ML",
+"HTML/CSS"
 ],
 "experience": null,
 "salary": null,
@@ -30183,8 +30605,8 @@
 "posted": "2026-11-18",
 "level": "open",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -30210,8 +30632,8 @@
 "posted": "2026-11-18",
 "level": "open",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -30562,10 +30984,10 @@
 "posted": "2026-11-18",
 "level": "fresher",
 "skills": [
-"Python",
-"SQL",
+"AI/ML",
 "Arduino/IoT",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -30670,9 +31092,9 @@
 "posted": "2026-11-18",
 "level": "fresher",
 "skills": [
-"Python",
+"AI/ML",
 "JavaScript",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -30722,8 +31144,8 @@
 "posted": "2026-11-18",
 "level": "open",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -30773,9 +31195,9 @@
 "posted": "2026-11-18",
 "level": "open",
 "skills": [
+"AI/ML",
 "Java",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -30828,9 +31250,9 @@
 "posted": "2026-11-18",
 "level": "fresher",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -30928,9 +31350,9 @@
 "posted": "2026-11-18",
 "level": "fresher",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -31138,9 +31560,9 @@
 "posted": "2026-11-17",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -31166,9 +31588,9 @@
 "posted": "2026-11-17",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -31367,8 +31789,8 @@
 "posted": "2026-11-17",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -31394,8 +31816,8 @@
 "posted": "2026-11-17",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -31421,9 +31843,9 @@
 "posted": "2026-11-17",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Arduino/IoT",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -31576,8 +31998,8 @@
 "posted": "2026-11-17",
 "level": "open",
 "skills": [
-"JavaScript",
-"HTML/CSS"
+"HTML/CSS",
+"JavaScript"
 ],
 "experience": null,
 "salary": null,
@@ -31629,9 +32051,9 @@
 "posted": "2026-11-17",
 "level": "open",
 "skills": [
-"SQL",
+"AI/ML",
 "Embedded C",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -31790,8 +32212,8 @@
 "posted": "2026-11-17",
 "level": "open",
 "skills": [
-"HTML/CSS",
-"AI/ML"
+"AI/ML",
+"HTML/CSS"
 ],
 "experience": null,
 "salary": null,
@@ -31817,8 +32239,8 @@
 "posted": "2026-11-17",
 "level": "open",
 "skills": [
-"HTML/CSS",
-"AI/ML"
+"AI/ML",
+"HTML/CSS"
 ],
 "experience": null,
 "salary": null,
@@ -31844,9 +32266,9 @@
 "posted": "2026-11-17",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -31974,9 +32396,9 @@
 "posted": "2026-11-17",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Embedded C",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -32002,9 +32424,9 @@
 "posted": "2026-11-17",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Embedded C",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -32154,11 +32576,11 @@
 "posted": "2026-11-17",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
 "JavaScript",
-"React",
-"AI/ML"
+"Python",
+"React"
 ],
 "experience": null,
 "salary": null,
@@ -32260,10 +32682,10 @@
 "posted": "2026-11-17",
 "level": "fresher",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"SQL",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -32315,9 +32737,9 @@
 "posted": "2026-11-17",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -32393,8 +32815,8 @@
 "posted": "2026-11-17",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -32595,8 +33017,8 @@
 "posted": "2026-11-17",
 "level": "open",
 "skills": [
-"Java",
-"AI/ML"
+"AI/ML",
+"Java"
 ],
 "experience": null,
 "salary": null,
@@ -32622,8 +33044,8 @@
 "posted": "2026-11-17",
 "level": "open",
 "skills": [
-"Java",
-"AI/ML"
+"AI/ML",
+"Java"
 ],
 "experience": null,
 "salary": null,
@@ -32726,8 +33148,8 @@
 "posted": "2026-11-17",
 "level": "open",
 "skills": [
-"React",
-"AI/ML"
+"AI/ML",
+"React"
 ],
 "experience": null,
 "salary": null,
@@ -32828,10 +33250,10 @@
 "posted": "2026-11-17",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"SQL",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -32936,9 +33358,9 @@
 "posted": "2026-11-17",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -32990,8 +33412,8 @@
 "posted": "2026-11-17",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -33017,8 +33439,8 @@
 "posted": "2026-11-17",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -33096,10 +33518,10 @@
 "posted": "2026-11-17",
 "level": "open",
 "skills": [
+"AI/ML",
 "JavaScript",
 "React",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -33225,9 +33647,9 @@
 "posted": "2026-11-17",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -33253,9 +33675,9 @@
 "posted": "2026-11-17",
 "level": "fresher",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -33281,9 +33703,9 @@
 "posted": "2026-11-17",
 "level": "open",
 "skills": [
-"Python",
+"Embedded C",
 "JavaScript",
-"Embedded C"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -33582,8 +34004,8 @@
 "posted": "2026-11-16",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -33609,8 +34031,8 @@
 "posted": "2026-11-16",
 "level": "open",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -33636,9 +34058,9 @@
 "posted": "2026-11-16",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -33664,9 +34086,9 @@
 "posted": "2026-11-16",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -33850,9 +34272,9 @@
 "posted": "2026-11-16",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -34151,9 +34573,9 @@
 "posted": "2026-11-16",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Embedded C",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -34205,9 +34627,9 @@
 "posted": "2026-11-16",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Embedded C",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -34257,9 +34679,9 @@
 "posted": "2026-11-16",
 "level": "fresher",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -34385,8 +34807,8 @@
 "posted": "2026-11-16",
 "level": "open",
 "skills": [
-"HTML/CSS",
-"AI/ML"
+"AI/ML",
+"HTML/CSS"
 ],
 "experience": null,
 "salary": null,
@@ -34412,8 +34834,8 @@
 "posted": "2026-11-16",
 "level": "open",
 "skills": [
-"HTML/CSS",
-"AutoCAD"
+"AutoCAD",
+"HTML/CSS"
 ],
 "experience": null,
 "salary": null,
@@ -34439,9 +34861,9 @@
 "posted": "2026-11-16",
 "level": "open",
 "skills": [
-"SQL",
+"AI/ML",
 "HTML/CSS",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -34539,8 +34961,8 @@
 "posted": "2026-11-16",
 "level": "open",
 "skills": [
-"Python",
 "Java",
+"Python",
 "SQL"
 ],
 "experience": null,
@@ -34595,8 +35017,8 @@
 "posted": "2026-11-16",
 "level": "open",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -34696,8 +35118,8 @@
 "posted": "2026-11-16",
 "level": "open",
 "skills": [
-"Python",
-"Embedded C"
+"Embedded C",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -34723,8 +35145,8 @@
 "posted": "2026-11-16",
 "level": "open",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -34998,10 +35420,10 @@
 "posted": "2026-11-16",
 "level": "open",
 "skills": [
-"Python",
-"Embedded C",
+"AI/ML",
 "Arduino/IoT",
-"AI/ML"
+"Embedded C",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -35278,8 +35700,8 @@
 "posted": "2026-11-15",
 "level": "fresher",
 "skills": [
-"Python",
 "Java",
+"Python",
 "SQL"
 ],
 "experience": null,
@@ -35306,9 +35728,9 @@
 "posted": "2026-11-15",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -35456,9 +35878,9 @@
 "posted": "2026-11-13",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -35484,9 +35906,9 @@
 "posted": "2026-11-13",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -35612,11 +36034,13 @@
 "source": "careers",
 "posted": "2026-11-13",
 "level": "open",
-"skills": [],
+"skills": [
+"Python"
+],
 "experience": null,
 "salary": null,
 "remote": false,
-"snippet": null,
+"snippet": "Job Description Purpose of the role To design, develop and improve software, utilising various engineering methodologies, that provides business, platform, and technology capabilities for our customers and colleagues. Accountabilities Development and delivery of high-quality software solutions by using industry aligned programming languages, frameworks, and tools. Ensuring that code is scalable, maintainable, and opt…",
 "platform": "workday",
 "id": "devopsengineer|barclays",
 "first_seen": "2026-11-29",
@@ -35785,8 +36209,8 @@
 "posted": "2026-11-13",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -35812,9 +36236,9 @@
 "posted": "2026-11-13",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -35920,8 +36344,8 @@
 "posted": "2026-11-13",
 "level": "open",
 "skills": [
-"Python",
 "Java",
+"Python",
 "SQL"
 ],
 "experience": null,
@@ -36099,9 +36523,9 @@
 "posted": "2026-11-13",
 "level": "fresher",
 "skills": [
-"SQL",
+"AI/ML",
 "HTML/CSS",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -36127,8 +36551,8 @@
 "posted": "2026-11-13",
 "level": "open",
 "skills": [
-"JavaScript",
-"HTML/CSS"
+"HTML/CSS",
+"JavaScript"
 ],
 "experience": null,
 "salary": null,
@@ -36204,8 +36628,8 @@
 "posted": "2026-11-13",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -36255,8 +36679,8 @@
 "posted": "2026-11-13",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -36282,11 +36706,11 @@
 "posted": "2026-11-13",
 "level": "open",
 "skills": [
-"Python",
-"JavaScript",
-"React",
+"AI/ML",
 "HTML/CSS",
-"AI/ML"
+"JavaScript",
+"Python",
+"React"
 ],
 "experience": null,
 "salary": null,
@@ -36312,8 +36736,8 @@
 "posted": "2026-11-13",
 "level": "open",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -36339,9 +36763,9 @@
 "posted": "2026-11-13",
 "level": "open",
 "skills": [
-"JavaScript",
+"AI/ML",
 "HTML/CSS",
-"AI/ML"
+"JavaScript"
 ],
 "experience": null,
 "salary": null,
@@ -36393,9 +36817,9 @@
 "posted": "2026-11-13",
 "level": "fresher",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -36546,10 +36970,10 @@
 "posted": "2026-11-13",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"SQL",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -36602,7 +37026,7 @@
 "experience": null,
 "salary": null,
 "remote": false,
-"snippet": null,
+"snippet": "Location: Chennai, Tamil Nadu, India Job ID: R0149080 Date Posted: 2026-11-12 Company Name: HITACHI ENERGY TECHNOLOGY SERVICES PRIVATE LIMITED Profession (Job Category): Engineering &amp; Science Job Schedule: Full time Remote: No Job Description: · Preparation of Single Line Diagram/Protection Single Line Diagram. · Preparation of Panel Layout and BOM · Preparation of Protection and Control Panel schematics for Medi…",
 "platform": "workday",
 "id": "projectengineeringexperiencedprofessional|hitachi",
 "first_seen": "2026-11-29",
@@ -36626,7 +37050,7 @@
 "experience": null,
 "salary": null,
 "remote": false,
-"snippet": null,
+"snippet": "Location: Chennai, Tamil Nadu, India Job ID: R0149085 Date Posted: 2026-11-12 Company Name: HITACHI ENERGY TECHNOLOGY SERVICES PRIVATE LIMITED Profession (Job Category): Engineering &amp; Science Job Schedule: Full time Remote: No Job Description: · Preparation of Single Line Diagram/Protection Single Line Diagram. · Preparation of Panel Layout and BOM · Preparation of Protection and Control Panel schematics for Medi…",
 "platform": "workday",
 "id": "projectengineeringentryprofessional|hitachi",
 "first_seen": "2026-11-29",
@@ -36922,12 +37346,13 @@
 "posted": "2026-11-12",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python"
 ],
 "experience": null,
 "salary": null,
 "remote": false,
-"snippet": null,
+"snippet": "Meet the Team Our team is dedicated to powering the Cisco Secure Workload platform, a holistic security solution designed to deliver in-depth application workload visibility and protection across hybrid multicloud environments. We function as the architects of Zero Trust micro segmentation, automating policy generation to reduce the attack surface and minimize lateral movement of threats. Our work is critical to the …",
 "platform": "workday",
 "id": "softwareengineerpythongoansible812yrs|cisco",
 "first_seen": "2026-11-29",
@@ -37099,11 +37524,17 @@
 "source": "careers",
 "posted": "2026-11-12",
 "level": "open",
-"skills": [],
+"skills": [
+"AI/ML",
+"Java",
+"JavaScript",
+"React",
+"SQL"
+],
 "experience": null,
 "salary": null,
 "remote": false,
-"snippet": null,
+"snippet": "Job Description Purpose of the role To design, develop and improve software, utilising various engineering methodologies, that provides business, platform, and technology capabilities for our customers and colleagues. Accountabilities Development and delivery of high-quality software solutions by using industry aligned programming languages, frameworks, and tools. Ensuring that code is scalable, maintainable, and opt…",
 "platform": "workday",
 "id": "fullstackengineer|barclays",
 "first_seen": "2026-11-29",
@@ -37124,8 +37555,8 @@
 "posted": "2026-11-12",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -37175,10 +37606,10 @@
 "posted": "2026-11-12",
 "level": "fresher",
 "skills": [
-"Python",
-"Java",
+"AI/ML",
 "HTML/CSS",
-"AI/ML"
+"Java",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -37204,8 +37635,8 @@
 "posted": "2026-11-12",
 "level": "open",
 "skills": [
-"HTML/CSS",
-"AI/ML"
+"AI/ML",
+"HTML/CSS"
 ],
 "experience": null,
 "salary": null,
@@ -37334,8 +37765,8 @@
 "posted": "2026-11-12",
 "level": "open",
 "skills": [
-"HTML/CSS",
-"AI/ML"
+"AI/ML",
+"HTML/CSS"
 ],
 "experience": null,
 "salary": null,
@@ -37465,8 +37896,8 @@
 "posted": "2026-11-12",
 "level": "fresher",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -37492,10 +37923,10 @@
 "posted": "2026-11-12",
 "level": "fresher",
 "skills": [
-"Python",
-"SQL",
+"AI/ML",
 "Embedded C",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -37599,10 +38030,10 @@
 "posted": "2026-11-12",
 "level": "open",
 "skills": [
-"Python",
-"SQL",
+"AI/ML",
 "Arduino/IoT",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -37652,9 +38083,9 @@
 "posted": "2026-11-12",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -37680,8 +38111,8 @@
 "posted": "2026-11-12",
 "level": "open",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -37759,8 +38190,8 @@
 "posted": "2026-11-12",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -37786,8 +38217,8 @@
 "posted": "2026-11-12",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -37911,8 +38342,8 @@
 "posted": "2026-11-12",
 "level": "fresher",
 "skills": [
-"Python",
-"Java"
+"Java",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -38186,9 +38617,9 @@
 "posted": "2026-11-12",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "JavaScript",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -38238,10 +38669,10 @@
 "posted": "2026-11-12",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"SQL",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -38317,10 +38748,10 @@
 "posted": "2026-11-12",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"SQL",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -38373,9 +38804,9 @@
 "posted": "2026-11-12",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -38453,10 +38884,10 @@
 "posted": "2026-11-12",
 "level": "open",
 "skills": [
+"AI/ML",
 "JavaScript",
 "React",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -38482,9 +38913,9 @@
 "posted": "2026-11-12",
 "level": "open",
 "skills": [
+"AI/ML",
 "Java",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -38736,7 +39167,9 @@
 "posted": "2026-11-11",
 "level": "open",
 "skills": [
-"Embedded C"
+"AI/ML",
+"Embedded C",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -38839,11 +39272,19 @@
 "source": "careers",
 "posted": "2026-11-11",
 "level": "open",
-"skills": [],
+"skills": [
+"AI/ML",
+"HTML/CSS",
+"Java",
+"JavaScript",
+"Python",
+"React",
+"SQL"
+],
 "experience": null,
 "salary": null,
 "remote": false,
-"snippet": null,
+"snippet": "Join our diverse and inclusive Supply Chain team and be a part of one of the top Supply Chains in the world! You& 39;ll have the incredible opportunity to join us at worlds number one Supply Chain Fulfillment organization to play a key role in designing and developing next-generation capabilities. Your role will focus on designing and developing next-generation state-of-the-art AI capabilities to support our architec…",
 "platform": "workday",
 "id": "itsoftwareengineer|cisco",
 "first_seen": "2026-11-29",
@@ -39239,8 +39680,8 @@
 "posted": "2026-11-11",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -39295,8 +39736,8 @@
 "posted": "2026-11-11",
 "level": "open",
 "skills": [
-"Python",
 "Java",
+"Python",
 "SQL"
 ],
 "experience": null,
@@ -39526,9 +39967,9 @@
 "posted": "2026-11-11",
 "level": "open",
 "skills": [
+"AI/ML",
 "Java",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -39554,9 +39995,9 @@
 "posted": "2026-11-11",
 "level": "fresher",
 "skills": [
+"AI/ML",
 "Java",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -39582,11 +40023,11 @@
 "posted": "2026-11-11",
 "level": "open",
 "skills": [
+"AI/ML",
 "Java",
 "JavaScript",
 "React",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -39612,9 +40053,9 @@
 "posted": "2026-11-11",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -39640,8 +40081,8 @@
 "posted": "2026-11-11",
 "level": "open",
 "skills": [
-"Java",
-"AI/ML"
+"AI/ML",
+"Java"
 ],
 "experience": null,
 "salary": null,
@@ -39694,8 +40135,8 @@
 "posted": "2026-11-11",
 "level": "open",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -39796,8 +40237,8 @@
 "posted": "2026-11-11",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -40059,9 +40500,9 @@
 "posted": "2026-11-11",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -40163,10 +40604,10 @@
 "posted": "2026-11-11",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"SQL",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -40192,9 +40633,9 @@
 "posted": "2026-11-11",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -40248,10 +40689,10 @@
 "posted": "2026-11-11",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
 "JavaScript",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -40520,11 +40961,15 @@
 "source": "careers",
 "posted": "2026-11-10",
 "level": "open",
-"skills": [],
+"skills": [
+"Java",
+"JavaScript",
+"Python"
+],
 "experience": null,
 "salary": null,
 "remote": false,
-"snippet": null,
+"snippet": "Function Engineering Our Company We’re Hitachi Vantara, the data foundation trusted by the world’s innovators. Our resilient, high-performance data infrastructure means that customers – from banks to theme parks ­– can focus on achieving the incredible with data. If you’ve seen the Las Vegas Sphere, you’ve seen just one example of how we empower businesses to automate, optimize, innovate – and wow their customers. Ri…",
 "platform": "workday",
 "id": "productsecurityengineer|hitachi",
 "first_seen": "2026-11-29",
@@ -40673,8 +41118,8 @@
 "posted": "2026-11-10",
 "level": "open",
 "skills": [
-"Java",
-"Embedded C"
+"Embedded C",
+"Java"
 ],
 "experience": null,
 "salary": null,
@@ -40774,12 +41219,12 @@
 "posted": "2026-11-10",
 "level": "open",
 "skills": [
-"Python",
-"JavaScript",
-"React",
-"SQL",
+"AI/ML",
 "HTML/CSS",
-"AI/ML"
+"JavaScript",
+"Python",
+"React",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -40881,9 +41326,9 @@
 "posted": "2026-11-10",
 "level": "open",
 "skills": [
-"JavaScript",
+"AI/ML",
 "HTML/CSS",
-"AI/ML"
+"JavaScript"
 ],
 "experience": null,
 "salary": null,
@@ -40909,12 +41354,12 @@
 "posted": "2026-11-10",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
+"Arduino/IoT",
 "Java",
 "JavaScript",
-"SQL",
-"Arduino/IoT",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -41104,9 +41549,9 @@
 "posted": "2026-11-10",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -41132,9 +41577,9 @@
 "posted": "2026-11-10",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -41263,9 +41708,9 @@
 "posted": "2026-11-10",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Embedded C",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -41543,9 +41988,9 @@
 "posted": "2026-11-09",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "HTML/CSS",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -41767,10 +42212,10 @@
 "posted": "2026-11-09",
 "level": "open",
 "skills": [
-"Python",
-"JavaScript",
+"AI/ML",
 "Embedded C",
-"AI/ML"
+"JavaScript",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -41873,9 +42318,9 @@
 "posted": "2026-11-08",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -42178,11 +42623,15 @@
 "source": "careers",
 "posted": "2026-11-06",
 "level": "open",
-"skills": [],
+"skills": [
+"AI/ML",
+"Python",
+"SQL"
+],
 "experience": null,
 "salary": null,
 "remote": false,
-"snippet": null,
+"snippet": "Meet the Team Join Cisco& 39;s Commerce Intelligence Data &amp; Analytics team, a pivotal group delivering seamless intelligence, advanced analytics, and cutting-edge agentic experiences across our business operations. Our mission is to build a scalable, unified, and AI-ready data foundation that drives high-impact business decisions and automated actions. We achieve this by blending innovation, deep process knowledg…",
 "platform": "workday",
 "id": "dataengineer|cisco",
 "first_seen": "2026-11-29",
@@ -42376,11 +42825,11 @@
 "posted": "2026-11-06",
 "level": "open",
 "skills": [
-"Python",
+"HTML/CSS",
 "Java",
 "JavaScript",
-"React",
-"HTML/CSS"
+"Python",
+"React"
 ],
 "experience": null,
 "salary": null,
@@ -42406,8 +42855,8 @@
 "posted": "2026-11-06",
 "level": "open",
 "skills": [
-"Python",
 "Java",
+"Python",
 "SQL"
 ],
 "experience": null,
@@ -42458,9 +42907,9 @@
 "posted": "2026-11-06",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -42563,9 +43012,9 @@
 "posted": "2026-11-06",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -42770,8 +43219,8 @@
 "posted": "2026-11-06",
 "level": "open",
 "skills": [
-"Python",
-"Embedded C"
+"Embedded C",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -42797,12 +43246,12 @@
 "posted": "2026-11-06",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
 "JavaScript",
+"Python",
 "React",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -42954,8 +43403,8 @@
 "posted": "2026-11-06",
 "level": "open",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -42981,9 +43430,9 @@
 "posted": "2026-11-06",
 "level": "fresher",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -43009,9 +43458,9 @@
 "posted": "2026-11-06",
 "level": "fresher",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -43363,8 +43812,8 @@
 "posted": "2026-11-05",
 "level": "open",
 "skills": [
-"HTML/CSS",
-"AI/ML"
+"AI/ML",
+"HTML/CSS"
 ],
 "experience": null,
 "salary": null,
@@ -43390,8 +43839,8 @@
 "posted": "2026-11-05",
 "level": "open",
 "skills": [
-"Python",
 "Java",
+"Python",
 "SQL"
 ],
 "experience": null,
@@ -43547,9 +43996,9 @@
 "posted": "2026-11-05",
 "level": "fresher",
 "skills": [
-"Python",
+"AI/ML",
 "Embedded C",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -43956,12 +44405,12 @@
 "posted": "2026-11-05",
 "level": "open",
 "skills": [
-"Python",
-"JavaScript",
-"React",
-"SQL",
+"AI/ML",
 "HTML/CSS",
-"AI/ML"
+"JavaScript",
+"Python",
+"React",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -44013,8 +44462,8 @@
 "posted": "2026-11-05",
 "level": "open",
 "skills": [
-"Java",
-"AI/ML"
+"AI/ML",
+"Java"
 ],
 "experience": null,
 "salary": null,
@@ -44040,10 +44489,10 @@
 "posted": "2026-11-05",
 "level": "fresher",
 "skills": [
-"Python",
-"SQL",
+"Arduino/IoT",
 "Embedded C",
-"Arduino/IoT"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -44239,9 +44688,9 @@
 "posted": "2026-11-05",
 "level": "open",
 "skills": [
+"AI/ML",
 "JavaScript",
-"React",
-"AI/ML"
+"React"
 ],
 "experience": null,
 "salary": null,
@@ -44372,9 +44821,9 @@
 "posted": "2026-11-05",
 "level": "open",
 "skills": [
-"JavaScript",
+"AI/ML",
 "Embedded C",
-"AI/ML"
+"JavaScript"
 ],
 "experience": null,
 "salary": null,
@@ -44956,9 +45405,9 @@
 "posted": "2026-11-04",
 "level": "fresher",
 "skills": [
+"AI/ML",
 "Java",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -44984,11 +45433,11 @@
 "posted": "2026-11-04",
 "level": "open",
 "skills": [
+"AI/ML",
 "Java",
 "JavaScript",
 "React",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -45014,10 +45463,10 @@
 "posted": "2026-11-04",
 "level": "fresher",
 "skills": [
+"AI/ML",
 "Java",
 "React",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -45346,11 +45795,11 @@
 "posted": "2026-11-04",
 "level": "open",
 "skills": [
+"AI/ML",
 "Java",
 "JavaScript",
 "React",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -45376,9 +45825,9 @@
 "posted": "2026-11-04",
 "level": "open",
 "skills": [
+"AI/ML",
 "JavaScript",
-"React",
-"AI/ML"
+"React"
 ],
 "experience": null,
 "salary": null,
@@ -45404,9 +45853,9 @@
 "posted": "2026-11-04",
 "level": "open",
 "skills": [
+"AI/ML",
 "JavaScript",
-"React",
-"AI/ML"
+"React"
 ],
 "experience": null,
 "salary": null,
@@ -45512,9 +45961,9 @@
 "posted": "2026-11-04",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -45540,8 +45989,8 @@
 "posted": "2026-11-04",
 "level": "open",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -45567,8 +46016,8 @@
 "posted": "2026-11-04",
 "level": "open",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -45622,9 +46071,9 @@
 "posted": "2026-11-03",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -45724,9 +46173,9 @@
 "posted": "2026-11-03",
 "level": "fresher",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -45801,12 +46250,15 @@
 "url": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Bangalore-India/ASIC-Engineer_2028554",
 "source": "careers",
 "posted": "2026-11-03",
-"level": "open",
-"skills": [],
+"level": "fresher",
+"skills": [
+"AI/ML",
+"Python"
+],
 "experience": null,
 "salary": null,
 "remote": false,
-"snippet": null,
+"snippet": "Meet the team: Define, design and verify ASIC and ASIC subsystems to be deployed in a range of Cisco platforms. Contribute to a multi-disciplined engineering team to meet the power, performance, and area goals for products. Design, document, and develop ASIC subsystems for release in high volume and quality. Help define the process, methods, and tools for design and implementation of complex developments. What You’ll…",
 "platform": "workday",
 "id": "asicengineer|cisco",
 "first_seen": "2026-11-29",
@@ -46053,9 +46505,9 @@
 "posted": "2026-11-03",
 "level": "fresher",
 "skills": [
+"AI/ML",
 "Python",
-"React",
-"AI/ML"
+"React"
 ],
 "experience": null,
 "salary": null,
@@ -46181,8 +46633,8 @@
 "posted": "2026-11-03",
 "level": "open",
 "skills": [
-"HTML/CSS",
-"AI/ML"
+"AI/ML",
+"HTML/CSS"
 ],
 "experience": null,
 "salary": null,
@@ -46286,9 +46738,9 @@
 "posted": "2026-11-03",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Embedded C",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -46719,8 +47171,8 @@
 "posted": "2026-11-03",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -46823,8 +47275,8 @@
 "posted": "2026-11-03",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -46901,8 +47353,8 @@
 "posted": "2026-11-03",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -46928,9 +47380,9 @@
 "posted": "2026-11-03",
 "level": "open",
 "skills": [
+"AI/ML",
 "Java",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -46980,10 +47432,10 @@
 "posted": "2026-11-03",
 "level": "fresher",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"SQL",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -47009,9 +47461,9 @@
 "posted": "2026-11-03",
 "level": "open",
 "skills": [
-"Python",
 "Java",
 "JavaScript",
+"Python",
 "SQL"
 ],
 "experience": null,
@@ -47062,8 +47514,8 @@
 "posted": "2026-11-03",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -47113,8 +47565,8 @@
 "posted": "2026-11-03",
 "level": "open",
 "skills": [
-"Embedded C",
-"Arduino/IoT"
+"Arduino/IoT",
+"Embedded C"
 ],
 "experience": null,
 "salary": null,
@@ -47140,9 +47592,9 @@
 "posted": "2026-11-03",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -47168,9 +47620,9 @@
 "posted": "2026-11-03",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -47320,8 +47772,8 @@
 "posted": "2026-11-03",
 "level": "fresher",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -47371,8 +47823,8 @@
 "posted": "2026-11-03",
 "level": "open",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -47398,8 +47850,8 @@
 "posted": "2026-11-03",
 "level": "fresher",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -47725,10 +48177,10 @@
 "posted": "2026-11-02",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"SQL",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -47808,10 +48260,10 @@
 "posted": "2026-11-02",
 "level": "open",
 "skills": [
-"Python",
-"SQL",
+"AI/ML",
 "HTML/CSS",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -47939,9 +48391,9 @@
 "posted": "2026-11-02",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -48046,9 +48498,9 @@
 "posted": "2026-11-02",
 "level": "open",
 "skills": [
+"HTML/CSS",
 "JavaScript",
-"React",
-"HTML/CSS"
+"React"
 ],
 "experience": null,
 "salary": null,
@@ -48074,8 +48526,8 @@
 "posted": "2026-11-02",
 "level": "fresher",
 "skills": [
-"Python",
-"Embedded C"
+"Embedded C",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -48101,8 +48553,8 @@
 "posted": "2026-11-02",
 "level": "fresher",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -48280,10 +48732,10 @@
 "posted": "2026-11-02",
 "level": "open",
 "skills": [
+"AI/ML",
 "JavaScript",
 "React",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -48309,8 +48761,8 @@
 "posted": "2026-11-02",
 "level": "fresher",
 "skills": [
-"Java",
-"AI/ML"
+"AI/ML",
+"Java"
 ],
 "experience": null,
 "salary": null,
@@ -48412,8 +48864,8 @@
 "posted": "2026-11-02",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -48489,9 +48941,9 @@
 "posted": "2026-11-02",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -48671,8 +49123,8 @@
 "posted": "2026-11-02",
 "level": "fresher",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -48844,32 +49296,6 @@
 ]
 },
 {
-"title": "(IND) Grad Intern - No Work Experience",
-"company": "Walmart",
-"location": "IN KA BANGALORE Home Office Building 10",
-"url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--Grad-Intern---No-Work-Experience_R-2557935",
-"source": "careers",
-"posted": "2026-10-30",
-"level": "fresher",
-"skills": [
-"AI/ML"
-],
-"experience": null,
-"salary": null,
-"remote": false,
-"snippet": "Position Summary... ABOUT WALMART GLOBAL TECH INDIA At Walmart Global Tech India (IDC Bengaluru), we drive retail innovation at a massive global scale, enabling seamless experiences for over 270 million customers weekly across 19 countries. Powering the world's largest retail enterprise ($713B+ annual revenue, $1 Trillion+ valuation) requires a world-class financial backbone. Our finance teams work on complex operati…",
-"platform": "workday",
-"id": "indgradinternnoworkexperience|walmart",
-"first_seen": "2026-11-29",
-"last_seen": "2026-11-29",
-"links": [
-{
-"source": "careers",
-"url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--Grad-Intern---No-Work-Experience_R-2557935"
-}
-]
-},
-{
 "title": "Assistant Officer, Specialist, Claims and Investigations Operations, Consumer Banking Ops, Technology and Operations",
 "company": "Dbs",
 "location": "Technology Centre",
@@ -48929,9 +49355,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
 "Java",
 "JavaScript",
+"Python",
 "SQL"
 ],
 "experience": null,
@@ -48958,9 +49384,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -48986,8 +49412,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
 "JavaScript",
+"Python",
 "SQL"
 ],
 "experience": null,
@@ -49014,9 +49440,9 @@
 "posted": "2026-10-30",
 "level": "fresher",
 "skills": [
-"Python",
+"AI/ML",
 "JavaScript",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -49042,11 +49468,11 @@
 "posted": "2026-10-30",
 "level": "fresher",
 "skills": [
-"Python",
-"JavaScript",
-"React",
+"AI/ML",
 "HTML/CSS",
-"AI/ML"
+"JavaScript",
+"Python",
+"React"
 ],
 "experience": null,
 "salary": null,
@@ -49072,10 +49498,10 @@
 "posted": "2026-10-30",
 "level": "fresher",
 "skills": [
-"Python",
-"SQL",
+"AI/ML",
 "Embedded C",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -49127,8 +49553,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
 "JavaScript",
+"Python",
 "SQL"
 ],
 "experience": null,
@@ -49155,9 +49581,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -49183,8 +49609,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
 "JavaScript",
+"Python",
 "SQL"
 ],
 "experience": null,
@@ -49211,8 +49637,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
 "JavaScript",
+"Python",
 "SQL"
 ],
 "experience": null,
@@ -49239,8 +49665,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -49292,9 +49718,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
+"HTML/CSS",
 "JavaScript",
-"SQL",
-"HTML/CSS"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -49344,9 +49770,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
+"HTML/CSS",
 "JavaScript",
-"SQL",
-"HTML/CSS"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -49504,7 +49930,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"HTML/CSS"
+"HTML/CSS",
+"JavaScript"
 ],
 "experience": null,
 "salary": null,
@@ -49708,9 +50135,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
+"HTML/CSS",
 "JavaScript",
-"SQL",
-"HTML/CSS"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -49736,8 +50163,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"JavaScript"
+"JavaScript",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -50300,7 +50727,7 @@
 "experience": null,
 "salary": null,
 "remote": false,
-"snippet": null,
+"snippet": "Location: Vadodara, Gujarat, India Job ID: R0145271 Date Posted: 2026-10-01 Company Name: HITACHI ENERGY INDIA LIMITED Profession (Job Category): Customer Service &amp; Contact Center Operations Job Schedule: Full time Remote: No Job Description: The Opportunity The ideal candidate must enjoy working in a dynamic, fast-paced business environment. He or she must be flexible to accommodate business requirements and exp…",
 "platform": "workday",
 "id": "purchaseengineer|hitachi",
 "first_seen": "2026-11-29",
@@ -50391,12 +50818,12 @@
 "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Maneja-Gujarat-India/Electrical-Design-Engineer_R0148697",
 "source": "careers",
 "posted": "2026-10-30",
-"level": "open",
+"level": "fresher",
 "skills": [],
 "experience": null,
 "salary": null,
 "remote": false,
-"snippet": null,
+"snippet": "Location: Maneja, Gujarat, India Job ID: R0109208 Date Posted: 2025-12-05 Company Name: HITACHI ENERGY TECHNOLOGY SERVICES PRIVATE LIMITED Profession (Job Category): Engineering &amp; Science Job Schedule: Full time Remote: No Job Description: The opportunity As a Senior Electrical Design Engineer specializing in Transformer Design at the Global Engineering Center in Vadodara, India, you’ll be part of a dynamic team …",
 "platform": "workday",
 "id": "electricaldesignengineer|hitachi",
 "first_seen": "2026-11-29",
@@ -50806,8 +51233,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Java",
-"AI/ML"
+"AI/ML",
+"Java"
 ],
 "experience": null,
 "salary": null,
@@ -50859,10 +51286,10 @@
 "posted": "2026-10-30",
 "level": "fresher",
 "skills": [
+"HTML/CSS",
 "Java",
 "JavaScript",
-"SQL",
-"HTML/CSS"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -50989,9 +51416,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -51527,7 +51954,7 @@
 "experience": null,
 "salary": null,
 "remote": false,
-"snippet": null,
+"snippet": "Thermal Engineer &nbsp;&nbsp; This role has been designed as ‘’Onsite’ with an expectation that you will primarily work from an HPE office. Who We Are: Hewlett Packard Enterprise is the global edge-to-cloud company advancing the way people live and work. We help companies connect, protect, analyze, and act on their data and applications wherever they live, from edge to cloud, so they can turn insights into outcomes a…",
 "platform": "workday",
 "id": "thermalengineer|hpe",
 "first_seen": "2026-11-29",
@@ -51551,7 +51978,7 @@
 "experience": null,
 "salary": null,
 "remote": false,
-"snippet": null,
+"snippet": "Mission Critical Servers (MCS) Hardware Engineer &nbsp;&nbsp; This role has been designed as ‘’Onsite’ with an expectation that you will primarily work from an HPE office. Who We Are: Hewlett Packard Enterprise is the global edge-to-cloud company advancing the way people live and work. We help companies connect, protect, analyze, and act on their data and applications wherever they live, from edge to cloud, so they c…",
 "platform": "workday",
 "id": "missioncriticalserversmcshardwareengineer|hpe",
 "first_seen": "2026-11-29",
@@ -51911,11 +52338,13 @@
 "source": "careers",
 "posted": "2026-10-30",
 "level": "open",
-"skills": [],
+"skills": [
+"AI/ML"
+],
 "experience": null,
 "salary": null,
 "remote": false,
-"snippet": null,
+"snippet": "Aruba Courseware Developer &nbsp;&nbsp; This role has been designated as ‘Remote/Teleworker’, which means you will primarily work from home. Who We Are: Hewlett Packard Enterprise is the global edge-to-cloud company advancing the way people live and work. We help companies connect, protect, analyze, and act on their data and applications wherever they live, from edge to cloud, so they can turn insights into outcomes …",
 "platform": "workday",
 "id": "arubacoursewaredeveloper|hpe",
 "first_seen": "2026-11-29",
@@ -51959,11 +52388,14 @@
 "source": "careers",
 "posted": "2026-10-30",
 "level": "open",
-"skills": [],
+"skills": [
+"AI/ML",
+"Python"
+],
 "experience": null,
 "salary": null,
 "remote": false,
-"snippet": null,
+"snippet": "Solution Test &amp; Automation Engineer &nbsp;&nbsp; This role has been designed as ‘’Onsite’ with an expectation that you will primarily work from an HPE office. Who We Are: Hewlett Packard Enterprise is the global edge-to-cloud company advancing the way people live and work. We help companies connect, protect, analyze, and act on their data and applications wherever they live, from edge to cloud, so they can turn i…",
 "platform": "workday",
 "id": "solutiontestautomationengineer|hpe",
 "first_seen": "2026-11-29",
@@ -52354,9 +52786,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "JavaScript",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -52406,12 +52838,14 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Embedded C"
+"AI/ML",
+"Embedded C",
+"Python"
 ],
 "experience": null,
 "salary": null,
 "remote": false,
-"snippet": null,
+"snippet": "Embedded Software Engineering Technical Leader Meet the Team The Common Hardware Group (CHG) at Cisco is seeking skilled software engineers to join our Diagnostic/BSP team, responsible for ensuring the reliability and performance of our world-class hardware. Our team develops software for Cisco’s network switches and routers, which feature advanced application awareness to build a flexible and agile network infrastru…",
 "platform": "workday",
 "id": "embeddedsoftwareengineeringtechnicalleader|cisco",
 "first_seen": "2026-11-29",
@@ -52432,12 +52866,14 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Embedded C"
+"AI/ML",
+"Embedded C",
+"Python"
 ],
 "experience": null,
 "salary": null,
 "remote": false,
-"snippet": null,
+"snippet": "Meet the Team The Common Hardware Group (CHG) at Cisco is seeking skilled software engineers to join our Diagnostic/BSP team, responsible for ensuring the reliability and performance of our world-class hardware. Our team develops software for Cisco’s network switches and routers, which feature advanced application awareness to build a flexible and agile network infrastructure. These capabilities support multi-layered…",
 "platform": "workday",
 "id": "embeddedsoftwareengineercdevicedriverlinuxmultithreading10yearsbangalore|cisco",
 "first_seen": "2026-11-29",
@@ -52700,8 +53136,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -52727,9 +53163,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -53215,8 +53651,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
 "JavaScript",
+"Python",
 "React"
 ],
 "experience": null,
@@ -53243,8 +53679,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
 "JavaScript",
+"Python",
 "React"
 ],
 "experience": null,
@@ -53615,8 +54051,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -53768,11 +54204,13 @@
 "source": "careers",
 "posted": "2026-10-30",
 "level": "open",
-"skills": [],
+"skills": [
+"AI/ML"
+],
 "experience": null,
 "salary": null,
 "remote": false,
-"snippet": null,
+"snippet": "Job Description Summary As the Director of AI, you will lead the AI transformation strategy for the Power Conversion and Storage (PCS) business. You will be responsible for building the foundational AI enablement infrastructure while orchestrating the delivery of high-impact AI solutions across five critical work streams: Engineering, Services, Manufacturing, Sourcing, and Commercial. This role is a unique hybrid of …",
 "platform": "workday",
 "id": "pcsefficiencyartificialintelligenceleader|gevernova",
 "first_seen": "2026-11-29",
@@ -53815,12 +54253,14 @@
 "url": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Vadodara/Engineer---Turbine-Instrumentation_R5054447-1",
 "source": "careers",
 "posted": "2026-10-30",
-"level": "open",
-"skills": [],
+"level": "fresher",
+"skills": [
+"AutoCAD"
+],
 "experience": null,
 "salary": null,
 "remote": false,
-"snippet": null,
+"snippet": "Job Description Summary The Engineer in COE is responsible for execution of complete or specific scope of Turbine Instrumentation design under the supervision / as a team member of Lead engineer of the Project. You will be responsible to drive on time delivery of document with expected quality under the guidance of Lead engineer. Job Description Roles and Responsibilities Familiarity with Pressure, Level, Position, T…",
 "platform": "workday",
 "id": "engineerturbineinstrumentation|gevernova",
 "first_seen": "2026-11-29",
@@ -54034,11 +54474,13 @@
 "source": "careers",
 "posted": "2026-10-30",
 "level": "open",
-"skills": [],
+"skills": [
+"AI/ML"
+],
 "experience": null,
 "salary": null,
 "remote": false,
-"snippet": null,
+"snippet": "Job Description Summary Responsible for design, development and validation of next-generation advancements across HMI platforms, virtualization and networking. Implement end-to-end CI/CD pipelines for applications to reduce manual configuration and deployment time. Develop automated testing frameworks that simulate complex networking and HMI platform scenarios to ensure \"secure-by-design\" releases. Job Description Ro…",
 "platform": "workday",
 "id": "engineercontrolsplatformnpi|gevernova",
 "first_seen": "2026-11-29",
@@ -54110,7 +54552,7 @@
 "experience": null,
 "salary": null,
 "remote": false,
-"snippet": null,
+"snippet": "Job Description Summary The role of Control engineer is to perform DCS activity within India and abroad. Engineer should be capable to handle &amp; perform the design activity, database configuration, relay integration, system validation and commissioning activity. The delivery of project should be with high quality standard. Job Description Roles &amp; Responsibilities: Perform database configuration with GE system.…",
 "platform": "workday",
 "id": "engineercontrolsengineering|gevernova",
 "first_seen": "2026-11-29",
@@ -54517,9 +54959,9 @@
 "posted": "2026-10-30",
 "level": "fresher",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -54545,9 +54987,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -54573,9 +55015,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -54705,10 +55147,10 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "JavaScript",
-"SQL",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -54813,9 +55255,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -54841,11 +55283,11 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "JavaScript",
+"Python",
 "React",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -54871,8 +55313,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Embedded C",
-"AI/ML"
+"AI/ML",
+"Embedded C"
 ],
 "experience": null,
 "salary": null,
@@ -54950,9 +55392,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -55004,8 +55446,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -55057,10 +55499,10 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
 "React",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -55086,8 +55528,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Embedded C",
-"AI/ML"
+"AI/ML",
+"Embedded C"
 ],
 "experience": null,
 "salary": null,
@@ -55113,8 +55555,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -55140,8 +55582,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -55193,8 +55635,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Embedded C",
-"AI/ML"
+"AI/ML",
+"Embedded C"
 ],
 "experience": null,
 "salary": null,
@@ -55220,8 +55662,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -55593,8 +56035,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"Java"
+"Java",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -55723,9 +56165,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -56408,12 +56850,15 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"AI/ML"
+"AI/ML",
+"Java",
+"Python",
+"React"
 ],
 "experience": null,
 "salary": null,
 "remote": false,
-"snippet": null,
+"snippet": "Job Description Purpose of the role To design, develop and improve software, utilising various engineering methodologies, that provides business, platform, and technology capabilities for our customers and colleagues. Accountabilities Development and delivery of high-quality software solutions by using industry aligned programming languages, frameworks, and tools. Ensuring that code is scalable, maintainable, and opt…",
 "platform": "workday",
 "id": "aiengineer|barclays",
 "first_seen": "2026-11-29",
@@ -56457,11 +56902,15 @@
 "source": "careers",
 "posted": "2026-10-30",
 "level": "open",
-"skills": [],
+"skills": [
+"AI/ML",
+"Python",
+"SQL"
+],
 "experience": null,
 "salary": null,
 "remote": false,
-"snippet": null,
+"snippet": "Job Description Purpose of the role To build and maintain the systems that collect, store, process, and analyse data, such as data pipelines, data warehouses and data lakes to ensure that all data is accurate, accessible, and secure. Accountabilities Build and maintenance of data architectures pipelines that enable the transfer and processing of durable, complete and consistent data. Design and implementation of data…",
 "platform": "workday",
 "id": "dataengineer|barclays",
 "first_seen": "2026-11-29",
@@ -56505,11 +56954,13 @@
 "source": "careers",
 "posted": "2026-10-30",
 "level": "open",
-"skills": [],
+"skills": [
+"Embedded C"
+],
 "experience": null,
 "salary": null,
 "remote": false,
-"snippet": null,
+"snippet": "Job Description Purpose of the role To support the organisation, achieve its strategic objectives by the identification of business requirements and solutions that address business problems and opportunities. Accountabilities Identification and analysis of business problems and client requirements that require change within the organisation. Development of business requirements that will address business problems and…",
 "platform": "workday",
 "id": "businessanalyst|barclays",
 "first_seen": "2026-11-29",
@@ -56529,11 +56980,13 @@
 "source": "careers",
 "posted": "2026-10-30",
 "level": "open",
-"skills": [],
+"skills": [
+"Python"
+],
 "experience": null,
 "salary": null,
 "remote": false,
-"snippet": null,
+"snippet": "Job Description Purpose of the role To effectively monitor and maintain the bank’s critical technology infrastructure and resolve more complex technical issues, whilst minimising disruption to operations. Accountabilities Provision of technical support for the service management function to resolve more complex issues for a specific client of group of clients. Develop the support model and service offering to improve…",
 "platform": "workday",
 "id": "serviceengineer|barclays",
 "first_seen": "2026-11-29",
@@ -56913,11 +57366,15 @@
 "source": "careers",
 "posted": "2026-10-30",
 "level": "open",
-"skills": [],
+"skills": [
+"AI/ML",
+"Python",
+"SQL"
+],
 "experience": null,
 "salary": null,
 "remote": false,
-"snippet": null,
+"snippet": "Job Description Purpose of the role To extract meaningful insights from complex data sets, developing robust decision models, and presenting actionable recommendations to stakeholders across the departments. Accountabilities Identification and extraction of relevant data from various internal and external sources. Performing sensitivity analysis and scenario planning. Monitoring and evaluation of the performance of e…",
 "platform": "workday",
 "id": "decisionanalyst|barclays",
 "first_seen": "2026-11-29",
@@ -57294,11 +57751,11 @@
 "posted": "2026-10-30",
 "level": "fresher",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
 "JavaScript",
-"SQL",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -57449,11 +57906,13 @@
 "source": "careers",
 "posted": "2026-10-30",
 "level": "open",
-"skills": [],
+"skills": [
+"AI/ML"
+],
 "experience": null,
 "salary": null,
 "remote": false,
-"snippet": null,
+"snippet": "Make an impact with NTT DATA Join a company that is pushing the boundaries of what is possible. We are renowned for our technical excellence and leading innovations, and for making a difference to our clients and society. Our workplace embraces diversity and inclusion – it’s a place where you can grow, belong and thrive. Your day at NTT DATA The Security Remote Field Service Engineer (L2) is a developing engineering …",
 "platform": "workday",
 "id": "securityservicesengineerl2|nttlimited",
 "first_seen": "2026-11-29",
@@ -57473,11 +57932,13 @@
 "source": "careers",
 "posted": "2026-10-30",
 "level": "open",
-"skills": [],
+"skills": [
+"AI/ML"
+],
 "experience": null,
 "salary": null,
 "remote": false,
-"snippet": null,
+"snippet": "Make an impact with NTT DATA Join a company that is pushing the boundaries of what is possible. We are renowned for our technical excellence and leading innovations, and for making a difference to our clients and society. Our workplace embraces diversity and inclusion – it’s a place where you can grow, belong and thrive. Your day at NTT DATA The Networking Service Delivery Field Support Engineer (L1) is responsible f…",
 "platform": "workday",
 "id": "networkingservicedeliveryfieldsupportengineerl1|nttlimited",
 "first_seen": "2026-11-29",
@@ -57545,11 +58006,13 @@
 "source": "careers",
 "posted": "2026-10-30",
 "level": "open",
-"skills": [],
+"skills": [
+"AI/ML"
+],
 "experience": null,
 "salary": null,
 "remote": false,
-"snippet": null,
+"snippet": "Make an impact with NTT DATA Join a company that is pushing the boundaries of what is possible. We are renowned for our technical excellence and leading innovations, and for making a difference to our clients and society. Our workplace embraces diversity and inclusion – it’s a place where you can grow, belong and thrive. Your day at NTT DATA As a Cross Technology Managed Services Engineer (L2) at NTT DATA, you will p…",
 "platform": "workday",
 "id": "msengineerl2linux|nttlimited",
 "first_seen": "2026-11-29",
@@ -57689,11 +58152,13 @@
 "source": "careers",
 "posted": "2026-10-30",
 "level": "open",
-"skills": [],
+"skills": [
+"AI/ML"
+],
 "experience": null,
 "salary": null,
 "remote": false,
-"snippet": null,
+"snippet": "Make an impact with NTT DATA Join a company that is pushing the boundaries of what is possible. We are renowned for our technical excellence and leading innovations, and for making a difference to our clients and society. Our workplace embraces diversity and inclusion – it’s a place where you can grow, belong and thrive. Additional Career Level Description: Knowledge and application: Seasoned, experienced professiona…",
 "platform": "workday",
 "id": "socengineerl3|nttlimited",
 "first_seen": "2026-11-29",
@@ -57905,11 +58370,13 @@
 "source": "careers",
 "posted": "2026-10-30",
 "level": "open",
-"skills": [],
+"skills": [
+"AI/ML"
+],
 "experience": null,
 "salary": null,
 "remote": false,
-"snippet": null,
+"snippet": "Make an impact with NTT DATA Join a company that is pushing the boundaries of what is possible. We are renowned for our technical excellence and leading innovations, and for making a difference to our clients and society. Our workplace embraces diversity and inclusion – it’s a place where you can grow, belong and thrive. Your day at NTT DATA The Security Remote Field Service Engineer (L2) is a developing engineering …",
 "platform": "workday",
 "id": "securityengineerwafandsslol2|nttlimited",
 "first_seen": "2026-11-29",
@@ -58001,11 +58468,13 @@
 "source": "careers",
 "posted": "2026-10-30",
 "level": "open",
-"skills": [],
+"skills": [
+"AI/ML"
+],
 "experience": null,
 "salary": null,
 "remote": false,
-"snippet": null,
+"snippet": "Make an impact with NTT DATA Join a company that is pushing the boundaries of what is possible. We are renowned for our technical excellence and leading innovations, and for making a difference to our clients and society. Our workplace embraces diversity and inclusion – it’s a place where you can grow, belong and thrive. Your day at NTT DATA The Senior Associate Information Security Analyst is a developing subject ma…",
 "platform": "workday",
 "id": "socengineerl2|nttlimited",
 "first_seen": "2026-11-29",
@@ -58628,10 +59097,10 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
+"HTML/CSS",
 "Java",
 "JavaScript",
-"HTML/CSS"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -58803,12 +59272,12 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
+"Arduino/IoT",
 "Java",
 "JavaScript",
-"SQL",
-"Arduino/IoT",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -58834,8 +59303,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -58888,11 +59357,11 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
+"AI/ML",
+"HTML/CSS",
 "JavaScript",
 "React",
-"SQL",
-"HTML/CSS",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -58946,8 +59415,8 @@
 "posted": "2026-10-30",
 "level": "fresher",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -59071,10 +59540,10 @@
 "posted": "2026-10-30",
 "level": "fresher",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"SQL",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -59270,10 +59739,10 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"HTML/CSS",
+"AI/ML",
 "Arduino/IoT",
-"AI/ML"
+"HTML/CSS",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -59351,8 +59820,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"Embedded C"
+"Embedded C",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -59604,9 +60073,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -59706,10 +60175,10 @@
 "posted": "2026-10-30",
 "level": "fresher",
 "skills": [
-"JavaScript",
-"React",
+"AI/ML",
 "HTML/CSS",
-"AI/ML"
+"JavaScript",
+"React"
 ],
 "experience": null,
 "salary": null,
@@ -59735,10 +60204,10 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"JavaScript",
-"SQL",
+"AI/ML",
 "HTML/CSS",
-"AI/ML"
+"JavaScript",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -59764,8 +60233,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"HTML/CSS",
-"AI/ML"
+"AI/ML",
+"HTML/CSS"
 ],
 "experience": null,
 "salary": null,
@@ -60011,9 +60480,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -60141,8 +60610,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -60168,8 +60637,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -60301,8 +60770,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -60328,8 +60797,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -60355,10 +60824,10 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"SQL",
+"AI/ML",
 "Embedded C",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -60488,8 +60957,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -60542,11 +61011,11 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
+"Python",
 "React",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -60572,8 +61041,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -60625,8 +61094,8 @@
 "posted": "2026-10-30",
 "level": "fresher",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -60640,6 +61109,10 @@
 {
 "source": "careers",
 "url": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/India-Bengaluru/PhD-Intern--AI-ML-in-Wireless-L1-L2---Fall-2026_JR2024423"
+},
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4460088429"
 }
 ]
 },
@@ -60731,8 +61204,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -60782,8 +61255,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -61185,8 +61658,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -61288,9 +61761,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -61316,8 +61789,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -61774,8 +62247,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"JavaScript",
-"AI/ML"
+"AI/ML",
+"JavaScript"
 ],
 "experience": null,
 "salary": null,
@@ -62465,8 +62938,8 @@
 "posted": "2026-10-30",
 "level": "fresher",
 "skills": [
-"React",
-"Embedded C"
+"Embedded C",
+"React"
 ],
 "experience": null,
 "salary": null,
@@ -62714,9 +63187,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Embedded C",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -63344,12 +63817,15 @@
 "url": "https://ag.wd3.myworkdayjobs.com/airbus/job/Bangalore-Area/Electrical-System-Engineer_JR10435036-1",
 "source": "careers",
 "posted": "2026-10-30",
-"level": "open",
-"skills": [],
+"level": "fresher",
+"skills": [
+"JavaScript",
+"Python"
+],
 "experience": null,
 "salary": null,
 "remote": false,
-"snippet": null,
+"snippet": "Job Description: AIRBUS Engineering Center in Bengaluru has over 500 engineers working across both fixed and rotary-wing aircraft programmes for Airbus (the A320, A330, A350 XWB and A380 airliners, and helicopters). It has strong capabilities in structural analysis, loads, aerodynamics, avionics software design and testing, system simulation, digital mock-up and system installation. Our cutting-edge products and serv…",
 "platform": "workday",
 "id": "electricalsystemengineer|ag",
 "first_seen": "2026-11-29",
@@ -63493,7 +63969,7 @@
 "experience": null,
 "salary": null,
 "remote": false,
-"snippet": null,
+"snippet": "Job Description: Understand customer specific requirements and their impact on customizing product versions. Re-use of existing technical options to the max in order to reduce customization cost. Create non-existing technical options as close-to-known solutions or parametrizing existing technical options. Do a proper planning of the necessary deliverables in accordance with their own impact on the complete end-to-end…",
 "platform": "workday",
 "id": "cabinmodulessystemsversionengineer|ag",
 "first_seen": "2026-11-29",
@@ -64168,10 +64644,10 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
 "React",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -64299,9 +64775,9 @@
 "posted": "2026-10-30",
 "level": "fresher",
 "skills": [
-"Python",
+"AI/ML",
 "Embedded C",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -64351,8 +64827,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"Embedded C"
+"Embedded C",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -64378,8 +64854,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"Embedded C"
+"Embedded C",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -64455,8 +64931,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -64556,8 +65032,8 @@
 "posted": "2026-10-30",
 "level": "fresher",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -64583,8 +65059,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -65265,8 +65741,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"Java"
+"Java",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -65316,9 +65792,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Java",
+"AI/ML",
 "Arduino/IoT",
-"AI/ML"
+"Java"
 ],
 "experience": null,
 "salary": null,
@@ -65396,8 +65872,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -65471,8 +65947,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -66262,12 +66738,12 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
+"AI/ML",
+"HTML/CSS",
 "Java",
 "JavaScript",
 "React",
-"SQL",
-"HTML/CSS",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -66450,9 +66926,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -66598,9 +67074,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
+"AI/ML",
 "JavaScript",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -66698,9 +67174,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
 "Java",
-"JavaScript"
+"JavaScript",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -66752,8 +67228,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -66875,8 +67351,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"JavaScript",
-"AI/ML"
+"AI/ML",
+"JavaScript"
 ],
 "experience": null,
 "salary": null,
@@ -67027,8 +67503,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -67178,9 +67654,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
+"AI/ML",
 "JavaScript",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -67975,8 +68451,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Java",
-"AI/ML"
+"AI/ML",
+"Java"
 ],
 "experience": null,
 "salary": null,
@@ -68002,8 +68478,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Java",
-"AI/ML"
+"AI/ML",
+"Java"
 ],
 "experience": null,
 "salary": null,
@@ -68029,8 +68505,8 @@
 "posted": "2026-10-30",
 "level": "fresher",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -68374,10 +68850,10 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"SQL",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -68427,8 +68903,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -68657,7 +69133,7 @@
 "experience": null,
 "salary": null,
 "remote": false,
-"snippet": null,
+"snippet": "Job Details: Job Description:&nbsp; About the Team: You will be joining Intel& 39;s cutting-edge product development group, a team focused on designing and verifying advanced semiconductor solutions. This group is at the forefront of innovation, delivering high-quality, scalable products that drive Intel& 39;s leadership in technology and performance. By contributing your skills here, you will help shape the future o…",
 "platform": "workday",
 "id": "socdesignverificationengineer|intel",
 "first_seen": "2026-11-29",
@@ -68846,9 +69322,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -68900,11 +69376,11 @@
 "posted": "2026-10-30",
 "level": "fresher",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
 "JavaScript",
-"React",
-"AI/ML"
+"Python",
+"React"
 ],
 "experience": null,
 "salary": null,
@@ -68982,9 +69458,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
 "Java",
-"JavaScript"
+"JavaScript",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -69086,9 +69562,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -69164,9 +69640,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
+"Embedded C",
 "Python",
-"SQL",
-"Embedded C"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -69192,9 +69668,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Embedded C",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -69220,10 +69696,10 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"SQL",
+"AI/ML",
 "Embedded C",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -69275,8 +69751,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -69749,9 +70225,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
+"HTML/CSS",
 "JavaScript",
-"SQL",
-"HTML/CSS"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -69956,8 +70432,8 @@
 "posted": "2026-10-30",
 "level": "fresher",
 "skills": [
-"Embedded C",
-"AI/ML"
+"AI/ML",
+"Embedded C"
 ],
 "experience": null,
 "salary": null,
@@ -69983,8 +70459,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Embedded C",
-"AI/ML"
+"AI/ML",
+"Embedded C"
 ],
 "experience": null,
 "salary": null,
@@ -70010,9 +70486,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -70192,8 +70668,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -70219,8 +70695,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -70272,8 +70748,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Embedded C",
-"AI/ML"
+"AI/ML",
+"Embedded C"
 ],
 "experience": null,
 "salary": null,
@@ -70299,9 +70775,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -70327,9 +70803,9 @@
 "posted": "2026-10-30",
 "level": "fresher",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -70355,8 +70831,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -70382,8 +70858,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -70409,8 +70885,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -70436,9 +70912,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -70464,9 +70940,9 @@
 "posted": "2026-10-30",
 "level": "fresher",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -70843,10 +71319,10 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
 "React",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -70896,9 +71372,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"React",
-"AI/ML"
+"React"
 ],
 "experience": null,
 "salary": null,
@@ -71048,11 +71524,11 @@
 "posted": "2026-10-30",
 "level": "fresher",
 "skills": [
-"Python",
+"AutoCAD",
 "Java",
 "JavaScript",
-"SQL",
-"AutoCAD"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -71157,9 +71633,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
+"HTML/CSS",
 "JavaScript",
-"SQL",
-"HTML/CSS"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -71390,8 +71866,8 @@
 "posted": "2026-10-30",
 "level": "fresher",
 "skills": [
-"Python",
 "Java",
+"Python",
 "SQL"
 ],
 "experience": null,
@@ -71442,8 +71918,8 @@
 "posted": "2026-10-30",
 "level": "fresher",
 "skills": [
-"JavaScript",
-"AI/ML"
+"AI/ML",
+"JavaScript"
 ],
 "experience": null,
 "salary": null,
@@ -71970,9 +72446,9 @@
 "posted": "2026-10-30",
 "level": "fresher",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -72170,8 +72646,8 @@
 "posted": "2026-10-30",
 "level": "fresher",
 "skills": [
-"Python",
-"Java"
+"Java",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -72299,9 +72775,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -72327,13 +72803,13 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
+"HTML/CSS",
 "Java",
 "JavaScript",
+"Python",
 "React",
-"SQL",
-"HTML/CSS",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -72359,8 +72835,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"JavaScript",
-"AI/ML"
+"AI/ML",
+"JavaScript"
 ],
 "experience": null,
 "salary": null,
@@ -72436,8 +72912,8 @@
 "posted": "2026-10-30",
 "level": "fresher",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -72487,8 +72963,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -72514,10 +72990,10 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"SQL",
+"AI/ML",
 "Embedded C",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -72617,12 +73093,12 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"JavaScript",
-"React",
-"SQL",
+"AI/ML",
 "HTML/CSS",
-"AI/ML"
+"JavaScript",
+"Python",
+"React",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -72648,11 +73124,11 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
+"Embedded C",
+"HTML/CSS",
 "Java",
 "JavaScript",
-"HTML/CSS",
-"Embedded C"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -72678,9 +73154,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -72706,9 +73182,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -72734,8 +73210,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -72929,8 +73405,8 @@
 "posted": "2026-10-30",
 "level": "fresher",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -72956,10 +73432,10 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
 "JavaScript",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -72985,9 +73461,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "JavaScript",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -73169,8 +73645,8 @@
 "posted": "2026-10-30",
 "level": "fresher",
 "skills": [
-"Python",
-"Embedded C"
+"Embedded C",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -73196,9 +73672,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
+"HTML/CSS",
 "JavaScript",
-"SQL",
-"HTML/CSS"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -73248,8 +73724,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"Embedded C"
+"Embedded C",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -73421,8 +73897,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"Embedded C"
+"Embedded C",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -73498,11 +73974,11 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
+"AI/ML",
 "Java",
 "JavaScript",
 "React",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -73650,8 +74126,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"Java"
+"Java",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -73781,10 +74257,10 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"SQL",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -73836,8 +74312,8 @@
 "posted": "2026-10-30",
 "level": "fresher",
 "skills": [
-"Embedded C",
-"AI/ML"
+"AI/ML",
+"Embedded C"
 ],
 "experience": null,
 "salary": null,
@@ -73889,9 +74365,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Embedded C",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -73917,8 +74393,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -73944,8 +74420,8 @@
 "posted": "2026-10-30",
 "level": "fresher",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -73971,8 +74447,8 @@
 "posted": "2026-10-30",
 "level": "fresher",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -74096,8 +74572,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"HTML/CSS",
-"AI/ML"
+"AI/ML",
+"HTML/CSS"
 ],
 "experience": null,
 "salary": null,
@@ -74197,8 +74673,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"HTML/CSS",
-"AI/ML"
+"AI/ML",
+"HTML/CSS"
 ],
 "experience": null,
 "salary": null,
@@ -74348,9 +74824,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
+"Arduino/IoT",
 "React",
-"SQL",
-"Arduino/IoT"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -74758,8 +75234,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -74915,8 +75391,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Embedded C",
-"AI/ML"
+"AI/ML",
+"Embedded C"
 ],
 "experience": null,
 "salary": null,
@@ -74942,9 +75418,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -74970,9 +75446,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "HTML/CSS",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -75024,12 +75500,12 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"JavaScript",
-"React",
-"SQL",
+"AI/ML",
 "HTML/CSS",
-"AI/ML"
+"JavaScript",
+"Python",
+"React",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -75055,9 +75531,9 @@
 "posted": "2026-10-30",
 "level": "fresher",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -75109,8 +75585,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Java",
-"AI/ML"
+"AI/ML",
+"Java"
 ],
 "experience": null,
 "salary": null,
@@ -75310,8 +75786,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -75546,12 +76022,12 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"JavaScript",
-"React",
-"SQL",
+"AI/ML",
 "HTML/CSS",
-"AI/ML"
+"JavaScript",
+"Python",
+"React",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -75577,12 +76053,12 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"JavaScript",
-"React",
-"SQL",
+"AI/ML",
 "HTML/CSS",
-"AI/ML"
+"JavaScript",
+"Python",
+"React",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -75608,9 +76084,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Embedded C",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -75684,9 +76160,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -75810,8 +76286,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
 "Java",
+"Python",
 "SQL"
 ],
 "experience": null,
@@ -76394,8 +76870,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -76421,12 +76897,12 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"Java",
-"React",
-"SQL",
+"AI/ML",
 "HTML/CSS",
-"AI/ML"
+"Java",
+"Python",
+"React",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -76554,8 +77030,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -76657,8 +77133,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"Embedded C"
+"Embedded C",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -76970,9 +77446,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -77199,10 +77675,10 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
+"HTML/CSS",
 "Java",
 "JavaScript",
-"SQL",
-"HTML/CSS"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -77383,8 +77859,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Java",
-"AI/ML"
+"AI/ML",
+"Java"
 ],
 "experience": null,
 "salary": null,
@@ -77410,8 +77886,8 @@
 "posted": "2026-10-30",
 "level": "fresher",
 "skills": [
-"Java",
-"AI/ML"
+"AI/ML",
+"Java"
 ],
 "experience": null,
 "salary": null,
@@ -77463,8 +77939,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Embedded C",
-"AI/ML"
+"AI/ML",
+"Embedded C"
 ],
 "experience": null,
 "salary": null,
@@ -77490,9 +77966,9 @@
 "posted": "2026-10-30",
 "level": "fresher",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -77518,9 +77994,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -78064,8 +78540,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -78313,10 +78789,10 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
 "JavaScript",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -78368,8 +78844,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"React",
-"AI/ML"
+"AI/ML",
+"React"
 ],
 "experience": null,
 "salary": null,
@@ -78395,9 +78871,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -78423,8 +78899,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -78450,9 +78926,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -78506,8 +78982,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"Embedded C"
+"Embedded C",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -78914,9 +79390,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -79094,8 +79570,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Embedded C",
-"AI/ML"
+"AI/ML",
+"Embedded C"
 ],
 "experience": null,
 "salary": null,
@@ -79225,9 +79701,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -79253,10 +79729,10 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
+"HTML/CSS",
 "Java",
 "JavaScript",
-"React",
-"HTML/CSS"
+"React"
 ],
 "experience": null,
 "salary": null,
@@ -79410,8 +79886,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"Embedded C"
+"Embedded C",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -79559,9 +80035,9 @@
 "posted": "2026-10-30",
 "level": "fresher",
 "skills": [
+"AI/ML",
 "React",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -79886,8 +80362,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -79913,9 +80389,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -79965,9 +80441,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
 "Java",
-"JavaScript"
+"JavaScript",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -80167,10 +80643,10 @@
 "posted": "2026-10-30",
 "level": "fresher",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"SQL",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -80276,8 +80752,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"Embedded C"
+"Embedded C",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -80356,8 +80832,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"JavaScript",
-"AI/ML"
+"AI/ML",
+"JavaScript"
 ],
 "experience": null,
 "salary": null,
@@ -80383,9 +80859,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"JavaScript",
+"AI/ML",
 "HTML/CSS",
-"AI/ML"
+"JavaScript"
 ],
 "experience": null,
 "salary": null,
@@ -80485,9 +80961,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "JavaScript",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -80540,8 +81016,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"Java"
+"Java",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -80667,9 +81143,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -80746,8 +81222,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -80773,9 +81249,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -80801,9 +81277,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -80829,9 +81305,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -81078,10 +81554,10 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
+"AI/ML",
 "Java",
 "JavaScript",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -81107,8 +81583,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -81158,11 +81634,11 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
+"AI/ML",
 "Java",
 "JavaScript",
 "React",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -81188,8 +81664,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -81215,10 +81691,10 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"SQL",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -81322,8 +81798,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Arduino/IoT",
-"AI/ML"
+"AI/ML",
+"Arduino/IoT"
 ],
 "experience": null,
 "salary": null,
@@ -81397,8 +81873,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -81424,9 +81900,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
+"AI/ML",
 "JavaScript",
-"React",
-"AI/ML"
+"React"
 ],
 "experience": null,
 "salary": null,
@@ -81452,8 +81928,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"JavaScript",
-"AI/ML"
+"AI/ML",
+"JavaScript"
 ],
 "experience": null,
 "salary": null,
@@ -81479,8 +81955,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -81582,12 +82058,12 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
+"HTML/CSS",
 "Java",
 "JavaScript",
-"SQL",
-"HTML/CSS",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -81613,10 +82089,10 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
 "JavaScript",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -81642,10 +82118,10 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"SQL",
+"AI/ML",
 "Embedded C",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -81671,10 +82147,10 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"SQL",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -81700,8 +82176,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -82177,8 +82653,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"AutoCAD"
+"AutoCAD",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -82689,8 +83165,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"JavaScript"
+"JavaScript",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -82716,10 +83192,10 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"SQL",
+"AI/ML",
 "Embedded C",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -82847,8 +83323,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -83147,9 +83623,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -83202,9 +83678,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -83334,9 +83810,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"React",
+"AI/ML",
 "Embedded C",
-"AI/ML"
+"React"
 ],
 "experience": null,
 "salary": null,
@@ -83438,9 +83914,9 @@
 "posted": "2026-10-30",
 "level": "fresher",
 "skills": [
-"Python",
 "Java",
-"JavaScript"
+"JavaScript",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -83466,9 +83942,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
+"AI/ML",
 "React",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -83494,10 +83970,10 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"SQL",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -83699,8 +84175,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"Java"
+"Java",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -83750,9 +84226,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
 "Java",
-"JavaScript"
+"JavaScript",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -83778,8 +84254,8 @@
 "posted": "2026-10-30",
 "level": "fresher",
 "skills": [
-"Python",
-"Arduino/IoT"
+"Arduino/IoT",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -83805,8 +84281,8 @@
 "posted": "2026-10-30",
 "level": "fresher",
 "skills": [
-"Python",
-"Arduino/IoT"
+"Arduino/IoT",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -83906,8 +84382,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -83933,8 +84409,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
 "JavaScript",
+"Python",
 "SQL"
 ],
 "experience": null,
@@ -84009,8 +84485,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
-"HTML/CSS"
+"HTML/CSS",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -84234,8 +84710,8 @@
 "posted": "2026-10-30",
 "level": "fresher",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -84314,8 +84790,8 @@
 "posted": "2026-10-30",
 "level": "fresher",
 "skills": [
-"Java",
-"AI/ML"
+"AI/ML",
+"Java"
 ],
 "experience": null,
 "salary": null,
@@ -84416,10 +84892,10 @@
 "posted": "2026-10-30",
 "level": "fresher",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"SQL",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -84495,8 +84971,8 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -84522,10 +84998,10 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "JavaScript",
-"SQL",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -84723,9 +85199,9 @@
 "posted": "2026-10-30",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -84767,6 +85243,32 @@
 ]
 },
 {
+"title": "(IND) Grad Intern - No Work Experience",
+"company": "Walmart",
+"location": "IN KA BANGALORE Home Office Building 10",
+"url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--Grad-Intern---No-Work-Experience_R-2557935",
+"source": "careers",
+"posted": "2026-10-30",
+"level": "fresher",
+"skills": [
+"AI/ML"
+],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": "Position Summary... ABOUT WALMART GLOBAL TECH INDIA At Walmart Global Tech India (IDC Bengaluru), we drive retail innovation at a massive global scale, enabling seamless experiences for over 270 million customers weekly across 19 countries. Powering the world's largest retail enterprise ($713B+ annual revenue, $1 Trillion+ valuation) requires a world-class financial backbone. Our finance teams work on complex operati…",
+"platform": "workday",
+"id": "indgradinternnoworkexperience|walmart",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "careers",
+"url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--Grad-Intern---No-Work-Experience_R-2557935"
+}
+]
+},
+{
 "title": "Analyst - RTR (HK - Temp)",
 "company": "WPP",
 "location": "Mumbai, India",
@@ -84799,9 +85301,9 @@
 "posted": "2026-10-29",
 "level": "fresher",
 "skills": [
+"AI/ML",
 "Python",
-"React",
-"AI/ML"
+"React"
 ],
 "experience": null,
 "salary": null,
@@ -84935,10 +85437,10 @@
 "posted": "2026-10-29",
 "level": "open",
 "skills": [
-"Java",
-"Embedded C",
+"AI/ML",
 "Arduino/IoT",
-"AI/ML"
+"Embedded C",
+"Java"
 ],
 "experience": null,
 "salary": null,
@@ -85245,10 +85747,10 @@
 "posted": "2026-10-27",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"SQL",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -85352,8 +85854,8 @@
 "posted": "2026-10-27",
 "level": "open",
 "skills": [
-"Java",
-"AI/ML"
+"AI/ML",
+"Java"
 ],
 "experience": null,
 "salary": null,
@@ -85379,9 +85881,9 @@
 "posted": "2026-10-27",
 "level": "open",
 "skills": [
+"AI/ML",
 "React",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -85537,9 +86039,9 @@
 "posted": "2026-10-23",
 "level": "open",
 "skills": [
+"AI/ML",
 "Java",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -85565,8 +86067,8 @@
 "posted": "2026-10-22",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -85644,8 +86146,8 @@
 "posted": "2026-10-22",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -85698,8 +86200,8 @@
 "posted": "2026-10-21",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -85877,9 +86379,9 @@
 "posted": "2026-10-20",
 "level": "fresher",
 "skills": [
+"AI/ML",
 "Java",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -86265,9 +86767,9 @@
 "posted": "2026-10-14",
 "level": "open",
 "skills": [
+"AI/ML",
 "Java",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -86395,8 +86897,8 @@
 "posted": "2026-10-13",
 "level": "open",
 "skills": [
-"HTML/CSS",
-"AI/ML"
+"AI/ML",
+"HTML/CSS"
 ],
 "experience": null,
 "salary": null,
@@ -86528,9 +87030,9 @@
 "posted": "2026-10-09",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "JavaScript",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -86760,8 +87262,8 @@
 "posted": "2026-10-08",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -86787,10 +87289,10 @@
 "posted": "2026-10-08",
 "level": "open",
 "skills": [
+"AI/ML",
 "JavaScript",
 "React",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -86816,9 +87318,9 @@
 "posted": "2026-10-07",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -86870,9 +87372,9 @@
 "posted": "2026-10-07",
 "level": "open",
 "skills": [
+"AI/ML",
 "Java",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -86898,8 +87400,8 @@
 "posted": "2026-10-07",
 "level": "open",
 "skills": [
-"Java",
-"AI/ML"
+"AI/ML",
+"Java"
 ],
 "experience": null,
 "salary": null,
@@ -87033,10 +87535,10 @@
 "posted": "2026-10-06",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "JavaScript",
-"SQL",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -87088,8 +87590,8 @@
 "posted": "2026-10-05",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -87167,9 +87669,9 @@
 "posted": "2026-10-05",
 "level": "open",
 "skills": [
+"AI/ML",
 "React",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -87323,8 +87825,8 @@
 "posted": "2026-09-30",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -87350,9 +87852,9 @@
 "posted": "2026-09-30",
 "level": "open",
 "skills": [
-"SQL",
+"AI/ML",
 "Arduino/IoT",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -87822,9 +88324,9 @@
 "posted": "2026-09-28",
 "level": "fresher",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -87850,9 +88352,9 @@
 "posted": "2026-09-28",
 "level": "fresher",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -88000,11 +88502,11 @@
 "posted": "2026-09-25",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
+"Python",
 "React",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -88030,9 +88532,9 @@
 "posted": "2026-09-25",
 "level": "open",
 "skills": [
+"AI/ML",
 "Java",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -88108,9 +88610,9 @@
 "posted": "2026-09-24",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -88312,11 +88814,11 @@
 "posted": "2026-09-23",
 "level": "fresher",
 "skills": [
-"Python",
+"AI/ML",
 "JavaScript",
+"Python",
 "React",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -88368,8 +88870,8 @@
 "posted": "2026-09-22",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -88422,10 +88924,10 @@
 "posted": "2026-09-22",
 "level": "fresher",
 "skills": [
-"JavaScript",
-"React",
+"AI/ML",
 "HTML/CSS",
-"AI/ML"
+"JavaScript",
+"React"
 ],
 "experience": null,
 "salary": null,
@@ -88527,9 +89029,9 @@
 "posted": "2026-09-21",
 "level": "open",
 "skills": [
-"SQL",
+"AI/ML",
 "Embedded C",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -88555,9 +89057,9 @@
 "posted": "2026-09-21",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Embedded C",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -88583,9 +89085,9 @@
 "posted": "2026-09-21",
 "level": "fresher",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -88661,10 +89163,10 @@
 "posted": "2026-09-18",
 "level": "fresher",
 "skills": [
-"JavaScript",
-"React",
+"AI/ML",
 "HTML/CSS",
-"AI/ML"
+"JavaScript",
+"React"
 ],
 "experience": null,
 "salary": null,
@@ -88742,9 +89244,9 @@
 "posted": "2026-09-17",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -88796,8 +89298,8 @@
 "posted": "2026-09-17",
 "level": "open",
 "skills": [
-"JavaScript",
-"AI/ML"
+"AI/ML",
+"JavaScript"
 ],
 "experience": null,
 "salary": null,
@@ -88873,8 +89375,8 @@
 "posted": "2026-09-17",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -89004,10 +89506,10 @@
 "posted": "2026-09-16",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"SQL",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -89111,9 +89613,9 @@
 "posted": "2026-09-15",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"React",
-"AI/ML"
+"React"
 ],
 "experience": null,
 "salary": null,
@@ -89139,9 +89641,9 @@
 "posted": "2026-09-15",
 "level": "open",
 "skills": [
+"AI/ML",
 "Java",
-"JavaScript",
-"AI/ML"
+"JavaScript"
 ],
 "experience": null,
 "salary": null,
@@ -89191,10 +89693,10 @@
 "posted": "2026-09-15",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "JavaScript",
-"SQL",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -89348,9 +89850,9 @@
 "posted": "2026-09-09",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -89524,9 +90026,9 @@
 "posted": "2026-09-06",
 "level": "fresher",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -89552,8 +90054,8 @@
 "posted": "2026-09-04",
 "level": "fresher",
 "skills": [
-"Embedded C",
-"AI/ML"
+"AI/ML",
+"Embedded C"
 ],
 "experience": null,
 "salary": null,
@@ -89603,9 +90105,9 @@
 "posted": "2026-09-04",
 "level": "fresher",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -89707,8 +90209,8 @@
 "posted": "2026-09-02",
 "level": "open",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -89734,9 +90236,9 @@
 "posted": "2026-09-02",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -89762,9 +90264,9 @@
 "posted": "2026-09-02",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -89814,8 +90316,8 @@
 "posted": "2026-09-02",
 "level": "open",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -89941,8 +90443,8 @@
 "posted": "2026-08-31",
 "level": "open",
 "skills": [
-"JavaScript",
-"AI/ML"
+"AI/ML",
+"JavaScript"
 ],
 "experience": null,
 "salary": null,
@@ -89968,8 +90470,8 @@
 "posted": "2026-08-31",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -89995,8 +90497,8 @@
 "posted": "2026-08-31",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -90022,9 +90524,9 @@
 "posted": "2026-08-28",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "JavaScript",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -90076,9 +90578,9 @@
 "posted": "2026-08-26",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -90178,8 +90680,8 @@
 "posted": "2026-08-24",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -90413,8 +90915,8 @@
 "posted": "2026-08-21",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -90492,8 +90994,8 @@
 "posted": "2026-08-20",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -90673,8 +91175,8 @@
 "posted": "2026-08-19",
 "level": "fresher",
 "skills": [
-"Arduino/IoT",
-"AI/ML"
+"AI/ML",
+"Arduino/IoT"
 ],
 "experience": null,
 "salary": null,
@@ -90727,11 +91229,11 @@
 "posted": "2026-08-19",
 "level": "open",
 "skills": [
-"Python",
-"JavaScript",
-"SQL",
+"AI/ML",
 "HTML/CSS",
-"AI/ML"
+"JavaScript",
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -90833,9 +91335,9 @@
 "posted": "2026-08-18",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -90861,8 +91363,8 @@
 "posted": "2026-08-18",
 "level": "open",
 "skills": [
-"JavaScript",
-"AI/ML"
+"AI/ML",
+"JavaScript"
 ],
 "experience": null,
 "salary": null,
@@ -90940,9 +91442,9 @@
 "posted": "2026-08-17",
 "level": "fresher",
 "skills": [
+"AI/ML",
 "Java",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -90994,9 +91496,9 @@
 "posted": "2026-08-14",
 "level": "open",
 "skills": [
+"AI/ML",
 "Java",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -91022,9 +91524,9 @@
 "posted": "2026-08-14",
 "level": "open",
 "skills": [
+"AI/ML",
 "Java",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -91098,8 +91600,8 @@
 "posted": "2026-08-13",
 "level": "open",
 "skills": [
-"Java",
-"AI/ML"
+"AI/ML",
+"Java"
 ],
 "experience": null,
 "salary": null,
@@ -91331,10 +91833,10 @@
 "posted": "2026-08-10",
 "level": "open",
 "skills": [
+"AI/ML",
 "Java",
 "JavaScript",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -91410,9 +91912,9 @@
 "posted": "2026-08-07",
 "level": "open",
 "skills": [
-"Python",
 "Java",
 "JavaScript",
+"Python",
 "React"
 ],
 "experience": null,
@@ -91439,9 +91941,9 @@
 "posted": "2026-08-07",
 "level": "fresher",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -91517,11 +92019,11 @@
 "posted": "2026-08-06",
 "level": "open",
 "skills": [
-"Python",
-"JavaScript",
-"SQL",
+"AI/ML",
 "HTML/CSS",
-"AI/ML"
+"JavaScript",
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -91573,8 +92075,8 @@
 "posted": "2026-08-05",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -91676,8 +92178,8 @@
 "posted": "2026-08-03",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -91803,8 +92305,8 @@
 "posted": "2026-07-29",
 "level": "open",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -91830,9 +92332,9 @@
 "posted": "2026-07-29",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Embedded C",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -91884,10 +92386,10 @@
 "posted": "2026-07-28",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"SQL",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -91939,8 +92441,8 @@
 "posted": "2026-07-27",
 "level": "fresher",
 "skills": [
-"Python",
-"Java"
+"Java",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -92016,8 +92518,8 @@
 "posted": "2026-07-24",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -92043,8 +92545,8 @@
 "posted": "2026-07-23",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -92096,8 +92598,8 @@
 "posted": "2026-07-23",
 "level": "open",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -92123,8 +92625,8 @@
 "posted": "2026-07-22",
 "level": "open",
 "skills": [
-"Java",
-"AI/ML"
+"AI/ML",
+"Java"
 ],
 "experience": null,
 "salary": null,
@@ -92302,8 +92804,8 @@
 "posted": "2026-07-17",
 "level": "open",
 "skills": [
-"React",
-"AI/ML"
+"AI/ML",
+"React"
 ],
 "experience": null,
 "salary": null,
@@ -92355,8 +92857,8 @@
 "posted": "2026-07-17",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -92434,10 +92936,10 @@
 "posted": "2026-07-14",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "JavaScript",
-"SQL",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -92515,9 +93017,9 @@
 "posted": "2026-07-13",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Embedded C",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -92693,8 +93195,8 @@
 "posted": "2026-06-30",
 "level": "open",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -92720,9 +93222,9 @@
 "posted": "2026-06-29",
 "level": "fresher",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -92748,10 +93250,10 @@
 "posted": "2026-06-23",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
 "JavaScript",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -92777,8 +93279,8 @@
 "posted": "2026-06-23",
 "level": "open",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -92804,8 +93306,8 @@
 "posted": "2026-06-22",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -92879,8 +93381,8 @@
 "posted": "2026-06-18",
 "level": "open",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -93086,8 +93588,8 @@
 "posted": "2026-06-10",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -93241,8 +93743,8 @@
 "posted": "2026-06-02",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -93268,8 +93770,8 @@
 "posted": "2026-06-01",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -93495,8 +93997,8 @@
 "posted": "2026-05-20",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -93808,8 +94310,8 @@
 "posted": "2026-05-13",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -93835,8 +94337,8 @@
 "posted": "2026-05-11",
 "level": "open",
 "skills": [
-"Python",
 "Java",
+"Python",
 "SQL"
 ],
 "experience": null,
@@ -93939,8 +94441,8 @@
 "posted": "2026-05-04",
 "level": "fresher",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -93990,10 +94492,10 @@
 "posted": "2026-05-01",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "JavaScript",
-"SQL",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -94067,9 +94569,9 @@
 "posted": "2026-04-23",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -94095,11 +94597,11 @@
 "posted": "2026-04-22",
 "level": "open",
 "skills": [
+"AI/ML",
+"HTML/CSS",
 "Python",
 "React",
-"SQL",
-"HTML/CSS",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -94230,8 +94732,8 @@
 "posted": "2026-04-07",
 "level": "open",
 "skills": [
-"Python",
-"Java"
+"Java",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -94257,9 +94759,9 @@
 "posted": "2026-04-06",
 "level": "open",
 "skills": [
+"AI/ML",
 "Java",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -94285,8 +94787,8 @@
 "posted": "2026-04-01",
 "level": "open",
 "skills": [
-"React",
-"AI/ML"
+"AI/ML",
+"React"
 ],
 "experience": null,
 "salary": null,
@@ -94364,9 +94866,9 @@
 "posted": "2026-03-25",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -94416,9 +94918,9 @@
 "posted": "2026-03-17",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -94444,9 +94946,9 @@
 "posted": "2026-03-17",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -94472,9 +94974,9 @@
 "posted": "2026-03-17",
 "level": "fresher",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -94550,8 +95052,8 @@
 "posted": "2026-03-11",
 "level": "open",
 "skills": [
-"HTML/CSS",
-"AI/ML"
+"AI/ML",
+"HTML/CSS"
 ],
 "experience": null,
 "salary": null,
@@ -94931,9 +95433,9 @@
 "posted": "2026-02-09",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -95011,9 +95513,9 @@
 "posted": "2026-02-03",
 "level": "fresher",
 "skills": [
-"Python",
+"AI/ML",
 "Embedded C",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -95171,10 +95673,10 @@
 "posted": "2026-01-08",
 "level": "open",
 "skills": [
+"HTML/CSS",
 "JavaScript",
 "React",
-"SQL",
-"HTML/CSS"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -95224,8 +95726,8 @@
 "posted": "2026-01-07",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -95275,8 +95777,8 @@
 "posted": "2026-01-06",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -95328,10 +95830,10 @@
 "posted": "2025-12-26",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "JavaScript",
-"SQL",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -95381,8 +95883,8 @@
 "posted": "2025-12-18",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -95408,9 +95910,9 @@
 "posted": "2025-12-16",
 "level": "fresher",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -95462,8 +95964,8 @@
 "posted": "2025-12-11",
 "level": "fresher",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -95592,9 +96094,9 @@
 "posted": "2025-11-07",
 "level": "fresher",
 "skills": [
-"Python",
 "Java",
 "JavaScript",
+"Python",
 "React"
 ],
 "experience": null,
@@ -95777,8 +96279,8 @@
 "posted": "2025-10-14",
 "level": "open",
 "skills": [
-"Arduino/IoT",
-"AI/ML"
+"AI/ML",
+"Arduino/IoT"
 ],
 "experience": null,
 "salary": null,
@@ -95930,9 +96432,9 @@
 "posted": "2025-09-29",
 "level": "open",
 "skills": [
-"Python",
 "Java",
 "JavaScript",
+"Python",
 "React"
 ],
 "experience": null,
@@ -95959,10 +96461,10 @@
 "posted": "2025-09-26",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "JavaScript",
-"React",
-"AI/ML"
+"Python",
+"React"
 ],
 "experience": null,
 "salary": null,
@@ -96067,8 +96569,8 @@
 "posted": "2025-09-11",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -96094,9 +96596,9 @@
 "posted": "2025-09-10",
 "level": "open",
 "skills": [
+"HTML/CSS",
 "JavaScript",
-"SQL",
-"HTML/CSS"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -96122,9 +96624,9 @@
 "posted": "2025-09-05",
 "level": "fresher",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -96486,10 +96988,10 @@
 "posted": "2025-08-12",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
-"SQL",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -96515,9 +97017,9 @@
 "posted": "2025-08-08",
 "level": "open",
 "skills": [
+"AI/ML",
 "Python",
-"SQL",
-"AI/ML"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -96595,8 +97097,8 @@
 "posted": "2025-08-04",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -96800,8 +97302,8 @@
 "posted": "2025-07-10",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -96853,10 +97355,10 @@
 "posted": "2025-07-09",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
 "JavaScript",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -96934,9 +97436,9 @@
 "posted": "2025-07-07",
 "level": "open",
 "skills": [
-"JavaScript",
+"AI/ML",
 "HTML/CSS",
-"AI/ML"
+"JavaScript"
 ],
 "experience": null,
 "salary": null,
@@ -96962,8 +97464,8 @@
 "posted": "2025-07-07",
 "level": "open",
 "skills": [
-"Java",
-"AI/ML"
+"AI/ML",
+"Java"
 ],
 "experience": null,
 "salary": null,
@@ -96989,8 +97491,8 @@
 "posted": "2025-07-07",
 "level": "open",
 "skills": [
-"JavaScript",
-"AI/ML"
+"AI/ML",
+"JavaScript"
 ],
 "experience": null,
 "salary": null,
@@ -97016,8 +97518,8 @@
 "posted": "2025-07-07",
 "level": "open",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -97043,8 +97545,8 @@
 "posted": "2025-07-07",
 "level": "open",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -97814,9 +98316,9 @@
 "posted": "2025-05-02",
 "level": "open",
 "skills": [
+"Embedded C",
 "Java",
-"SQL",
-"Embedded C"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -98045,8 +98547,8 @@
 "posted": "2025-01-06",
 "level": "fresher",
 "skills": [
-"Arduino/IoT",
-"AI/ML"
+"AI/ML",
+"Arduino/IoT"
 ],
 "experience": null,
 "salary": null,
@@ -98072,9 +98574,9 @@
 "posted": "2025-01-06",
 "level": "fresher",
 "skills": [
+"AI/ML",
 "JavaScript",
-"React",
-"AI/ML"
+"React"
 ],
 "experience": null,
 "salary": null,
@@ -98100,9 +98602,9 @@
 "posted": "2025-01-06",
 "level": "fresher",
 "skills": [
-"Python",
+"AI/ML",
 "Embedded C",
-"AI/ML"
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -98128,9 +98630,9 @@
 "posted": "2024-11-21",
 "level": "fresher",
 "skills": [
+"AI/ML",
 "JavaScript",
-"React",
-"AI/ML"
+"React"
 ],
 "experience": null,
 "salary": null,
@@ -98156,11 +98658,11 @@
 "posted": "2024-11-06",
 "level": "fresher",
 "skills": [
+"AI/ML",
+"HTML/CSS",
 "Java",
 "JavaScript",
-"React",
-"HTML/CSS",
-"AI/ML"
+"React"
 ],
 "experience": null,
 "salary": null,
@@ -98342,9 +98844,9 @@
 "posted": "2024-08-09",
 "level": "open",
 "skills": [
+"AI/ML",
 "Java",
-"React",
-"AI/ML"
+"React"
 ],
 "experience": null,
 "salary": null,
@@ -98370,9 +98872,9 @@
 "posted": "2024-08-09",
 "level": "open",
 "skills": [
+"AI/ML",
 "Java",
-"React",
-"AI/ML"
+"React"
 ],
 "experience": null,
 "salary": null,
@@ -98425,9 +98927,9 @@
 "posted": "2024-07-27",
 "level": "open",
 "skills": [
+"HTML/CSS",
 "JavaScript",
-"SQL",
-"HTML/CSS"
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -98453,11 +98955,11 @@
 "posted": "2024-07-21",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "Java",
 "JavaScript",
-"SQL",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -98483,8 +98985,8 @@
 "posted": "2024-07-11",
 "level": "fresher",
 "skills": [
-"Python",
-"AI/ML"
+"AI/ML",
+"Python"
 ],
 "experience": null,
 "salary": null,
@@ -98560,8 +99062,8 @@
 "posted": "2024-07-01",
 "level": "open",
 "skills": [
-"SQL",
-"AI/ML"
+"AI/ML",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -98637,10 +99139,10 @@
 "posted": "2024-03-25",
 "level": "open",
 "skills": [
-"Python",
+"AI/ML",
 "JavaScript",
-"SQL",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -98692,8 +99194,8 @@
 "posted": "2024-03-06",
 "level": "open",
 "skills": [
-"HTML/CSS",
-"AI/ML"
+"AI/ML",
+"HTML/CSS"
 ],
 "experience": null,
 "salary": null,
@@ -98845,10 +99347,10 @@
 "posted": "2023-09-27",
 "level": "open",
 "skills": [
-"Python",
-"SQL",
+"AI/ML",
 "Embedded C",
-"AI/ML"
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -99053,11 +99555,11 @@
 "posted": "2022-04-20",
 "level": "open",
 "skills": [
-"Python",
-"Java",
-"SQL",
+"AI/ML",
 "Embedded C",
-"AI/ML"
+"Java",
+"Python",
+"SQL"
 ],
 "experience": null,
 "salary": null,
@@ -99231,8 +99733,8 @@
 "posted": "2020-12-21",
 "level": "fresher",
 "skills": [
-"Python",
-"Java"
+"Java",
+"Python"
 ],
 "experience": null,
 "salary": null,
