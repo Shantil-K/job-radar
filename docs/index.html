@@ -88,6 +88,14 @@ main{padding:14px 16px 60px}
 .empty{text-align:center;color:var(--muted);padding:60px 20px}
 .more{display:block;margin:18px auto 0;padding:10px 20px;border-radius:12px;border:1px solid var(--line);background:var(--surface)}
 footer{color:var(--muted);font-size:12.5px;text-align:center;padding:0 16px 40px}
+.notice .links{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.notice .links a{font-size:13px;text-decoration:none;padding:6px 10px;border-radius:9px;border:1px solid var(--line);background:var(--bg)}
+.notice .links a.primary{background:var(--accent);color:#fff;border-color:var(--accent);font-weight:600}
+@media (prefers-color-scheme:dark){.notice .links a.primary{color:#06140e}}
+.notice .links a small{color:var(--muted);margin-left:4px}
+.b.rel{background:#e7ecff;color:#3346a8;border-color:transparent;font-weight:600}
+@media (prefers-color-scheme:dark){.b.rel{background:#1e2650;color:#a9b6ff}}
+.hint{font-size:13px;color:var(--muted);margin:0 0 12px}
 .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(80px);background:var(--ink);color:var(--bg);
   padding:10px 16px;border-radius:12px;font-size:14px;transition:transform .25s;z-index:10}
 .toast.show{transform:translateX(-50%) translateY(0)}
@@ -146,7 +154,7 @@ const store = {
 let marks = store.get("marks", {});           // id -> "saved" | "applied" | "hidden"
 let visit = store.get("visit", {current:null, baseline:null}); // baseline = data version seen before the latest one
 const state = { tab:"all", q:"", level:new Set(["fresher","open"]), sources:new Set(), age:0, sort:"date", shown:40 };
-let JOBS = [], UPDATED = null;
+let JOBS = [], UPDATED = null, AAI = [], aaiRelevantOnly = true;
 
 function daysAgo(d){ if(!d) return null; return Math.floor((Date.now() - new Date(d+"T00:00:00").getTime())/864e5) }
 function rel(d){ const n = daysAgo(d); if(n===null) return ""; return n<=0 ? "today" : n===1 ? "yesterday" : n+" days ago" }
@@ -213,11 +221,37 @@ function renderTabs(){
     ["applied","Applied", count(j=>marks[j.id]==="applied")],
     ["hidden","Hidden", count(j=>marks[j.id]==="hidden")],
   ];
+  if (AAI.length) tabs.push(["aai","✈ AAI", AAI.filter(n=>!aaiRelevantOnly||n.relevant).length]);
   $("#tabs").innerHTML = tabs.map(([k,l,n]) => `<button class="chip" data-tab="${k}" aria-pressed="${state.tab===k}">${l}<span class="n">${n}</span></button>`).join("");
+}
+
+function noticeCard(n){
+  const fresh = visit.baseline ? n.changed > visit.baseline.slice(0,10) : n.changed === (UPDATED||"").slice(0,10);
+  const reg = n.links.find(l=>l.label==="Register");
+  return `<article class="card notice">
+    <div class="ttl"><h2>${esc(n.title)}</h2>
+      <div class="meta"><span>${esc(n.department||"AAI")}</span>${n.posted?`<span>· posted ${esc(n.posted.split("-").reverse().join("-"))}</span>`:""}<span>· updated ${rel(n.updated)}</span></div></div>
+    <div class="badges">
+      ${fresh?`<span class="b new">UPDATED</span>`:""}
+      ${n.relevant?`<span class="b rel">Relevant for you</span>`:""}
+      ${n.posts && n.posts!=="N/A"?`<span class="b">${esc(n.posts)} post${n.posts==="1"?"":"s"}</span>`:""}
+    </div>
+    <div class="links">${n.links.map(l=>`<a class="${l===reg||(!reg&&l.label==="Advertisement")?"primary":""}" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}${l.updated?`<small>${esc(l.updated.slice(5).split("-").reverse().join("/"))}</small>`:""}</a>`).join("")}</div>
+  </article>`;
+}
+
+function renderAAI(){
+  let list = AAI.filter(n => !aaiRelevantOnly || n.relevant);
+  if (state.q){ const ws=state.q.toLowerCase().split(/\s+/); list = list.filter(n => ws.every(w => (n.title+" "+n.department).toLowerCase().includes(w))); }
+  $("#list").innerHTML = `<p class="hint">Recruitment notices from <a href="https://www.aai.aero/en/careers/recruitment" target="_blank" rel="noopener">aai.aero</a>, newest updates first.
+    <button class="chip" id="aai-rel" aria-pressed="${aaiRelevantOnly}">Relevant for you only</button></p>`
+    + (list.length ? list.map(noticeCard).join("") : `<div class="empty">No notices match.</div>`);
+  $("#more").hidden = true;
 }
 
 function render(){
   renderTabs();
+  if (state.tab==="aai") return renderAAI();
   let list = JOBS.filter(matches);
   if (state.sort==="match") list.sort((a,b)=>b.skills.length-a.skills.length || (b.level==="fresher")-(a.level==="fresher"));
   if (state.sort==="company") list.sort((a,b)=>a.company.localeCompare(b.company));
@@ -256,6 +290,7 @@ document.addEventListener("click", e => {
     render();
   }
   else if (t.id==="ftoggle"){ const f=$("#filters"); f.classList.toggle("open"); t.setAttribute("aria-expanded", f.classList.contains("open")); }
+  else if (t.id==="aai-rel"){ aaiRelevantOnly=!aaiRelevantOnly; render(); }
   else if (t.id==="more"){ state.shown+=40; render(); }
 });
 let deb; $("#q").addEventListener("input", e => { clearTimeout(deb); deb=setTimeout(()=>{ state.q=e.target.value.trim(); state.shown=40; render(); },120) });
@@ -268,6 +303,7 @@ fetch("jobs.json?ts="+Date.now()).then(r=>r.json()).then(d=>{
   if (visit.current !== UPDATED){ visit = {baseline: visit.current, current: UPDATED}; store.set("visit", visit); }
   if (count(isNew) > 0) state.tab = "new";
   renderStats(); renderFilters(); render();
+  fetch("aai.json?ts="+Date.now()).then(r=>r.ok?r.json():null).then(a=>{ if(a){ AAI=a.notices||[]; render(); } }).catch(()=>{});
 }).catch(()=>{ $("#list").innerHTML = `<div class="empty">Couldn't load jobs.json. If this is the first deploy, the first scrape may still be running.</div>` });
 </script>
 </body>
