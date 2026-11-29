@@ -1,6 +1,4467 @@
 {
-"updated": "2026-11-29T16:51+00:00",
+"updated": "2026-11-29T16:54+00:00",
 "jobs": [
+{
+"title": "AI-Engineer (GenAI / Agentic AI)",
+"company": "Hitachi Energy",
+"location": "Bengaluru(Hebbal), India",
+"url": "https://www.naukri.com/job-listings-ai-engineer-genai-agentic-ai-hitachi-energy-bengaluru-5-to-10-years-291126002096",
+"source": "naukri",
+"posted": "2026-11-29",
+"level": "open",
+"skills": [
+"AI/ML"
+],
+"experience": "5-10 Yrs",
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "aiengineergenaiagenticai|hitachienergy",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "naukri",
+"url": "https://www.naukri.com/job-listings-ai-engineer-genai-agentic-ai-hitachi-energy-bengaluru-5-to-10-years-291126002096"
+}
+]
+},
+{
+"title": "Graduate Engineering Trainee",
+"company": "AB Associates",
+"location": "Nashik, Maharashtra, India",
+"url": "https://www.linkedin.com/jobs/view/4494278311",
+"source": "linkedin",
+"posted": "2026-11-29",
+"level": "fresher",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "graduateengineeringtrainee|abassociates",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4494278311"
+}
+]
+},
+{
+"title": "Graduate Engineer Trainee,Order Management",
+"company": "Konecranes",
+"location": "Pune Division, Maharashtra, India",
+"url": "https://www.linkedin.com/jobs/view/4450473265",
+"source": "linkedin",
+"posted": "2026-11-29",
+"level": "fresher",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "graduateengineertraineeordermanagement|konecranes",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4450473265"
+}
+]
+},
+{
+"title": "Graduate Software Engineer Trainee",
+"company": "SyncSaS Technologies",
+"location": "Nagpur, Maharashtra, India",
+"url": "https://www.linkedin.com/jobs/view/4494291151",
+"source": "linkedin",
+"posted": "2026-11-29",
+"level": "fresher",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "graduatesoftwareengineertrainee|syncsastechnologies",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4494291151"
+}
+]
+},
+{
+"title": "Structural Engineer /Trainee (M.Tech)",
+"company": "ARKCCON ING™ Consultancy",
+"location": "Ahmedabad, Gujarat, India",
+"url": "https://www.linkedin.com/jobs/view/4494278728",
+"source": "linkedin",
+"posted": "2026-11-29",
+"level": "fresher",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "structuralengineertraineemtech|arkcconingconsultancy",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4494278728"
+}
+]
+},
+{
+"title": "Web Chat Process Executive (Work From Home)",
+"company": "Workis Solution",
+"location": "India",
+"url": "https://www.naukri.com/job-listings-web-chat-process-executive-work-from-home-workis-solution-pune-0-to-2-years-291126004170",
+"source": "naukri",
+"posted": "2026-11-29",
+"level": "open",
+"skills": [],
+"experience": "0-2 Yrs",
+"salary": "INR 250000.0–300000.0 yearly",
+"remote": true,
+"snippet": null,
+"id": "webchatprocessexecutiveworkfromhome|workissolution",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "naukri",
+"url": "https://www.naukri.com/job-listings-web-chat-process-executive-work-from-home-workis-solution-pune-0-to-2-years-291126004170"
+}
+]
+},
+{
+"title": "Service Engineer Trainee",
+"company": "Transasia Bio Medicals",
+"location": "Ahmedabad, India",
+"url": "https://www.naukri.com/job-listings-service-engineer-trainee-transasia-bio-medicals-ahmedabad-0-to-1-years-291126003996",
+"source": "naukri",
+"posted": "2026-11-29",
+"level": "fresher",
+"skills": [],
+"experience": "0-1 Yrs",
+"salary": "INR 300000.0–400000.0 yearly",
+"remote": false,
+"snippet": null,
+"id": "serviceengineertrainee|transasiabiomedicals",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "naukri",
+"url": "https://www.naukri.com/job-listings-service-engineer-trainee-transasia-bio-medicals-ahmedabad-0-to-1-years-291126003996"
+}
+]
+},
+{
+"title": "Graduate Engineer Trainee",
+"company": "Twin City Fan",
+"location": "Chennai, India",
+"url": "https://www.naukri.com/job-listings-graduate-engineer-trainee-twin-city-fan-chennai-0-to-0-years-291126003875",
+"source": "naukri",
+"posted": "2026-11-29",
+"level": "fresher",
+"skills": [],
+"experience": "0 Yrs",
+"salary": "INR 400000.0–400000.0 yearly",
+"remote": false,
+"snippet": null,
+"id": "graduateengineertrainee|twincityfan",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "naukri",
+"url": "https://www.naukri.com/job-listings-graduate-engineer-trainee-twin-city-fan-chennai-0-to-0-years-291126003875"
+}
+]
+},
+{
+"title": "AI Freshers only",
+"company": "Dependable Manpower Recruitment",
+"location": "Pune(Kharadi), India",
+"url": "https://www.naukri.com/job-listings-ai-freshers-only-dependable-manpower-recruitment-pune-0-to-0-years-291126003861",
+"source": "naukri",
+"posted": "2026-11-29",
+"level": "fresher",
+"skills": [
+"AI/ML"
+],
+"experience": "0 Yrs",
+"salary": "INR 125000.0–200000.0 yearly",
+"remote": false,
+"snippet": null,
+"id": "aifreshersonly|dependablemanpowerrecruitment",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "naukri",
+"url": "https://www.naukri.com/job-listings-ai-freshers-only-dependable-manpower-recruitment-pune-0-to-0-years-291126003861"
+}
+]
+},
+{
+"title": "Fullstack Developer",
+"company": "Bloq Quantum",
+"location": "Pune(Aundh), India",
+"url": "https://www.naukri.com/job-listings-fullstack-developer-bloq-quantum-pune-2-to-3-years-271126041756",
+"source": "naukri",
+"posted": "2026-11-29",
+"level": "open",
+"skills": [],
+"experience": "2-3 Yrs",
+"salary": "INR 420000.0–540000.0 yearly",
+"remote": false,
+"snippet": null,
+"id": "fullstackdeveloper|bloqquantum",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "naukri",
+"url": "https://www.naukri.com/job-listings-fullstack-developer-bloq-quantum-pune-2-to-3-years-271126041756"
+}
+]
+},
+{
+"title": "Qa Engineer",
+"company": "Recruito",
+"location": "India",
+"url": "https://www.naukri.com/job-listings-qa-engineer-recruito-gurugram-0-to-3-years-291126002398",
+"source": "naukri",
+"posted": "2026-11-29",
+"level": "open",
+"skills": [],
+"experience": "0-3 Yrs",
+"salary": "INR 1200000.0–1800000.0 yearly",
+"remote": true,
+"snippet": null,
+"id": "qaengineer|recruito",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "naukri",
+"url": "https://www.naukri.com/job-listings-qa-engineer-recruito-gurugram-0-to-3-years-291126002398"
+}
+]
+},
+{
+"title": ".Net Fullstack Developer",
+"company": "Assertive Business Solutions",
+"location": "Bengaluru, India",
+"url": "https://www.naukri.com/job-listings-net-fullstack-developer-assertive-business-solutions-bengaluru-5-to-10-years-291126002012",
+"source": "naukri",
+"posted": "2026-11-29",
+"level": "open",
+"skills": [],
+"experience": "5-10 Yrs",
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "netfullstackdeveloper|assertivebusinesssolutions",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "naukri",
+"url": "https://www.naukri.com/job-listings-net-fullstack-developer-assertive-business-solutions-bengaluru-5-to-10-years-291126002012"
+}
+]
+},
+{
+"title": ".NET Software Developer - Fullstack, Angular",
+"company": "HCLTech",
+"location": "Bengaluru, India",
+"url": "https://www.naukri.com/job-listings-net-software-developer-fullstack-angular-hcltech-bengaluru-5-to-10-years-291126001713",
+"source": "naukri",
+"posted": "2026-11-29",
+"level": "open",
+"skills": [],
+"experience": "5-10 Yrs",
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "netsoftwaredeveloperfullstackangular|hcltech",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "naukri",
+"url": "https://www.naukri.com/job-listings-net-software-developer-fullstack-angular-hcltech-bengaluru-5-to-10-years-291126001713"
+}
+]
+},
+{
+"title": ".NET Software Developer with AWS",
+"company": "HCLTech",
+"location": "Bengaluru, India",
+"url": "https://www.naukri.com/job-listings-net-software-developer-with-aws-hcltech-bengaluru-5-to-10-years-291126001705",
+"source": "naukri",
+"posted": "2026-11-29",
+"level": "open",
+"skills": [],
+"experience": "5-10 Yrs",
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "netsoftwaredeveloperwithaws|hcltech",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "naukri",
+"url": "https://www.naukri.com/job-listings-net-software-developer-with-aws-hcltech-bengaluru-5-to-10-years-291126001705"
+}
+]
+},
+{
+"title": "Junior Software Developer",
+"company": "Sihamco",
+"location": "MH, India",
+"url": "https://apply.workable.com/j/D95D712AC2",
+"source": "indeed",
+"posted": "2026-11-29",
+"level": "fresher",
+"skills": [
+"Python",
+"React",
+"SQL",
+"AI/ML"
+],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": "We're hiring a Junior Software Developer with approximately 1 year of experience to maintain and improve digital applications, including The Groves mobile app. Customers use the app to buy tickets, book restaurants, and explore events and entertainment. We are looking for a developer who already uses AI tools in daily work and has built software with them. You will take ownership of a live platform in a fast-paced ho…",
+"id": "juniorsoftwaredeveloper|sihamco",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://apply.workable.com/j/D95D712AC2"
+}
+]
+},
+{
+"title": "Junior ERPNext Developer",
+"company": "Ishan Ceramic (P) Ltd",
+"location": "UP, India",
+"url": "https://in.indeed.com/viewjob?jk=df5ea6f805c8872b",
+"source": "indeed",
+"posted": "2026-11-29",
+"level": "open",
+"skills": [
+"Python",
+"JavaScript",
+"SQL",
+"HTML/CSS"
+],
+"experience": null,
+"salary": "INR 35000.0–40000.0 monthly",
+"remote": false,
+"snippet": "Job Description – Junior ERPNext Developer Company: ISHAN WORLD Department: IT / Software Development Job Type: Full-Time Work Mode: On-site Location: Agra, Uttar Pradesh Job Overview ISHAN WORLD is looking for a motivated and technically skilled Junior ERPNext Developer to join our IT & Digital Transformation Team. The ideal candidate should have a strong interest in Full Stack Development, ERPNext customization, an…",
+"id": "juniorerpnextdeveloper|ishanceramicpltd",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://in.indeed.com/viewjob?jk=df5ea6f805c8872b"
+}
+]
+},
+{
+"title": "Software Developer",
+"company": "Tracqd",
+"location": "Nagpur, Maharashtra, India",
+"url": "https://www.linkedin.com/jobs/view/4494281365",
+"source": "linkedin",
+"posted": "2026-11-29",
+"level": "open",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "softwaredeveloper|tracqd",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4494281365"
+}
+]
+},
+{
+"title": "Python Developer Intern",
+"company": "Schoolabe",
+"location": "Noida(Sector 62), India",
+"url": "https://www.naukri.com/job-listings-python-developer-intern-schoolabe-noida-0-to-1-years-291126004040",
+"source": "naukri",
+"posted": "2026-11-29",
+"level": "fresher",
+"skills": [
+"Python"
+],
+"experience": "0-1 Yrs",
+"salary": "INR 120000.0–180000.0 yearly",
+"remote": false,
+"snippet": null,
+"id": "pythondeveloperintern|schoolabe",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "naukri",
+"url": "https://www.naukri.com/job-listings-python-developer-intern-schoolabe-noida-0-to-1-years-291126004040"
+}
+]
+},
+{
+"title": "Mern Full Stack Developer",
+"company": "Zensar",
+"location": "Hyderabad, Pune, Bengaluru, India",
+"url": "https://www.naukri.com/job-listings-mern-full-stack-developer-zensar-hyderabad-pune-bengaluru-8-to-12-years-291126003447",
+"source": "naukri",
+"posted": "2026-11-29",
+"level": "open",
+"skills": [],
+"experience": "8-12 Yrs",
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "mernfullstackdeveloper|zensar",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "naukri",
+"url": "https://www.naukri.com/job-listings-mern-full-stack-developer-zensar-hyderabad-pune-bengaluru-8-to-12-years-291126003447"
+}
+]
+},
+{
+"title": "Job Opportunity-.Net full stack Developer(azure)-Wipro",
+"company": "Wipro",
+"location": "Hyderabad, Pune, Bengaluru, India",
+"url": "https://www.naukri.com/job-listings-opportunity-net-full-stack-developer-azure-wipro-wipro-hyderabad-pune-bengaluru-7-to-9-years-291126003107",
+"source": "naukri",
+"posted": "2026-11-29",
+"level": "open",
+"skills": [],
+"experience": "7-9 Yrs",
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "jobopportunitynetfullstackdeveloperazurewipro|wipro",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "naukri",
+"url": "https://www.naukri.com/job-listings-opportunity-net-full-stack-developer-azure-wipro-wipro-hyderabad-pune-bengaluru-7-to-9-years-291126003107"
+}
+]
+},
+{
+"title": "HCL!Job opportunity Java full stack developer!! Face To Face interview",
+"company": "HCLTech",
+"location": "Madurai, Vijayawada, India",
+"url": "https://www.naukri.com/job-listings-hcl-opportunity-java-full-stack-developer-face-to-face-interview-hcltech-madurai-vijayawada-4-to-9-years-291126002936",
+"source": "naukri",
+"posted": "2026-11-29",
+"level": "open",
+"skills": [
+"Java"
+],
+"experience": "4-9 Yrs",
+"salary": "INR 1500000.0–2750000.0 yearly",
+"remote": false,
+"snippet": null,
+"id": "hcljobopportunityjavafullstackdeveloperfacetofaceinterview|hcltech",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "naukri",
+"url": "https://www.naukri.com/job-listings-hcl-opportunity-java-full-stack-developer-face-to-face-interview-hcltech-madurai-vijayawada-4-to-9-years-291126002936"
+}
+]
+},
+{
+"title": "Microsoft Dynamics 365 CRM & Full Stack .NET Developer",
+"company": "Prishatech India Opc",
+"location": "Bengaluru, India",
+"url": "https://www.naukri.com/job-listings-microsoft-dynamics-365-crm-full-stack-net-developer-prishatech-india-opc-bengaluru-7-to-11-years-291126002928",
+"source": "naukri",
+"posted": "2026-11-29",
+"level": "open",
+"skills": [],
+"experience": "7-11 Yrs",
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "microsoftdynamics365crmfullstacknetdeveloper|prishatechindiaopc",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "naukri",
+"url": "https://www.naukri.com/job-listings-microsoft-dynamics-365-crm-full-stack-net-developer-prishatech-india-opc-bengaluru-7-to-11-years-291126002928"
+}
+]
+},
+{
+"title": "Firmware Engineer Motor Control",
+"company": "Versa Drives",
+"location": "Coimbatore, India",
+"url": "https://www.naukri.com/job-listings-firmware-engineer-motor-control-versa-drives-coimbatore-3-to-8-years-291126002890",
+"source": "naukri",
+"posted": "2026-11-29",
+"level": "open",
+"skills": [
+"Embedded C"
+],
+"experience": "3-8 Yrs",
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "firmwareengineermotorcontrol|versadrives",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "naukri",
+"url": "https://www.naukri.com/job-listings-firmware-engineer-motor-control-versa-drives-coimbatore-3-to-8-years-291126002890"
+}
+]
+},
+{
+"title": "Junior ERPNext Developer",
+"company": "Ishan Ceramics",
+"location": "Agra(Kamla Nagar), India",
+"url": "https://www.naukri.com/job-listings-junior-erpnext-developer-ishan-ceramics-agra-2-to-3-years-291126002586",
+"source": "naukri",
+"posted": "2026-11-29",
+"level": "fresher",
+"skills": [],
+"experience": "2-3 Yrs",
+"salary": "INR 400000.0–475000.0 yearly",
+"remote": false,
+"snippet": null,
+"id": "juniorerpnextdeveloper|ishanceramics",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "naukri",
+"url": "https://www.naukri.com/job-listings-junior-erpnext-developer-ishan-ceramics-agra-2-to-3-years-291126002586"
+}
+]
+},
+{
+"title": "Urgently required- SAP ABAP on HANA - Tech Mahindra Ltd - PAN INDIA",
+"company": "Tech Mahindra",
+"location": "Hyderabad, Pune, Bengaluru, India",
+"url": "https://www.naukri.com/job-listings-urgently-required-sap-abap-on-hana-tech-mahindra-ltd-pan-india-tech-mahindra-hyderabad-pune-bengaluru-8-to-13-years-291126002254",
+"source": "naukri",
+"posted": "2026-11-29",
+"level": "open",
+"skills": [],
+"experience": "8-13 Yrs",
+"salary": "INR 1200000.0–2200000.0 yearly",
+"remote": false,
+"snippet": null,
+"id": "urgentlyrequiredsapabaponhanatechmahindraltdpanindia|techmahindra",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "naukri",
+"url": "https://www.naukri.com/job-listings-urgently-required-sap-abap-on-hana-tech-mahindra-ltd-pan-india-tech-mahindra-hyderabad-pune-bengaluru-8-to-13-years-291126002254"
+}
+]
+},
+{
+"title": "Associate AI Engineer",
+"company": "ArkOne",
+"location": "Bengaluru, Karnataka, India",
+"url": "https://www.linkedin.com/jobs/view/4494276307",
+"source": "linkedin",
+"posted": "2026-11-29",
+"level": "open",
+"skills": [
+"AI/ML"
+],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "associateaiengineer|arkone",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4494276307"
+}
+]
+},
+{
+"title": "Master Data Administrator",
+"company": "3i Infotech",
+"location": "Navi Mumbai, India",
+"url": "https://www.naukri.com/job-listings-master-data-administrator-3i-infotech-navi-mumbai-5-to-6-years-100826014507",
+"source": "naukri",
+"posted": "2026-11-29",
+"level": "open",
+"skills": [],
+"experience": "5-6 Yrs",
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "masterdataadministrator|3iinfotech",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "naukri",
+"url": "https://www.naukri.com/job-listings-master-data-administrator-3i-infotech-navi-mumbai-5-to-6-years-100826014507"
+}
+]
+},
+{
+"title": "Machine Learning Intern",
+"company": "ThinkNovaa Pvt. Ltd.",
+"location": "India",
+"url": "https://www.linkedin.com/jobs/view/4495604867",
+"source": "linkedin",
+"posted": "2026-11-29",
+"level": "fresher",
+"skills": [
+"AI/ML"
+],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "machinelearningintern|thinknovaapvtltd",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4495604867"
+}
+]
+},
+{
+"title": "Machine Learning Engineer",
+"company": "Dexterz Technology",
+"location": "India",
+"url": "https://www.linkedin.com/jobs/view/4495620237",
+"source": "linkedin",
+"posted": "2026-11-29",
+"level": "open",
+"skills": [
+"AI/ML"
+],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "machinelearningengineer|dexterztechnology",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4495620237"
+}
+]
+},
+{
+"title": "Machine Learning Engineer",
+"company": "JobSPhere",
+"location": "India",
+"url": "https://www.linkedin.com/jobs/view/4495610341",
+"source": "linkedin",
+"posted": "2026-11-29",
+"level": "open",
+"skills": [
+"AI/ML"
+],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "machinelearningengineer|jobsphere",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4495610341"
+}
+]
+},
+{
+"title": "Artificial Intelligence Intern",
+"company": "Jobs4PanIndia",
+"location": "India",
+"url": "https://www.linkedin.com/jobs/view/4495399878",
+"source": "linkedin",
+"posted": "2026-11-29",
+"level": "fresher",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "artificialintelligenceintern|jobs4panindia",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4495399878"
+}
+]
+},
+{
+"title": "AI Agent Development Intern",
+"company": "Everise India BPO Services",
+"location": "India",
+"url": "https://www.naukri.com/job-listings-ai-agent-development-intern-everise-india-bpo-services-bengaluru-0-to-1-years-210926029560",
+"source": "naukri",
+"posted": null,
+"level": "fresher",
+"skills": [
+"AI/ML"
+],
+"experience": null,
+"salary": "INR 20000.0–20000.0 monthly",
+"remote": true,
+"snippet": null,
+"id": "aiagentdevelopmentintern|everiseindiabposervices",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "naukri",
+"url": "https://www.naukri.com/job-listings-ai-agent-development-intern-everise-india-bpo-services-bengaluru-0-to-1-years-210926029560"
+}
+]
+},
+{
+"title": "Data Analyst Intern",
+"company": "Fatakpay Digital",
+"location": "Mumbai(Andheri East), India",
+"url": "https://www.naukri.com/job-listings-data-analyst-intern-fatakpay-digital-mumbai-0-to-1-years-261126025842",
+"source": "naukri",
+"posted": null,
+"level": "fresher",
+"skills": [],
+"experience": null,
+"salary": "INR 15000.0–15000.0 monthly",
+"remote": false,
+"snippet": null,
+"id": "dataanalystintern|fatakpaydigital",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "naukri",
+"url": "https://www.naukri.com/job-listings-data-analyst-intern-fatakpay-digital-mumbai-0-to-1-years-261126025842"
+}
+]
+},
+{
+"title": "Statistical Programmer/Data Scientist",
+"company": "Vaics Consulting",
+"location": "Hyderabad, India",
+"url": "https://www.naukri.com/job-listings-statistical-programmer-data-scientist-vaics-consulting-hyderabad-0-to-1-years-261126017783",
+"source": "naukri",
+"posted": null,
+"level": "open",
+"skills": [],
+"experience": null,
+"salary": "INR 10000.0–10000.0 monthly",
+"remote": false,
+"snippet": null,
+"id": "statisticalprogrammerdatascientist|vaicsconsulting",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "naukri",
+"url": "https://www.naukri.com/job-listings-statistical-programmer-data-scientist-vaics-consulting-hyderabad-0-to-1-years-261126017783"
+}
+]
+},
+{
+"title": "Intern - Data Analyst",
+"company": "Visint Health Care",
+"location": "Gurugram, India",
+"url": "https://www.naukri.com/job-listings-intern-data-analyst-visint-health-care-gurugram-0-to-1-years-271126505839",
+"source": "naukri",
+"posted": null,
+"level": "fresher",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "interndataanalyst|visinthealthcare",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "naukri",
+"url": "https://www.naukri.com/job-listings-intern-data-analyst-visint-health-care-gurugram-0-to-1-years-271126505839"
+}
+]
+},
+{
+"title": "AI Internship",
+"company": "Pitangent Analytics & Technology Solutions",
+"location": "Kolkata, India",
+"url": "https://www.naukri.com/job-listings-ai-internship-pitangent-analytics-amp-technology-solutions-pvt-ltd-kolkata-0-to-1-years-271126505561",
+"source": "naukri",
+"posted": null,
+"level": "fresher",
+"skills": [
+"AI/ML"
+],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "aiinternship|pitangentanalyticstechnologysolutions",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "naukri",
+"url": "https://www.naukri.com/job-listings-ai-internship-pitangent-analytics-amp-technology-solutions-pvt-ltd-kolkata-0-to-1-years-271126505561"
+}
+]
+},
+{
+"title": "AI Engineer Intern",
+"company": "Yanisa Execution",
+"location": "Mumbai, India",
+"url": "https://www.naukri.com/job-listings-ai-engineer-intern-yanisa-execution-mumbai-0-to-1-years-271126504574",
+"source": "naukri",
+"posted": null,
+"level": "fresher",
+"skills": [
+"AI/ML"
+],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "aiengineerintern|yanisaexecution",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "naukri",
+"url": "https://www.naukri.com/job-listings-ai-engineer-intern-yanisa-execution-mumbai-0-to-1-years-271126504574"
+}
+]
+},
+{
+"title": "AIML Engineer",
+"company": "Hexa Data Solutions",
+"location": "Hyderabad, India",
+"url": "https://www.naukri.com/job-listings-aiml-engineer-hexa-data-solutions-hyderabad-2-to-5-years-271126503162",
+"source": "naukri",
+"posted": null,
+"level": "open",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "aimlengineer|hexadatasolutions",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "naukri",
+"url": "https://www.naukri.com/job-listings-aiml-engineer-hexa-data-solutions-hyderabad-2-to-5-years-271126503162"
+}
+]
+},
+{
+"title": "Backend Engineering Intern",
+"company": "Fampay",
+"location": "Bengaluru, India",
+"url": "https://www.naukri.com/job-listings-backend-engineering-intern-fampay-bengaluru-0-to-1-years-271126503166",
+"source": "naukri",
+"posted": null,
+"level": "fresher",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "backendengineeringintern|fampay",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "naukri",
+"url": "https://www.naukri.com/job-listings-backend-engineering-intern-fampay-bengaluru-0-to-1-years-271126503166"
+}
+]
+},
+{
+"title": "Machine Learning Intern",
+"company": "Wayfair",
+"location": "Bengaluru, India",
+"url": "https://www.naukri.com/job-listings-machine-learning-intern-wayfair-technologies-bengaluru-0-to-1-years-271126502637",
+"source": "naukri",
+"posted": null,
+"level": "fresher",
+"skills": [
+"AI/ML"
+],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "machinelearningintern|wayfair",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "naukri",
+"url": "https://www.naukri.com/job-listings-machine-learning-intern-wayfair-technologies-bengaluru-0-to-1-years-271126502637"
+}
+]
+},
+{
+"title": "Hiring: Plant Automation Engineers – Freshers",
+"company": "Thingsi",
+"location": "Pune Division, Maharashtra, India",
+"url": "https://www.linkedin.com/jobs/view/4495395796",
+"source": "linkedin",
+"posted": "2026-11-29",
+"level": "fresher",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "hiringplantautomationengineersfreshers|thingsi",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4495395796"
+}
+]
+},
+{
+"title": "Analyst",
+"company": "Magna International",
+"location": "Bengaluru, Karnataka, India",
+"url": "https://www.linkedin.com/jobs/view/4417020867",
+"source": "linkedin",
+"posted": "2026-11-29",
+"level": "open",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "analyst|magnainternational",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4417020867"
+}
+]
+},
+{
+"title": "IoT Software Developer - Device Engineering Team-Husky(India) Guindy, Chennai",
+"company": "Husky Technologies",
+"location": "Chennai, Tamil Nadu, India",
+"url": "https://www.linkedin.com/jobs/view/4495399698",
+"source": "linkedin",
+"posted": "2026-11-29",
+"level": "open",
+"skills": [
+"Arduino/IoT"
+],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "iotsoftwaredeveloperdeviceengineeringteamhuskyindiaguindychennai|huskytechnologies",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4495399698"
+}
+]
+},
+{
+"title": "DEVELOPER L2",
+"company": "Wipro",
+"location": "Bengaluru, Karnataka, India",
+"url": "https://www.linkedin.com/jobs/view/4496061870",
+"source": "linkedin",
+"posted": "2026-11-29",
+"level": "open",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "developerl2|wipro",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4496061870"
+}
+]
+},
+{
+"title": "Data Analyst",
+"company": "JobSPhere",
+"location": "India",
+"url": "https://www.linkedin.com/jobs/view/4495619091",
+"source": "linkedin",
+"posted": "2026-11-29",
+"level": "open",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "dataanalyst|jobsphere",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4495619091"
+}
+]
+},
+{
+"title": "Business Analyst, Innovation lab",
+"company": "Amazon",
+"location": "Bengaluru, Karnataka, India",
+"url": "https://www.linkedin.com/jobs/view/4480525728",
+"source": "linkedin",
+"posted": "2026-11-29",
+"level": "open",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "businessanalystinnovationlab|amazon",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4480525728"
+}
+]
+},
+{
+"title": "Data Engineer",
+"company": "Yabx",
+"location": "Gurugram, India",
+"url": "https://www.naukri.com/job-listings-data-engineer-yabx-gurugram-2-to-5-years-291126003924",
+"source": "naukri",
+"posted": "2026-11-29",
+"level": "open",
+"skills": [],
+"experience": "2-5 Yrs",
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "dataengineer|yabx",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "naukri",
+"url": "https://www.naukri.com/job-listings-data-engineer-yabx-gurugram-2-to-5-years-291126003924"
+}
+]
+},
+{
+"title": "Data Specialist",
+"company": "3i Infotech",
+"location": "Mumbai, India",
+"url": "https://www.naukri.com/job-listings-data-specialist-3i-infotech-mumbai-1-to-2-years-300826004816",
+"source": "naukri",
+"posted": "2026-11-29",
+"level": "open",
+"skills": [],
+"experience": "1-2 Yrs",
+"salary": "INR 400000.0–700000.0 yearly",
+"remote": false,
+"snippet": null,
+"id": "dataspecialist|3iinfotech",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "naukri",
+"url": "https://www.naukri.com/job-listings-data-specialist-3i-infotech-mumbai-1-to-2-years-300826004816"
+}
+]
+},
+{
+"title": "Hiring Data Scientist",
+"company": "Pexrise Solutions",
+"location": "Bengaluru, India",
+"url": "https://www.naukri.com/job-listings-hiring-data-scientist-pexrise-solutions-bengaluru-3-to-8-years-240326020775",
+"source": "naukri",
+"posted": "2026-11-29",
+"level": "open",
+"skills": [],
+"experience": "3-8 Yrs",
+"salary": "INR 4000000.0–5000000.0 yearly",
+"remote": false,
+"snippet": null,
+"id": "hiringdatascientist|pexrisesolutions",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "naukri",
+"url": "https://www.naukri.com/job-listings-hiring-data-scientist-pexrise-solutions-bengaluru-3-to-8-years-240326020775"
+}
+]
+},
+{
+"title": "Data Engineer( Data bricks)",
+"company": "Careervitablr",
+"location": "Hyderabad, Gurugram, Bengaluru, India",
+"url": "https://www.naukri.com/job-listings-data-engineer-data-bricks-careervitablr-hyderabad-gurugram-bengaluru-5-to-7-years-290726015377",
+"source": "naukri",
+"posted": "2026-11-29",
+"level": "open",
+"skills": [],
+"experience": "5-7 Yrs",
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "dataengineerdatabricks|careervitablr",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "naukri",
+"url": "https://www.naukri.com/job-listings-data-engineer-data-bricks-careervitablr-hyderabad-gurugram-bengaluru-5-to-7-years-290726015377"
+}
+]
+},
+{
+"title": "SPM Analyst",
+"company": "bp",
+"location": "Pune, India",
+"url": "https://www.naukri.com/job-listings-spm-analyst-bp-pune-3-to-6-years-291126003167",
+"source": "naukri",
+"posted": "2026-11-29",
+"level": "open",
+"skills": [],
+"experience": "3-6 Yrs",
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "spmanalyst|bp",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "naukri",
+"url": "https://www.naukri.com/job-listings-spm-analyst-bp-pune-3-to-6-years-291126003167"
+}
+]
+},
+{
+"title": "Data Analyst",
+"company": "Newton School",
+"location": "Bengaluru, India",
+"url": "https://www.naukri.com/job-listings-data-analyst-newton-school-bengaluru-1-to-3-years-291126003139",
+"source": "naukri",
+"posted": "2026-11-29",
+"level": "open",
+"skills": [],
+"experience": "1-3 Yrs",
+"salary": "INR 600000.0–1000000.0 yearly",
+"remote": false,
+"snippet": null,
+"id": "dataanalyst|newtonschool",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "naukri",
+"url": "https://www.naukri.com/job-listings-data-analyst-newton-school-bengaluru-1-to-3-years-291126003139"
+}
+]
+},
+{
+"title": "HCl Tech Product Owner",
+"company": "HCLTech",
+"location": "Noida, India",
+"url": "https://www.naukri.com/job-listings-hcl-tech-product-owner-hcltech-noida-7-to-12-years-291126002897",
+"source": "naukri",
+"posted": "2026-11-29",
+"level": "open",
+"skills": [],
+"experience": "7-12 Yrs",
+"salary": "INR 900000.0–1900000.0 yearly",
+"remote": false,
+"snippet": null,
+"id": "hcltechproductowner|hcltech",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "naukri",
+"url": "https://www.naukri.com/job-listings-hcl-tech-product-owner-hcltech-noida-7-to-12-years-291126002897"
+}
+]
+},
+{
+"title": "Gcp Data Engineer",
+"company": "Deloitte Shared Services India",
+"location": "Hyderabad, Delhi / NCR, Mumbai (All Areas), India",
+"url": "https://www.naukri.com/job-listings-gcp-data-engineer-deloitte-shared-services-india-hyderabad-delhi-ncr-mumbai-all-areas-3-to-8-years-291126002830",
+"source": "naukri",
+"posted": "2026-11-29",
+"level": "open",
+"skills": [],
+"experience": "3-8 Yrs",
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "gcpdataengineer|deloittesharedservicesindia",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "naukri",
+"url": "https://www.naukri.com/job-listings-gcp-data-engineer-deloitte-shared-services-india-hyderabad-delhi-ncr-mumbai-all-areas-3-to-8-years-291126002830"
+}
+]
+},
+{
+"title": "HCL Tech- Agile Mythology+ Project Management",
+"company": "HCLTech",
+"location": "Bengaluru, India",
+"url": "https://www.naukri.com/job-listings-hcl-tech-agile-mythology-project-management-hcltech-bengaluru-9-to-14-years-291126002821",
+"source": "naukri",
+"posted": "2026-11-29",
+"level": "open",
+"skills": [],
+"experience": "9-14 Yrs",
+"salary": "INR 1000000.0–2000000.0 yearly",
+"remote": false,
+"snippet": null,
+"id": "hcltechagilemythologyprojectmanagement|hcltech",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "naukri",
+"url": "https://www.naukri.com/job-listings-hcl-tech-agile-mythology-project-management-hcltech-bengaluru-9-to-14-years-291126002821"
+}
+]
+},
+{
+"title": "HCL Tech - Business Analysis",
+"company": "HCLTech",
+"location": "Pune, Bengaluru, India",
+"url": "https://www.naukri.com/job-listings-hcl-tech-business-analysis-hcltech-pune-bengaluru-5-to-10-years-291126002783",
+"source": "naukri",
+"posted": "2026-11-29",
+"level": "open",
+"skills": [],
+"experience": "5-10 Yrs",
+"salary": "INR 700000.0–1700000.0 yearly",
+"remote": false,
+"snippet": null,
+"id": "hcltechbusinessanalysis|hcltech",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "naukri",
+"url": "https://www.naukri.com/job-listings-hcl-tech-business-analysis-hcltech-pune-bengaluru-5-to-10-years-291126002783"
+}
+]
+},
+{
+"title": "Data Scientist",
+"company": "Virtusa",
+"location": "Hyderabad, India",
+"url": "https://www.naukri.com/job-listings-data-scientist-virtusa-hyderabad-5-to-7-years-291126002062",
+"source": "naukri",
+"posted": "2026-11-29",
+"level": "open",
+"skills": [],
+"experience": "5-7 Yrs",
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "datascientist|virtusa",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "naukri",
+"url": "https://www.naukri.com/job-listings-data-scientist-virtusa-hyderabad-5-to-7-years-291126002062"
+}
+]
+},
+{
+"title": "Software Engineer- Apprentice",
+"company": "Bank of America",
+"location": "MH, India",
+"url": "https://careers.bankofamerica.com/en-us/job-detail/26043634/software-engineer-apprentice-multiple-locations",
+"source": "indeed",
+"posted": "2026-11-28",
+"level": "fresher",
+"skills": [
+"AI/ML",
+"Java",
+"Python"
+],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": "Job Description: About Us At Bank of America, we are guided by a common purpose to help make financial lives better through the power of every connection. Responsible Growth is how we run our company and how we deliver for our clients, teammates, communities and shareholders every day. One of the keys to driving Responsible Growth is being a great place to work for our teammates around the world. We’re devoted to bei…",
+"id": "softwareengineerapprentice|bankofamerica",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://careers.bankofamerica.com/en-us/job-detail/26043634/software-engineer-apprentice-multiple-locations"
+},
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4496047135"
+}
+]
+},
+{
+"title": "Junior Software Developer Trainee | 2026 , 2027 Batch",
+"company": "TechMonastic Solutions Pvt. Ltd.",
+"location": "WB, India",
+"url": "https://in.indeed.com/viewjob?jk=7e37682e954d6f7f",
+"source": "indeed",
+"posted": "2026-11-28",
+"level": "fresher",
+"skills": [
+"AI/ML",
+"JavaScript",
+"React",
+"SQL"
+],
+"experience": null,
+"salary": "INR 10051.0–15567.0 monthly",
+"remote": false,
+"snippet": "Job Title: Software Developer Trainee | 2026 , 2027 Passouts Location: Kolkata Company: TechMonastic Solutions Pvt. Ltd. Products: MultiVendorX, DualCube Batch Eligibility: 2026 Passouts ONLY Employment Type: Full-time About the role We are hiring Software Developer Freshers (2026 graduates) who have strong fundamentals and a genuine interest in building real-world products used globally . This role is ideal for stud…",
+"id": "juniorsoftwaredevelopertrainee20262027batch|techmonasticsolutionspvtltd",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://in.indeed.com/viewjob?jk=7e37682e954d6f7f"
+}
+]
+},
+{
+"title": "Junior Embedded Engineer",
+"company": "Swasemi Private Limited",
+"location": "GJ, India",
+"url": "https://in.indeed.com/viewjob?jk=b8d6a9892cb29592",
+"source": "indeed",
+"posted": "2026-11-28",
+"level": "open",
+"skills": [
+"AI/ML",
+"Arduino/IoT",
+"Embedded C",
+"Python"
+],
+"experience": null,
+"salary": "INR 20000.0–35000.0 monthly",
+"remote": false,
+"snippet": "About SWASEMI SWASEMI (Smart Weather and Sensor Electronics Manufacturing & Integration) is an emerging technology-driven company in Ahmedabad focused on advanced sensing solutions, embedded electronics and AI-enabled weather monitoring systems. We build innovative products and prototypes for environmental, industrial and defense applications, taking ideas from concept to production. Job Role: Embedded Engineer Exper…",
+"id": "juniorembeddedengineer|swasemiprivatelimited",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://in.indeed.com/viewjob?jk=b8d6a9892cb29592"
+}
+]
+},
+{
+"title": "IT Support Engineer",
+"company": "VETRI CINEMAS",
+"location": "TN, India",
+"url": "https://in.indeed.com/viewjob?jk=2085ea6f7e87ee2a",
+"source": "indeed",
+"posted": "2026-11-28",
+"level": "fresher",
+"skills": [],
+"experience": null,
+"salary": "INR 15000.0–25000.0 monthly",
+"remote": false,
+"snippet": "Job Summary: We are looking for a skilled IT Support Engineer to maintain and support the IT infrastructure of our cinema theatre, ensuring smooth operation of computer systems, servers, POS machines, ticket booking systems, CCTV and network devices. Key Responsibilities: Provide technical support for computers, laptops, printers and other IT equipment. Maintain and troubleshoot POS machines, ticket booking systems a…",
+"id": "itsupportengineer|vetricinemas",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://in.indeed.com/viewjob?jk=2085ea6f7e87ee2a"
+}
+]
+},
+{
+"title": "Desktop & Laptop Service field engineer",
+"company": "ASCENT E-DIGIT SOLUTIONS PVT LTD",
+"location": "TN, India",
+"url": "https://in.indeed.com/viewjob?jk=588340f1f42ea9fb",
+"source": "indeed",
+"posted": "2026-11-28",
+"level": "fresher",
+"skills": [],
+"experience": null,
+"salary": "INR 15000.0–25000.0 monthly",
+"remote": false,
+"snippet": "We are looking for a Field Desktop Support Engineer to handle onsite support and service activities. Key Responsibilities: Installation and troubleshooting of Desktop, Laptops, Printer, and other IT hardware Basic networking support (LAN, router, switch configuration) OS installation and software troubleshooting Customer site visits for service and maintenance Coordinating with the service team and updating call stat…",
+"id": "desktoplaptopservicefieldengineer|ascentedigitsolutionspvtltd",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://in.indeed.com/viewjob?jk=588340f1f42ea9fb"
+}
+]
+},
+{
+"title": "GET (Graduate Engineer Trainee)",
+"company": "Columbia Machine Engineering (India) Pvt. Ltd",
+"location": "GJ, India",
+"url": "https://in.indeed.com/viewjob?jk=8a0214f9abba8568",
+"source": "indeed",
+"posted": "2026-11-28",
+"level": "fresher",
+"skills": [],
+"experience": null,
+"salary": "INR 18000.0 monthly",
+"remote": false,
+"snippet": "Supervis the Production activities such as Machine Shop / Fabrication Shop / Assembly Shop. Looking after the Production Planning activities. etc. Pay: From ₹18,000.00 per month Work Location: In person",
+"id": "getgraduateengineertrainee|columbiamachineengineeringindiapvtltd",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://in.indeed.com/viewjob?jk=8a0214f9abba8568"
+}
+]
+},
+{
+"title": "GET (Graduate Engineer Trainee)",
+"company": "Helium Renewables Energy Pvt Ltd.",
+"location": "UP, India",
+"url": "https://in.indeed.com/viewjob?jk=ac0e2fc7d4f28b7a",
+"source": "indeed",
+"posted": "2026-11-28",
+"level": "fresher",
+"skills": [],
+"experience": null,
+"salary": "INR 14000.0–16000.0 monthly",
+"remote": false,
+"snippet": "main working is site installation, field visits, commissioning and Btech electrical or Diploma Electrical preferred candidate must be able to relocate all over India contact HR Geetanjali 9236351894 Pay: ₹14,000.00 - ₹16,000.00 per month Work Location: In person",
+"id": "getgraduateengineertrainee|heliumrenewablesenergypvtltd",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://in.indeed.com/viewjob?jk=ac0e2fc7d4f28b7a"
+}
+]
+},
+{
+"title": "Diploma Engineer Trainee - Electrical (2026 passout)",
+"company": "Vertiv",
+"location": "Chennai, Tamil Nadu, India",
+"url": "https://www.linkedin.com/jobs/view/4471627041",
+"source": "linkedin",
+"posted": "2026-11-28",
+"level": "fresher",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "diplomaengineertraineeelectrical2026passout|vertiv",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4471627041"
+}
+]
+},
+{
+"title": "Apprentice-Technical Support Engineer",
+"company": "Oceaneering",
+"location": "Chandigarh, Chandigarh, India",
+"url": "https://www.linkedin.com/jobs/view/4480334117",
+"source": "linkedin",
+"posted": "2026-11-28",
+"level": "fresher",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "apprenticetechnicalsupportengineer|oceaneering",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4480334117"
+}
+]
+},
+{
+"title": ".Net Developer Apprentice",
+"company": "Crowe Capabilities Center – India",
+"location": "Greater Hyderabad Area",
+"url": "https://www.linkedin.com/jobs/view/4488467064",
+"source": "linkedin",
+"posted": "2026-11-28",
+"level": "fresher",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "netdeveloperapprentice|crowecapabilitiescenterindia",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4488467064"
+}
+]
+},
+{
+"title": "Associate Software Engineer",
+"company": "URJACART Energy Labs Pvt Ltd",
+"location": "UP, India",
+"url": "https://in.indeed.com/viewjob?jk=a0520c088f24e55b",
+"source": "indeed",
+"posted": "2026-11-28",
+"level": "fresher",
+"skills": [],
+"experience": null,
+"salary": "INR 240000.0–360000.0 yearly",
+"remote": false,
+"snippet": "Work with Senior Engineers in reviewing and debugging code Deploy Conversant’s applications as required Collaborate with the Engineering, Quality Engineering, Product Management, Documentation, and product build teams and the open source community Write code for new features including unit and integration tests Install and configure various offerings to understand integration features to be developed Submit patches f…",
+"id": "associatesoftwareengineer|urjacartenergylabspvtltd",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://in.indeed.com/viewjob?jk=a0520c088f24e55b"
+}
+]
+},
+{
+"title": "Junior DotNet Engineer (Backend Dev)",
+"company": "PSR computers",
+"location": "DL, India",
+"url": "https://in.indeed.com/viewjob?jk=f7d2245e7aa3230a",
+"source": "indeed",
+"posted": "2026-11-28",
+"level": "open",
+"skills": [
+"SQL"
+],
+"experience": null,
+"salary": "INR 385000.0 yearly",
+"remote": false,
+"snippet": "Job Title: Backend Developer Company: P.S.R Computers Location: Delhi (On-site preferred) Experience: 1–2 Years Website: www.psrcomputers.com About Us PSR Computers is a long-established software company developing management software for schools, institutes and businesses. Our products include fee management, billing & GST, accounting, payroll and reporting systems used daily by institutions. We are expanding our so…",
+"id": "juniordotnetengineerbackenddev|psrcomputers",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://in.indeed.com/viewjob?jk=f7d2245e7aa3230a"
+}
+]
+},
+{
+"title": "Junior Developer",
+"company": "Bhawani Estates",
+"location": "Mumbai, Maharashtra, India",
+"url": "https://www.linkedin.com/jobs/view/4494244699",
+"source": "linkedin",
+"posted": "2026-11-28",
+"level": "fresher",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "juniordeveloper|bhawaniestates",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4494244699"
+}
+]
+},
+{
+"title": "Full Stack SDE",
+"company": "Yotuh Energy",
+"location": "Chennai, Tamil Nadu, India",
+"url": "https://www.linkedin.com/jobs/view/4495372442",
+"source": "linkedin",
+"posted": "2026-11-28",
+"level": "open",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "fullstacksde|yotuhenergy",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4495372442"
+}
+]
+},
+{
+"title": "Analyst, Full Stack Developer (Credit Technology)",
+"company": "Ares Management",
+"location": "Mumbai Metropolitan Region",
+"url": "https://www.linkedin.com/jobs/view/4486239431",
+"source": "linkedin",
+"posted": "2026-11-28",
+"level": "open",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "analystfullstackdevelopercredittechnology|aresmanagement",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4486239431"
+}
+]
+},
+{
+"title": "Java Developer - Software Development",
+"company": "Janha Consulting Services",
+"location": "Jaipur, Rajasthan, India",
+"url": "https://www.linkedin.com/jobs/view/4495357712",
+"source": "linkedin",
+"posted": "2026-11-28",
+"level": "open",
+"skills": [
+"Java"
+],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "javadevelopersoftwaredevelopment|janhaconsultingservices",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4495357712"
+}
+]
+},
+{
+"title": "Software Engineer 1 (Java Developer)",
+"company": "Sophos",
+"location": "India",
+"url": "https://www.linkedin.com/jobs/view/4487346252",
+"source": "linkedin",
+"posted": "2026-11-28",
+"level": "open",
+"skills": [
+"Java"
+],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "softwareengineer1javadeveloper|sophos",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4487346252"
+}
+]
+},
+{
+"title": "Full Stack Developer (MERN)",
+"company": "Midbrains Technologies",
+"location": "MH, India",
+"url": "https://in.indeed.com/viewjob?jk=351d40d2830b5e0d",
+"source": "indeed",
+"posted": "2026-11-28",
+"level": "fresher",
+"skills": [
+"Python",
+"Java"
+],
+"experience": null,
+"salary": "INR 120000.0–250000.0 yearly",
+"remote": false,
+"snippet": "Hiring Freshers and interns Profile - MERN Stack developer Software Testing Java / Python Full stack developer Qualification - Any Grduate Call/ WhatsApp - 9156396168 Job Types: Full-time, Fresher, Internship Pay: ₹120,000.00 - ₹250,000.00 per year Work Location: In person",
+"id": "fullstackdevelopermern|midbrainstechnologies",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://in.indeed.com/viewjob?jk=351d40d2830b5e0d"
+}
+]
+},
+{
+"title": "Developer Intern",
+"company": "MKP Digital",
+"location": "GJ, India",
+"url": "https://in.indeed.com/viewjob?jk=2b93689a46b98f93",
+"source": "indeed",
+"posted": "2026-11-28",
+"level": "fresher",
+"skills": [
+"Python",
+"Java",
+"JavaScript",
+"HTML/CSS"
+],
+"experience": null,
+"salary": "INR 10000.0 monthly",
+"remote": false,
+"snippet": "Job Title: Software Developer Intern Job Type: Internship Experience: Fresher / 0–1 Year Location: Company Location Stipend: Mention Stipend Job Description: We are seeking a passionate Software Developer Intern interested in learning and working on real-world projects. The candidate will assist in developing, testing, and maintaining software applications. Key Responsibilities: Assist in software and web application…",
+"id": "developerintern|mkpdigital",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://in.indeed.com/viewjob?jk=2b93689a46b98f93"
+}
+]
+},
+{
+"title": "Web Developer Intern",
+"company": "TRENDZUP MEDIA CREATIONS PVT LTD",
+"location": "DL, India",
+"url": "https://in.indeed.com/viewjob?jk=c7da16ac86efca71",
+"source": "indeed",
+"posted": "2026-11-28",
+"level": "fresher",
+"skills": [
+"Python",
+"Java",
+"JavaScript",
+"React",
+"SQL",
+"HTML/CSS"
+],
+"experience": null,
+"salary": "INR 4000.0–8000.0 monthly",
+"remote": false,
+"snippet": "1.Stipend ; 4000 - 8000 2.Office Time: 9AM to 5:30PM 3.Internship Duration: 6 Months ( It would switch into 4 months base on your performance) 4.Educational Qualification: Candidates with any of the following qualifications are eligible to apply: B.Tech / B.E. (Any Stream) BCA / MCA ITI Diploma / Polytechnic in Computer Science or related fields Any other Computer Science or IT-related certification/course Note: Cand…",
+"id": "webdeveloperintern|trendzupmediacreationspvtltd",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://in.indeed.com/viewjob?jk=c7da16ac86efca71"
+}
+]
+},
+{
+"title": "Backend Engineer (Upto 30 LPA)",
+"company": "CodeRound AI",
+"location": "India",
+"url": "https://www.linkedin.com/jobs/view/4496030129",
+"source": "linkedin",
+"posted": "2026-11-28",
+"level": "open",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "backendengineerupto30lpa|coderoundai",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4496030129"
+}
+]
+},
+{
+"title": "Fullstack Software Engineer (Remote)",
+"company": "Joblet-AI",
+"location": "India",
+"url": "https://www.linkedin.com/jobs/view/4494240465",
+"source": "linkedin",
+"posted": "2026-11-28",
+"level": "open",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": true,
+"snippet": null,
+"id": "fullstacksoftwareengineerremote|jobletai",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4494240465"
+}
+]
+},
+{
+"title": "Backend Engineer",
+"company": "Auric AI Labs",
+"location": "Bengaluru, Karnataka, India",
+"url": "https://www.linkedin.com/jobs/view/4495364418",
+"source": "linkedin",
+"posted": "2026-11-28",
+"level": "open",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "backendengineer|auricailabs",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4495364418"
+}
+]
+},
+{
+"title": "AI Agent Engineer",
+"company": "Chef Pixel",
+"location": "Pune/Pimpri-Chinchwad Area",
+"url": "https://www.linkedin.com/jobs/view/4494267043",
+"source": "linkedin",
+"posted": "2026-11-28",
+"level": "open",
+"skills": [
+"AI/ML"
+],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "aiagentengineer|chefpixel",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4494267043"
+}
+]
+},
+{
+"title": "AI Engineer",
+"company": "Plansom",
+"location": "India",
+"url": "https://www.linkedin.com/jobs/view/4494249396",
+"source": "linkedin",
+"posted": "2026-11-28",
+"level": "open",
+"skills": [
+"AI/ML"
+],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "aiengineer|plansom",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4494249396"
+}
+]
+},
+{
+"title": "AI/ML Intern",
+"company": "BExO",
+"location": "PB, India",
+"url": "https://in.indeed.com/viewjob?jk=a85d7bf19d0efa97",
+"source": "indeed",
+"posted": "2026-11-28",
+"level": "fresher",
+"skills": [
+"Python",
+"AI/ML"
+],
+"experience": null,
+"salary": "INR 5000.0–8000.0 monthly",
+"remote": false,
+"snippet": "AI/ML Internship (2 Months) – BEXO.AI | Mohali (On-site) Job Title: AI/ML Intern Location: Mohali, Punjab Duration: 2 Months Job Type: Internship (On-site) About BEXO.AI BEXO.AI is a technology-driven company focused on building innovative AI-powered solutions. We are looking for enthusiastic students and fresh graduates who are eager to gain practical experience in Artificial Intelligence and Machine Learning by wor…",
+"id": "aimlintern|bexo",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://in.indeed.com/viewjob?jk=a85d7bf19d0efa97"
+}
+]
+},
+{
+"title": "AI/ML Intern",
+"company": "Bootcoding Pvt. LTD.",
+"location": "MH, India",
+"url": "https://in.indeed.com/viewjob?jk=08e41d44c82fa80a",
+"source": "indeed",
+"posted": "2026-11-28",
+"level": "fresher",
+"skills": [
+"Python",
+"SQL",
+"AI/ML"
+],
+"experience": null,
+"salary": "INR 5000.0–15000.0 monthly",
+"remote": false,
+"snippet": "Job Description – AI/ML Intern Company: Bootcoding Pvt. Ltd. Position: AI/ML Intern Employment Type: Internship Working Days: Monday to Saturday Working Hours: 8 Hours per Day Work Mode: On-Site Location: Nagpur, Maharashtra About Bootcoding Pvt. Ltd. Bootcoding Pvt. Ltd. is a technology and software development company focused on providing industry-oriented training, internships, and practical project development op…",
+"id": "aimlintern|bootcodingpvtltd",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://in.indeed.com/viewjob?jk=08e41d44c82fa80a"
+}
+]
+},
+{
+"title": "generative AI",
+"company": "BExO",
+"location": "PB, India",
+"url": "https://in.indeed.com/viewjob?jk=e6f0a1f9a102ea94",
+"source": "indeed",
+"posted": "2026-11-28",
+"level": "fresher",
+"skills": [
+"Python",
+"AI/ML"
+],
+"experience": null,
+"salary": "INR 5000.0–8000.0 monthly",
+"remote": false,
+"snippet": "We are looking for a passionate and enthusiastic Generative AI Intern who is eager to explore cutting-edge AI technologies, build intelligent applications, and work on real-world projects. Key Responsibilities Develop AI-powered applications using Large Language Models (LLMs). Design and optimize prompts for various AI use cases. Work with OpenAI, Gemini, Claude, or other Generative AI models. Build AI chatbots, assi…",
+"id": "generativeai|bexo",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://in.indeed.com/viewjob?jk=e6f0a1f9a102ea94"
+}
+]
+},
+{
+"title": "Machine Learning Intern",
+"company": "MediNex Workforce",
+"location": "India",
+"url": "https://www.linkedin.com/jobs/view/4495369673",
+"source": "linkedin",
+"posted": "2026-11-28",
+"level": "fresher",
+"skills": [
+"AI/ML"
+],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "machinelearningintern|medinexworkforce",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4495369673"
+}
+]
+},
+{
+"title": "AI & Machine Learning Intern",
+"company": "MediNex Workforce",
+"location": "India",
+"url": "https://www.linkedin.com/jobs/view/4495362886",
+"source": "linkedin",
+"posted": "2026-11-28",
+"level": "fresher",
+"skills": [
+"AI/ML"
+],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "aimachinelearningintern|medinexworkforce",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4495362886"
+}
+]
+},
+{
+"title": "Machine Learning Engineer Intern",
+"company": "College KakshA",
+"location": "India",
+"url": "https://www.linkedin.com/jobs/view/4495364036",
+"source": "linkedin",
+"posted": "2026-11-28",
+"level": "fresher",
+"skills": [
+"AI/ML"
+],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "machinelearningengineerintern|collegekaksha",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4495364036"
+}
+]
+},
+{
+"title": "Machine Learning Intern",
+"company": "Crossing Infotech",
+"location": "India",
+"url": "https://www.linkedin.com/jobs/view/4495382228",
+"source": "linkedin",
+"posted": "2026-11-28",
+"level": "fresher",
+"skills": [
+"AI/ML"
+],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "machinelearningintern|crossinginfotech",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4495382228"
+}
+]
+},
+{
+"title": "Artificial Intelligence Intern",
+"company": "Crossing Infotech",
+"location": "India",
+"url": "https://www.linkedin.com/jobs/view/4495367865",
+"source": "linkedin",
+"posted": "2026-11-28",
+"level": "fresher",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "artificialintelligenceintern|crossinginfotech",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4495367865"
+}
+]
+},
+{
+"title": "PMIC Systems Validation Engineer",
+"company": "Qualcomm",
+"location": "Bengaluru, Karnataka, India",
+"url": "https://www.linkedin.com/jobs/view/4469448921",
+"source": "linkedin",
+"posted": "2026-11-28",
+"level": "open",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "pmicsystemsvalidationengineer|qualcomm",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4469448921"
+}
+]
+},
+{
+"title": "Electronics Engineer - SiPi",
+"company": "Valeo",
+"location": "Chennai, Tamil Nadu, India",
+"url": "https://www.linkedin.com/jobs/view/4360764216",
+"source": "linkedin",
+"posted": "2026-11-28",
+"level": "open",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "electronicsengineersipi|valeo",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4360764216"
+}
+]
+},
+{
+"title": "Embedded Development Engineer",
+"company": "Emerson",
+"location": "Pune Division, Maharashtra, India",
+"url": "https://www.linkedin.com/jobs/view/4488149394",
+"source": "linkedin",
+"posted": "2026-11-28",
+"level": "open",
+"skills": [
+"Embedded C"
+],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "embeddeddevelopmentengineer|emerson",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4488149394"
+}
+]
+},
+{
+"title": "Automation Engineer",
+"company": "Chiltier",
+"location": "New Delhi, Delhi, India",
+"url": "https://www.linkedin.com/jobs/view/4495382005",
+"source": "linkedin",
+"posted": "2026-11-28",
+"level": "open",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "automationengineer|chiltier",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4495382005"
+}
+]
+},
+{
+"title": "Data Analyst Intern",
+"company": "Wahy Lab Solutions",
+"location": "KL, India",
+"url": "https://in.indeed.com/viewjob?jk=34ce4dbd455bda03",
+"source": "indeed",
+"posted": "2026-11-28",
+"level": "fresher",
+"skills": [
+"Python",
+"SQL"
+],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": "Data Analytics Intern About the Role Wahy Lab Solutions is looking for a motivated and detail-oriented Data Analytics Intern who is interested in working with data, analysing business information, and generating meaningful insights. This internship provides an opportunity to gain practical exposure to real-time projects and develop hands-on analytical skills. Requirements & Skills - Basic knowledge of Data Analytics …",
+"id": "dataanalystintern|wahylabsolutions",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://in.indeed.com/viewjob?jk=34ce4dbd455bda03"
+}
+]
+},
+{
+"title": "Data Analyst",
+"company": "Apexx Gold Mining Solution Private Limited",
+"location": "PB, India",
+"url": "https://in.indeed.com/viewjob?jk=34a3561ec92b3e61",
+"source": "indeed",
+"posted": "2026-11-28",
+"level": "fresher",
+"skills": [],
+"experience": null,
+"salary": "INR 15000.0 monthly",
+"remote": false,
+"snippet": "WE ARE HIRING | DATA ANALYST Apexx Gold Mining Solution Private Limited is looking for enthusiastic and analytical candidates to join our growing team! Position: Data Analyst Openings: 2 Job Location: Jalandhar Experience: Freshers are welcome Qualification: B.Tech / B.Sc. Key Requirements: Interest in data analysis and reporting Strong analytical and problem solving skills Good knowledge of MS Excel and other data t…",
+"id": "dataanalyst|apexxgoldminingsolutionprivatelimited",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://in.indeed.com/viewjob?jk=34a3561ec92b3e61"
+}
+]
+},
+{
+"title": "Python Research Developer",
+"company": "Panacorp Groups",
+"location": "TN, India",
+"url": "https://in.indeed.com/viewjob?jk=1daa183bbc59b0b1",
+"source": "indeed",
+"posted": "2026-11-28",
+"level": "open",
+"skills": [
+"Python",
+"AI/ML"
+],
+"experience": null,
+"salary": "INR 12000.0–25000.0 monthly",
+"remote": false,
+"snippet": "Company: Panacorp Software Solutions Pvt. Ltd. Location: Nagercoil, Kanyakumari Experience: 0–2 Years Salary: ₹12,000–₹25,000 per month (Negotiable based on skills and experience) Job Type: Full-Time | Work From Office Job Summary Panacorp is looking for a skilled Python Research Programmer to work on technical and academic research projects. The candidate will be responsible for implementing research methodologies, …",
+"id": "pythonresearchdeveloper|panacorpgroups",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://in.indeed.com/viewjob?jk=1daa183bbc59b0b1"
+}
+]
+},
+{
+"title": "Research Analyst",
+"company": "HRM Counsel",
+"location": "India",
+"url": "https://www.linkedin.com/jobs/view/4496026506",
+"source": "linkedin",
+"posted": "2026-11-28",
+"level": "open",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "researchanalyst|hrmcounsel",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4496026506"
+}
+]
+},
+{
+"title": "Software Test Engineer",
+"company": "Conneqt",
+"location": "KA, India",
+"url": "https://iaceiz.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/263522",
+"source": "indeed",
+"posted": "2026-11-27",
+"level": "fresher",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": "We are looking for enthusiastic and motivated freshers who are interested in building a career in Software Testing and Test Automation. Understand application functionality and testing requirements Perform manual testing activities and document test results Learn and work on automation testing tools and frameworks Assist in creating and executing test cases Identify, log, and track defects Collaborate with team membe…",
+"id": "softwaretestengineer|conneqt",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://iaceiz.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/263522"
+}
+]
+},
+{
+"title": "Integration Engineer-Rotationl shift",
+"company": "SOURCE INTEGRETA",
+"location": "UP, India",
+"url": "https://in.indeed.com/viewjob?jk=5f2ace88d55d7e23",
+"source": "indeed",
+"posted": "2026-11-27",
+"level": "open",
+"skills": [
+"Python",
+"Java",
+"JavaScript",
+"SQL"
+],
+"experience": null,
+"salary": "INR 23000.0–25000.0 monthly",
+"remote": false,
+"snippet": "Summary We are looking for a motivated and detail-oriented Integration Engineer to join our team. This role is suitable for freshers or candidates who are interested in system integration, APIs, troubleshooting, technical support, interface testing, IBM MQ, and IBM ACE. The ideal candidate should have good problem-solving skills and a willingness to learn new technologies. Key Responsibilities Assist in integrating d…",
+"id": "integrationengineerrotationlshift|sourceintegreta",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://in.indeed.com/viewjob?jk=5f2ace88d55d7e23"
+}
+]
+},
+{
+"title": "AI Engineer Intern",
+"company": "Archimidx IT Solutions Pvt Ltd.",
+"location": "TN, India",
+"url": "https://in.indeed.com/viewjob?jk=da870d35a543c896",
+"source": "indeed",
+"posted": "2026-11-27",
+"level": "fresher",
+"skills": [
+"AI/ML",
+"JavaScript",
+"Python",
+"SQL"
+],
+"experience": null,
+"salary": "INR 5000.0–10000.0 monthly",
+"remote": false,
+"snippet": "AI Engineer Intern About Archimidx Archimidx is an AI-powered education platform with a vision to democratize education through personalization. We are building an integrated ecosystem that helps students learn, validate their skills, prepare for interviews and discover career opportunities. We are looking for ambitious, curious and entrepreneurial individuals who want to experience how a technology takes its product…",
+"id": "aiengineerintern|archimidxitsolutionspvtltd",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://in.indeed.com/viewjob?jk=da870d35a543c896"
+}
+]
+},
+{
+"title": "Software Test Engineer",
+"company": "Perfect soft solutions",
+"location": "TN, India",
+"url": "https://in.indeed.com/viewjob?jk=9bb46cdbac380167",
+"source": "indeed",
+"posted": "2026-11-27",
+"level": "fresher",
+"skills": [
+"AI/ML",
+"HTML/CSS",
+"Java",
+"JavaScript",
+"Python",
+"SQL"
+],
+"experience": null,
+"salary": "INR 7500.0–12000.0 monthly",
+"remote": false,
+"snippet": "Job Title: Junior Software Test Engineer – Manual & Automation Testing (Fresher) Job Type: Full-Time Experience: Freshers / 0–1 Years Department: Quality Assurance (QA) / Software Testing Work Mode: Work From Office Location: Company Location Job Description We are looking for enthusiastic and detail-oriented Junior Software Test Engineers (Freshers) to join our Quality Assurance and Software Testing team. The ideal …",
+"id": "softwaretestengineer|perfectsoftsolutions",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://in.indeed.com/viewjob?jk=9bb46cdbac380167"
+}
+]
+},
+{
+"title": "Computer Hardware & Network Engineer",
+"company": "JMJ JEWELLERS",
+"location": "TN, India",
+"url": "https://in.indeed.com/viewjob?jk=3f7ce7b7c33a3564",
+"source": "indeed",
+"posted": "2026-11-27",
+"level": "fresher",
+"skills": [],
+"experience": null,
+"salary": "INR 13000.0–20000.0 monthly",
+"remote": false,
+"snippet": "Job Description We are looking for a skilled Computer Hardware & Network Engineer to manage and maintain our IT infrastructure. The ideal candidate should have experience in computer hardware, networking, servers, firewalls, and ISP coordination, with the ability to troubleshoot and resolve technical issues efficiently. Key Responsibilities Install, configure, and troubleshoot desktop computers, laptops, printers, an…",
+"id": "computerhardwarenetworkengineer|jmjjewellers",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://in.indeed.com/viewjob?jk=3f7ce7b7c33a3564"
+}
+]
+},
+{
+"title": "Graduate Engineer Trainee",
+"company": "GE HealthCare",
+"location": "KA, India",
+"url": "https://careers.gehealthcare.com/global/en/job/GEVGHLGLOBALR4049974EXTERNALENGLOBAL/Graduate-Engineer-Trainee?utm_source=indeed&utm_medium=phenom-feeds",
+"source": "indeed",
+"posted": "2026-11-27",
+"level": "fresher",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": "Job Description Summary =========================== The Production Team Leader provides leadership and support for the implementation, development & direction of production teams. The position implements actions to improve product & process quality, as well as accelerating and support cultural change efforts aimed at achieving organizational goals. . GE HealthCare is a leading global medical technology and digital so…",
+"id": "graduateengineertrainee|gehealthcare",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://careers.gehealthcare.com/global/en/job/GEVGHLGLOBALR4049974EXTERNALENGLOBAL/Graduate-Engineer-Trainee?utm_source=indeed&utm_medium=phenom-feeds"
+},
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4495832333"
+}
+]
+},
+{
+"title": "Trainee - Technical Support Engineer",
+"company": "iOPEX Technologies",
+"location": "TN, India",
+"url": "https://www.growatiopex.com/jobregistration/ODU=/",
+"source": "indeed",
+"posted": "2026-11-27",
+"level": "fresher",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": "Posted On Nov 27 2026 Chennai Job Summary We are seeking an enthusiastic and detail-oriented entry-level Technical Support Engineer to join our Customer Experience (CX) team. No prior industry experience is required—we provide comprehensive, paid training on modern CX pratices, tools, and communication best practices. Upon completing training, you will be deployed onto live CX projects to help customers troubleshoot …",
+"id": "traineetechnicalsupportengineer|iopextechnologies",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://www.growatiopex.com/jobregistration/ODU=/"
+}
+]
+},
+{
+"title": "Graduate Engineer Trainee - EEE",
+"company": "SISCO Energy Private Limited",
+"location": "TN, India",
+"url": "https://in.indeed.com/viewjob?jk=8e55ba4a852f15d2",
+"source": "indeed",
+"posted": "2026-11-27",
+"level": "open",
+"skills": [],
+"experience": null,
+"salary": "INR 30000.0–30000.0 monthly",
+"remote": false,
+"snippet": "Job Description – GET (Electrical Material Planning) Qualification: Diploma / B.E. – Electrical & Electronics Engineering (EEE) Experience: Freshers / 1–2 Years Department: Material Planning Vacancies: 1 Joining: Immediate Key Responsibilities Maintain monthly electrical material stock and job-wise inventory records. Prepare material indents for E&I materials based on BOM. Coordinate with Design and Purchase departme…",
+"id": "graduateengineertraineeeee|siscoenergyprivatelimited",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://in.indeed.com/viewjob?jk=8e55ba4a852f15d2"
+}
+]
+},
+{
+"title": "Graduate Engineer Trainee - Supply Chain Management",
+"company": "OPTIMUS ENVIROPRO PVT. LTD.",
+"location": "CH, India",
+"url": "https://in.indeed.com/viewjob?jk=3d80ccf2ac7d8b74",
+"source": "indeed",
+"posted": "2026-11-27",
+"level": "fresher",
+"skills": [],
+"experience": null,
+"salary": "INR 20000.0–30000.0 monthly",
+"remote": false,
+"snippet": "Trainee Engineer - Purchase Qualification - B.Tech (Mechanical /Electrical) 1. Compared Costs and Evaluate the quality and suitability of supplies, Material and Equipment. 2. Keep material spreadsheet up to date with current pricing. 3 Maintains tracking reports on all project materials and equipment purchase, 4. Expedite and liaise with suppliers to ensure timely delivery of goods. 5. Willing to Traveling. Job Type:…",
+"id": "graduateengineertraineesupplychainmanagement|optimusenviropropvtltd",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://in.indeed.com/viewjob?jk=3d80ccf2ac7d8b74"
+}
+]
+},
+{
+"title": "GET (Graduate Engineer Trainee)",
+"company": "Machintra Tech Pvt Ltd",
+"location": "TN, India",
+"url": "https://in.indeed.com/viewjob?jk=0d3f6bf138d68b71",
+"source": "indeed",
+"posted": "2026-11-27",
+"level": "fresher",
+"skills": [],
+"experience": null,
+"salary": "INR 16000.0–18000.0 monthly",
+"remote": false,
+"snippet": "We are looking for motivated Mechanical Engineering freshers to join our Tool Room / CNC / VMC machining team . The selected candidates will work closely with experienced machinists and engineers to learn precision machining and manufacturing processes. Key Responsibilities Assist in CNC / VMC machine operations Understand and follow engineering drawings Support in setting, loading, and unloading components Learn too…",
+"id": "getgraduateengineertrainee|machintratechpvtltd",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://in.indeed.com/viewjob?jk=0d3f6bf138d68b71"
+}
+]
+},
+{
+"title": "GET (Graduate Engineer Trainee)",
+"company": "NEW SWAN ENTERPRISES",
+"location": "PB, India",
+"url": "https://in.indeed.com/viewjob?jk=71291801bfe9e058",
+"source": "indeed",
+"posted": "2026-11-27",
+"level": "fresher",
+"skills": [],
+"experience": null,
+"salary": "INR 8000.0–18000.0 monthly",
+"remote": false,
+"snippet": "Key Responsibilities Assist in new product development activities for automotive sheet metal components. Study engineering drawings, dimensions and customer specifications. Support feasibility studies for new components. Coordinate with Tool Room for new die development, modifications and tooling trials. Assist in sample development and prototype inspection. Coordinate with Production and Quality departments during n…",
+"id": "getgraduateengineertrainee|newswanenterprises",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://in.indeed.com/viewjob?jk=71291801bfe9e058"
+}
+]
+},
+{
+"title": "Trainee Engineer (Planning ,QS & Billing)",
+"company": "Vijay Nirman Company Private Limited",
+"location": "KA, India",
+"url": "https://in.indeed.com/viewjob?jk=92c2bd658dfd5c0c",
+"source": "indeed",
+"posted": "2026-11-27",
+"level": "fresher",
+"skills": [
+"AutoCAD"
+],
+"experience": null,
+"salary": "INR 300000.0–450000.0 yearly",
+"remote": false,
+"snippet": "Experience: 0–1 Years Role Summary: An entry-level commercial role ideal for Civil Engineering graduates/diploma holders looking to build foundational skills in project estimation, billing, and cost tracking. Key Responsibilities: Assist in quantity take-offs from AutoCAD drawings for residential and commercial structures. Support senior engineers in preparing Bills of Quantities (BOQ) and basic rate analysis . Compi…",
+"id": "traineeengineerplanningqsbilling|vijaynirmancompanyprivatelimited",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://in.indeed.com/viewjob?jk=92c2bd658dfd5c0c"
+}
+]
+},
+{
+"title": "Embedded System Trainee",
+"company": "EVOLVE ROBOTICS LLP",
+"location": "KL, India",
+"url": "https://in.indeed.com/viewjob?jk=305524cb17b6e9d2",
+"source": "indeed",
+"posted": "2026-11-27",
+"level": "fresher",
+"skills": [
+"Arduino/IoT",
+"Embedded C"
+],
+"experience": null,
+"salary": "INR 5000.0–8000.0 monthly",
+"remote": false,
+"snippet": "EMBEDDED SYSTEMS TRAINEE Location: Kerala, India Experience: Freshers ABOUT THE ROLE We are looking for an Embedded Systems Trainee who is interested in learning and building a career in embedded systems and electronics. Freshers are welcome to apply. This opportunity is suitable for candidates who want to gain practical experience, upskill their technical knowledge, and work on real-time projects. WHAT YOU WILL LEAR…",
+"id": "embeddedsystemtrainee|evolveroboticsllp",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://in.indeed.com/viewjob?jk=305524cb17b6e9d2"
+}
+]
+},
+{
+"title": "Graduate Engineer Trainee (Mechanical)",
+"company": "unique measurement service",
+"location": "TN, India",
+"url": "https://in.indeed.com/viewjob?jk=707b7ff0b0dfd462",
+"source": "indeed",
+"posted": "2026-11-27",
+"level": "fresher",
+"skills": [],
+"experience": null,
+"salary": "INR 13000.0–25000.0 monthly",
+"remote": false,
+"snippet": "Job Description – Graduate Engineer Trainee (GET) Company: Unique Measurement Service (UMS) Position: Graduate Engineer Trainee (GET) Experience: Freshers (0–1 Year) Qualification: B.E. / B.Tech – Mechanical Engineering or Diploma in Mechanical Engineering Job Location: Coimbatore, Hosur, Bangalore, Chennai Job Summary We are looking for enthusiastic and technically interested freshers to join our team as Graduate En…",
+"id": "graduateengineertraineemechanical|uniquemeasurementservice",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://in.indeed.com/viewjob?jk=707b7ff0b0dfd462"
+}
+]
+},
+{
+"title": "Trainee Site Engineer – Civil Construction",
+"company": "Heather Homes",
+"location": "KL, India",
+"url": "https://in.indeed.com/viewjob?jk=fcd4cfaaca746852",
+"source": "indeed",
+"posted": "2026-11-27",
+"level": "fresher",
+"skills": [
+"AutoCAD"
+],
+"experience": null,
+"salary": "INR 10000.0–12000.0 monthly",
+"remote": false,
+"snippet": "Site Engineer Trainee – Civil Construction Job Summary We are looking for enthusiastic and motivated Trainee Site Engineers to join our Projects Department. This is an excellent opportunity for aspiring civil engineers to gain practical experience in construction site activities, project execution and technical coordination under the guidance of experienced professionals. Key Responsibilities Assist senior engineers …",
+"id": "traineesiteengineercivilconstruction|heatherhomes",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://in.indeed.com/viewjob?jk=fcd4cfaaca746852"
+}
+]
+},
+{
+"title": "Engineer in Training",
+"company": "Rockwell Automation",
+"location": "Pune Division, Maharashtra, India",
+"url": "https://www.linkedin.com/jobs/view/4495842456",
+"source": "linkedin",
+"posted": "2026-11-27",
+"level": "open",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "engineerintraining|rockwellautomation",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4495842456"
+}
+]
+},
+{
+"title": "Graduate Engineer Trainee",
+"company": "Ingersoll Rand",
+"location": "Greater Kolkata Area",
+"url": "https://www.linkedin.com/jobs/view/4479554240",
+"source": "linkedin",
+"posted": "2026-11-27",
+"level": "fresher",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "graduateengineertrainee|ingersollrand",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4479554240"
+}
+]
+},
+{
+"title": "Btech Freshers_2025-2026_Remote",
+"company": "GoLookAround",
+"location": "India",
+"url": "https://www.linkedin.com/jobs/view/4495085412",
+"source": "linkedin",
+"posted": "2026-11-27",
+"level": "fresher",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": true,
+"snippet": null,
+"id": "btechfreshers20252026remote|golookaround",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4495085412"
+}
+]
+},
+{
+"title": "Apprentice Trainee, Engineering",
+"company": "Valmet",
+"location": "Chennai, Tamil Nadu, India",
+"url": "https://www.linkedin.com/jobs/view/4495840415",
+"source": "linkedin",
+"posted": "2026-11-27",
+"level": "fresher",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "apprenticetraineeengineering|valmet",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4495840415"
+}
+]
+},
+{
+"title": "Associate Software Engineer",
+"company": "Aon",
+"location": "Gurgaon, Haryana, India",
+"url": "https://www.linkedin.com/jobs/view/4495550832",
+"source": "linkedin",
+"posted": "2026-11-27",
+"level": "fresher",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "associatesoftwareengineer|aon",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4495550832"
+}
+]
+},
+{
+"title": "Associate Software Engineer - IT",
+"company": "Flex",
+"location": "TN, India",
+"url": "https://flextronics.wd1.myworkdayjobs.com/en-US/Careers/job/India-Chennai/Associate-Software-Engineer---IT_WD235377",
+"source": "indeed",
+"posted": "2026-11-27",
+"level": "fresher",
+"skills": [
+"AI/ML",
+"Java",
+"JavaScript",
+"Python",
+"SQL"
+],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": "Flex is the diversified manufacturing partner of choice that helps market-leading brands design, build and deliver innovative products that improve the world. A career at Flex offers the opportunity to make a difference and invest in your growth in a respectful, inclusive, and collaborative environment. If you are excited about a role but don't meet every bullet point, we encourage you to apply and join us to create …",
+"id": "associatesoftwareengineerit|flex",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://flextronics.wd1.myworkdayjobs.com/en-US/Careers/job/India-Chennai/Associate-Software-Engineer---IT_WD235377"
+},
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4495301416"
+}
+]
+},
+{
+"title": "Associate Software Development Engineer",
+"company": "NTT DATA",
+"location": "TS, India",
+"url": "https://careers.nttdata.com/global/en/job/R-147641",
+"source": "indeed",
+"posted": "2026-11-27",
+"level": "fresher",
+"skills": [
+"Python",
+"Java",
+"JavaScript",
+"SQL",
+"AI/ML"
+],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": "Make an impact with NTT DATA Join a company that is pushing the boundaries of what is possible. We are renowned for our technical excellence and leading innovations, and for making a difference to our clients and society. Our workplace embraces diversity and inclusion – it’s a place where you can grow, belong and thrive. Your day at NTT DATA The Associate Software Development Engineer is an entry level subject matter…",
+"id": "associatesoftwaredevelopmentengineer|nttdata",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://careers.nttdata.com/global/en/job/R-147641"
+}
+]
+},
+{
+"title": "Engineering Intern - VIT",
+"company": "Preferred Apartment Communities",
+"location": "KA, India",
+"url": "https://revantage.wd1.myworkdayjobs.com/BXRE_Campus_Hiring/job/Bengaluru/Engineering-Intern---VIT_JR104664",
+"source": "indeed",
+"posted": "2026-11-27",
+"level": "fresher",
+"skills": [
+"React",
+"SQL"
+],
+"experience": null,
+"salary": "INR 50000.0–50000.0 monthly",
+"remote": false,
+"snippet": "About Catalyst: Catalyst is BXRE India’s flagship early-careers program, built to develop the next generation of real estate, finance, people, and technology talent. Analysts and associates join as a cohort and complete a structured induction. They are then placed into roles across BREIT portfolio companies, with ongoing learning, mentorship, and career milestones over their first two years. -------------------------…",
+"id": "engineeringinternvit|preferredapartmentcommunities",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://revantage.wd1.myworkdayjobs.com/BXRE_Campus_Hiring/job/Bengaluru/Engineering-Intern---VIT_JR104664"
+}
+]
+},
+{
+"title": "Associate Engineer",
+"company": "Conneqt",
+"location": "HR, India",
+"url": "https://iaceiz.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/266601",
+"source": "indeed",
+"posted": "2026-11-27",
+"level": "fresher",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": "A Desktop and Service Helpdesk profile is a frontline IT role that acts as the single point of contact for employees or clients experiencing technical issues . Professionals in this role ensure smooth business operations by providing remote and on-site support for hardware, software, network connectivity, and user accounts Incident Management: Serve as the first point of contact (Level 1 and Level 2) for troubleshoot…",
+"id": "associateengineer|conneqt",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://iaceiz.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/266601"
+}
+]
+},
+{
+"title": "Associate engineer",
+"company": "BT Group",
+"location": "KA, India",
+"url": "https://jobs.bt.com/job/Associate-engineer/64876-en_GB",
+"source": "indeed",
+"posted": "2026-11-27",
+"level": "fresher",
+"skills": [
+"AI/ML"
+],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": "Req ID: 64876 Job Function: Engineering Posting Start Date: 27/11/2026 Posting End Date: 03/12/2026 Division: BT International Job Location: IND-Bengaluru-Pritech Advertised Salary: Competitive Job Req ID: Posting Date: Function: Location: Salary: About the role ------------------ Global Network Build enables BT’s network readiness, transformation, and cost optimization by delivering infrastructure, simplifying the n…",
+"id": "associateengineer|btgroup",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://jobs.bt.com/job/Associate-engineer/64876-en_GB"
+}
+]
+},
+{
+"title": "Software Engineering Professional",
+"company": "BT Group",
+"location": "KA, India",
+"url": "https://jobs.bt.com/job/Software-Engineering-Professional/60355-en_GB",
+"source": "indeed",
+"posted": "2026-11-27",
+"level": "open",
+"skills": [
+"Python",
+"Java",
+"JavaScript",
+"AI/ML"
+],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": "Req ID: 60355 Job Function: Software Engineering Posting Start Date: 26/11/2026 Posting End Date: 29/11/2026 Division: Digital Job Location: IND-Bengaluru-RMZ Ecoworld Advertised Salary: Competitive Recruiter: Mounika Nagabhiru Hiring Manager: Dinesh Negi Career Grade: E Internal Closing Date: 15-July-2026 About the role ------------------ We are looking for a GenAI Engineer to create, build, and scale production-gra…",
+"id": "softwareengineeringprofessional|btgroup",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://jobs.bt.com/job/Software-Engineering-Professional/60355-en_GB"
+}
+]
+},
+{
+"title": "Generative AI & Agent Systems Engineer",
+"company": "Bosch",
+"location": "KA, India",
+"url": "https://jobs.smartrecruiters.com/BoschGroup/744000163962948-generative-ai-agent-systems-engineer",
+"source": "indeed",
+"posted": "2026-11-27",
+"level": "open",
+"skills": [
+"Python",
+"AI/ML"
+],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": "Company Description Bosch Global Software Technologies Private Limited is a 100% owned subsidiary of Robert Bosch GmbH, one of the world's leading global supplier of technology and services, offering end-to-end Engineering, IT and Business Solutions. With over 27,000+ associates, it’s the largest software development center of Bosch, outside Germany, indicating that it is the Technology Powerhouse of Bosch in India w…",
+"id": "generativeaiagentsystemsengineer|bosch",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://jobs.smartrecruiters.com/BoschGroup/744000163962948-generative-ai-agent-systems-engineer"
+}
+]
+},
+{
+"title": "AI Engineer - Intermediate",
+"company": "Equifax",
+"location": "MH, India",
+"url": "https://careers.equifax.com/en/jobs/j00180577/ai-engineer-intermediate/",
+"source": "indeed",
+"posted": "2026-11-27",
+"level": "open",
+"skills": [
+"Python",
+"SQL",
+"AI/ML"
+],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": "Pune India Data & Analytics Full time 11/27/2026 J00180577 To play this video, please accept Functional & Personalisation cookies in your cookie preferences. Manage Preferences Equifax is where you can power your possible. If you want to achieve your true potential, chart new paths, develop new skills, collaborate with bright minds, and make a meaningful impact, we want to hear from you. What you will do Run releases…",
+"id": "aiengineerintermediate|equifax",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://careers.equifax.com/en/jobs/j00180577/ai-engineer-intermediate/"
+}
+]
+},
+{
+"title": "Advances Associate, Technology Support",
+"company": "Pearson",
+"location": "UP, India",
+"url": "https://pearson.jobs/honolulu-hi/advances-associate-technology-support/7AC5743820A44CE0B2D9CFBAD7190C5E/job/",
+"source": "indeed",
+"posted": "2026-11-27",
+"level": "open",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": "Job Title: Advanced Associate, Technology Support Location: Noida (Delhi-NCR) (Onsite) Job Description: Within Pearson's Technology Field Services Team, you will be responsible for providing a first class support service to the Pearson businesses with respect to the devices in use in the day-to-day operation. The EUST is service driven and will be required to provide support to all devices in use by the business. Pea…",
+"id": "advancesassociatetechnologysupport|pearson",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://pearson.jobs/honolulu-hi/advances-associate-technology-support/7AC5743820A44CE0B2D9CFBAD7190C5E/job/"
+}
+]
+},
+{
+"title": "Junior RPA Developer",
+"company": "Notified",
+"location": "TN, India",
+"url": "https://equiniti.wd3.myworkdayjobs.com/en-US/Opportunities/job/Chennai---Unit-1/Junior-RPA-Developer_R18255",
+"source": "indeed",
+"posted": "2026-11-27",
+"level": "open",
+"skills": [
+"SQL",
+"AI/ML"
+],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": "Management Level H Job Title: Junior RPA Developer (Blue Prism) Experience: 2+ Years Location: Chennai (US Shift) Employment Type: Full-Time Job Summary We are seeking a skilled and motivated RPA Developer with 2+ years of experience in Robotic Process Automation (RPA) development and support. The ideal candidate should have hands-on experience in Blue Prism , strong analytical skills, and the ability to design, deve…",
+"id": "juniorrpadeveloper|notified",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://equiniti.wd3.myworkdayjobs.com/en-US/Opportunities/job/Chennai---Unit-1/Junior-RPA-Developer_R18255"
+}
+]
+},
+{
+"title": "Junior RPA Developer",
+"company": "Equiniti",
+"location": "TN, India",
+"url": "https://equiniti.wd3.myworkdayjobs.com/en-US/Opportunities/job/Chennai---Unit-1/Junior-RPA-Developer_R18255",
+"source": "indeed",
+"posted": "2026-11-27",
+"level": "open",
+"skills": [
+"SQL",
+"AI/ML"
+],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": "Management Level H Job Title: Junior RPA Developer (Blue Prism) Experience: 2+ Years Location: Chennai (US Shift) Employment Type: Full-Time Job Summary We are seeking a skilled and motivated RPA Developer with 2+ years of experience in Robotic Process Automation (RPA) development and support. The ideal candidate should have hands-on experience in Blue Prism , strong analytical skills, and the ability to design, deve…",
+"id": "juniorrpadeveloper|equiniti",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://equiniti.wd3.myworkdayjobs.com/en-US/Opportunities/job/Chennai---Unit-1/Junior-RPA-Developer_R18255"
+}
+]
+},
+{
+"title": "Java Spark Developer",
+"company": "Citi",
+"location": "TN, India",
+"url": "https://jobs.citi.com/job/chennai/java-spark-developer/287/103863363360",
+"source": "indeed",
+"posted": "2026-11-27",
+"level": "open",
+"skills": [
+"Java"
+],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": "Job Overview ---------------- The Applications Development Senior Supervisor is an intermediate management level position responsible for providing full leadership and direction to a team of employees in an effort to establish and implement new or revised application systems and programs in coordination with the Technology team. The overall objective of this role is to lead applications systems analysis and programmi…",
+"id": "javasparkdeveloper|citi",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://jobs.citi.com/job/chennai/java-spark-developer/287/103863363360"
+}
+]
+},
+{
+"title": "Data Analytics Engineer",
+"company": "Big Oh Tech",
+"location": "UP, India",
+"url": "https://bigohtech.keka.com/careers/jobdetails/140741?source=indeed%20job%20posts",
+"source": "indeed",
+"posted": "2026-11-27",
+"level": "open",
+"skills": [
+"SQL",
+"AI/ML"
+],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": "About Company: Big Oh Notation Pvt. Ltd. are an ISO 27001 & CMMI Level 3 certified IT product and services company specializing in AI-led digital transformation and enterprise software engineering. We are the technology partner for AI-driven products, including Digilawyer, Costimizer.ai, and Botshot.ai, delivering scalable solutions across intelligent automation and applied AI systems. http://bigohtech.com/ We are se…",
+"id": "dataanalyticsengineer|bigohtech",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://bigohtech.keka.com/careers/jobdetails/140741?source=indeed%20job%20posts"
+}
+]
+},
+{
+"title": "Associate Software Engineer",
+"company": "TalentRabbit",
+"location": "Gurugram, Haryana, India",
+"url": "https://www.linkedin.com/jobs/view/4493887987",
+"source": "linkedin",
+"posted": "2026-11-27",
+"level": "fresher",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "associatesoftwareengineer|talentrabbit",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4493887987"
+}
+]
+},
+{
+"title": "Associate Software Development Engineer",
+"company": "NTT DATA, Inc.",
+"location": "Greater Hyderabad Area",
+"url": "https://www.linkedin.com/jobs/view/4493874272",
+"source": "linkedin",
+"posted": "2026-11-27",
+"level": "fresher",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "associatesoftwaredevelopmentengineer|nttdatainc",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4493874272"
+}
+]
+},
+{
+"title": "Python Developer",
+"company": "Mygate",
+"location": "Kochi, Kerala, India",
+"url": "https://www.linkedin.com/jobs/view/4495076988",
+"source": "linkedin",
+"posted": "2026-11-27",
+"level": "open",
+"skills": [
+"Python"
+],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "pythondeveloper|mygate",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4495076988"
+}
+]
+},
+{
+"title": "Software Development Engineer I",
+"company": "Amazon",
+"location": "Hyderabad, Telangana, India",
+"url": "https://www.linkedin.com/jobs/view/4480108672",
+"source": "linkedin",
+"posted": "2026-11-27",
+"level": "fresher",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "softwaredevelopmentengineeri|amazon",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4480108672"
+}
+]
+},
+{
+"title": "Software Engr I",
+"company": "Honeywell Technologies",
+"location": "Bengaluru, Karnataka, India",
+"url": "https://www.linkedin.com/jobs/view/4488110077",
+"source": "linkedin",
+"posted": "2026-11-27",
+"level": "open",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "softwareengri|honeywelltechnologies",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4488110077"
+}
+]
+},
+{
+"title": "Software Engineer",
+"company": "TOMIA",
+"location": "Greater Bengaluru Area",
+"url": "https://www.linkedin.com/jobs/view/4494221461",
+"source": "linkedin",
+"posted": "2026-11-27",
+"level": "open",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "softwareengineer|tomia",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4494221461"
+}
+]
+},
+{
+"title": "Software Engineer",
+"company": "Akamai Technologies",
+"location": "Bengaluru, Karnataka, India",
+"url": "https://www.linkedin.com/jobs/view/4495820737",
+"source": "linkedin",
+"posted": "2026-11-27",
+"level": "open",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "softwareengineer|akamaitechnologies",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4495820737"
+}
+]
+},
+{
+"title": "Software Engineer I - Backend (Kirana Club)",
+"company": "Meesho",
+"location": "Bengaluru, Karnataka, India",
+"url": "https://www.linkedin.com/jobs/view/4495599782",
+"source": "linkedin",
+"posted": "2026-11-27",
+"level": "fresher",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "softwareengineeribackendkiranaclub|meesho",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4495599782"
+}
+]
+},
+{
+"title": "Generative AI Engineer - Freshers 2026/27 (Computer Science or AI Only)",
+"company": "Digitals AI",
+"location": "Hyderabad, Telangana, India",
+"url": "https://www.linkedin.com/jobs/view/4495572401",
+"source": "linkedin",
+"posted": "2026-11-27",
+"level": "fresher",
+"skills": [
+"AI/ML"
+],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "generativeaiengineerfreshers202627computerscienceoraionly|digitalsai",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4495572401"
+}
+]
+},
+{
+"title": "Software Engineer I",
+"company": "Data Eminence",
+"location": "India",
+"url": "https://www.linkedin.com/jobs/view/4495304150",
+"source": "linkedin",
+"posted": "2026-11-27",
+"level": "fresher",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "softwareengineeri|dataeminence",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4495304150"
+}
+]
+},
+{
+"title": "Engineer - Global IP and Ethernet Engineering",
+"company": "Tata Communications",
+"location": "Chennai, Tamil Nadu, India",
+"url": "https://www.linkedin.com/jobs/view/4495309800",
+"source": "linkedin",
+"posted": "2026-11-27",
+"level": "open",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "engineerglobalipandethernetengineering|tatacommunications",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4495309800"
+}
+]
+},
+{
+"title": "Backend Developer (AI Focus)",
+"company": "Helios Tech Labs",
+"location": "PB, India",
+"url": "https://in.indeed.com/viewjob?jk=d823e5a23cf8b11b",
+"source": "indeed",
+"posted": "2026-11-27",
+"level": "fresher",
+"skills": [
+"Python",
+"Java",
+"JavaScript",
+"SQL",
+"HTML/CSS",
+"AI/ML"
+],
+"experience": null,
+"salary": "INR 15000.0–28000.0 monthly",
+"remote": false,
+"snippet": "Job Title: Backend Developer (AI Focus) Salary: Rs 15,000 - 20,000 per month Job Location : Mohali (In office) About the Role: We are looking for a passionate and driven Backend Developer who has a strong interest in AI tools and modern development practices. This internship is ideal for candidates who love building projects, experimenting with AI-powered tools, and continuously upgrading their technical skills. Key …",
+"id": "backenddeveloperaifocus|heliostechlabs",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://in.indeed.com/viewjob?jk=d823e5a23cf8b11b"
+}
+]
+},
+{
+"title": "Walk In- Developer Intern",
+"company": "Jobin & Jismi",
+"location": "KL, India",
+"url": "https://jobinandjismi.greythr.com/hire/jobs/walk-in-developer-intern",
+"source": "indeed",
+"posted": "2026-11-27",
+"level": "fresher",
+"skills": [
+"Python",
+"Java",
+"JavaScript",
+"SQL",
+"HTML/CSS"
+],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": "Job ID - 1131 Job Description Walk-In Drive – Developer Intern ==================================== Jobin & Jismi | Thrissur, Kerala Walk-In Dates: November 30 & December 1, 2026 Time: 10:00 AM – 5:00 PM Location: Jobin & Jismi, Thrissur Job Description We are looking for enthusiastic and motivated Developer Interns who are passionate about software development and eager to build their careers in the IT industry. Bas…",
+"id": "walkindeveloperintern|jobinjismi",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://jobinandjismi.greythr.com/hire/jobs/walk-in-developer-intern"
+}
+]
+},
+{
+"title": "Software QA Tester",
+"company": "Multioriontech",
+"location": "BR, India",
+"url": "https://in.indeed.com/viewjob?jk=91e1449021fa2e03",
+"source": "indeed",
+"posted": "2026-11-27",
+"level": "fresher",
+"skills": [
+"Python",
+"JavaScript",
+"SQL",
+"HTML/CSS"
+],
+"experience": null,
+"salary": "INR 16000.0–17000.0 monthly",
+"remote": false,
+"snippet": "Job Title: QA Tester (Manual & API Testing) Experience: Fresher – 1 Year Salary: ₹16,000 – ₹17,000 per month Job Overview We are looking for a motivated and detail-oriented Fresher QA Tester to support our software testing activities. The ideal candidate should have basic knowledge of manual testing, API testing, bug reporting, and testing tools, along with a willingness to learn and grow. Roles & Responsibilities Pe…",
+"id": "softwareqatester|multioriontech",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://in.indeed.com/viewjob?jk=91e1449021fa2e03"
+}
+]
+},
+{
+"title": "Web Developer",
+"company": "DECCONZ",
+"location": "TN, India",
+"url": "https://in.indeed.com/viewjob?jk=504ab65097101a4e",
+"source": "indeed",
+"posted": "2026-11-27",
+"level": "fresher",
+"skills": [
+"Python",
+"JavaScript",
+"HTML/CSS"
+],
+"experience": null,
+"salary": "INR 8000.0 monthly",
+"remote": false,
+"snippet": "Software Developer – Freshers & Experienced Company: DECCONZ IT Solutions Location: Dharmapuri, Tamil Nadu Job Type: Full-time Work Mode: Work from Office Experience: Freshers & Experienced Job Description DECCONZ IT Solutions is looking for enthusiastic and motivated Software Developers to join our growing development team. We welcome freshers as well as experienced candidates who have an interest in software develo…",
+"id": "webdeveloper|decconz",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://in.indeed.com/viewjob?jk=504ab65097101a4e"
+}
+]
+},
+{
+"title": "Engineer - Platform NPI",
+"company": "GE Vernova",
+"location": "Greater Hyderabad Area",
+"url": "https://www.linkedin.com/jobs/view/4495303191",
+"source": "linkedin",
+"posted": "2026-11-27",
+"level": "open",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "engineerplatformnpi|gevernova",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4495303191"
+}
+]
+},
+{
+"title": "Associate Developer, Process Automation",
+"company": "Cargill",
+"location": "Bengaluru, Karnataka, India",
+"url": "https://www.linkedin.com/jobs/view/4477029067",
+"source": "linkedin",
+"posted": "2026-11-27",
+"level": "fresher",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "associatedeveloperprocessautomation|cargill",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4477029067"
+}
+]
+},
+{
+"title": "Junior Odoo Developer",
+"company": "TekGenio",
+"location": "Ahmedabad, Gujarat, India",
+"url": "https://www.linkedin.com/jobs/view/4495598250",
+"source": "linkedin",
+"posted": "2026-11-27",
+"level": "fresher",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "juniorodoodeveloper|tekgenio",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4495598250"
+}
+]
+},
+{
+"title": "Software Developer",
+"company": "Cyient",
+"location": "Bengaluru, Karnataka, India",
+"url": "https://www.linkedin.com/jobs/view/4493872168",
+"source": "linkedin",
+"posted": "2026-11-27",
+"level": "open",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "softwaredeveloper|cyient",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4493872168"
+}
+]
+},
+{
+"title": "Engineer, Programmer Analyst - Nissan GBS",
+"company": "Renault Nissan Technology & Business Centre India",
+"location": "Chennai, Tamil Nadu, India",
+"url": "https://www.linkedin.com/jobs/view/4495099266",
+"source": "linkedin",
+"posted": "2026-11-27",
+"level": "open",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "engineerprogrammeranalystnissangbs|renaultnissantechnologybusinesscentreindia",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4495099266"
+}
+]
+},
+{
+"title": "Agent Engineer - Evals and Harness",
+"company": "Lexsi Labs",
+"location": "Mumbai Metropolitan Region",
+"url": "https://www.linkedin.com/jobs/view/4495340239",
+"source": "linkedin",
+"posted": "2026-11-27",
+"level": "open",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "agentengineerevalsandharness|lexsilabs",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4495340239"
+}
+]
+},
+{
+"title": "Engineer, Programmer Analyst - Nissan GBS",
+"company": "Renault Canteleu",
+"location": "Chennai, Tamil Nadu, India",
+"url": "https://www.linkedin.com/jobs/view/4495822570",
+"source": "linkedin",
+"posted": "2026-11-27",
+"level": "open",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "engineerprogrammeranalystnissangbs|renaultcanteleu",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4495822570"
+}
+]
+},
+{
+"title": "Research Intern - AI",
+"company": "GE HealthCare",
+"location": "Bengaluru, Karnataka, India",
+"url": "https://www.linkedin.com/jobs/view/4461088583",
+"source": "linkedin",
+"posted": "2026-11-27",
+"level": "fresher",
+"skills": [
+"AI/ML"
+],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "researchinternai|gehealthcare",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4461088583"
+}
+]
+},
+{
+"title": "Electronics Engineer - NPD",
+"company": "EMotorad",
+"location": "Pune District, Maharashtra, India",
+"url": "https://www.linkedin.com/jobs/view/4495808076",
+"source": "linkedin",
+"posted": "2026-11-27",
+"level": "open",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "electronicsengineernpd|emotorad",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4495808076"
+}
+]
+},
+{
+"title": "Robotics QA Engineer I",
+"company": "GreyOrange",
+"location": "Gurugram, Haryana, India",
+"url": "https://www.linkedin.com/jobs/view/4434443304",
+"source": "linkedin",
+"posted": "2026-11-27",
+"level": "fresher",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "roboticsqaengineeri|greyorange",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4434443304"
+}
+]
+},
+{
+"title": "SOC Functional Validation Engineer",
+"company": "Intel",
+"location": "Bengaluru, Karnataka, India",
+"url": "https://www.linkedin.com/jobs/view/4486966730",
+"source": "linkedin",
+"posted": "2026-11-27",
+"level": "open",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "socfunctionalvalidationengineer|intel",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4486966730"
+}
+]
+},
+{
+"title": "Engineer",
+"company": "Tejas Networks",
+"location": "Bengaluru, Karnataka, India",
+"url": "https://www.linkedin.com/jobs/view/4493885384",
+"source": "linkedin",
+"posted": "2026-11-27",
+"level": "open",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "engineer|tejasnetworks",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4493885384"
+}
+]
+},
+{
+"title": "Motor Control Firmware Engineer",
+"company": "BotLab Dynamics",
+"location": "Noida, Uttar Pradesh, India",
+"url": "https://www.linkedin.com/jobs/view/4495099475",
+"source": "linkedin",
+"posted": "2026-11-27",
+"level": "open",
+"skills": [
+"Embedded C"
+],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "motorcontrolfirmwareengineer|botlabdynamics",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4495099475"
+}
+]
+},
+{
+"title": "Electronic Engineer",
+"company": "Alligator Automations",
+"location": "India",
+"url": "https://www.linkedin.com/jobs/view/4493879440",
+"source": "linkedin",
+"posted": "2026-11-27",
+"level": "open",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "electronicengineer|alligatorautomations",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4493879440"
+}
+]
+},
+{
+"title": "Advanced Software Engineer",
+"company": "Accolade Electronics Private Limited",
+"location": "Pune Division, Maharashtra, India",
+"url": "https://www.linkedin.com/jobs/view/4483419535",
+"source": "linkedin",
+"posted": "2026-11-27",
+"level": "open",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "advancedsoftwareengineer|accoladeelectronicsprivatelimited",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4483419535"
+}
+]
+},
+{
+"title": "System Engineer",
+"company": "Emerson",
+"location": "Pune Division, Maharashtra, India",
+"url": "https://www.linkedin.com/jobs/view/4495805513",
+"source": "linkedin",
+"posted": "2026-11-27",
+"level": "open",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "systemengineer|emerson",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4495805513"
+}
+]
+},
+{
+"title": "Development Engineer II - Sustaining",
+"company": "Zimmer Biomet",
+"location": "Bengaluru, Karnataka, India",
+"url": "https://www.linkedin.com/jobs/view/4486967845",
+"source": "linkedin",
+"posted": "2026-11-27",
+"level": "open",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "developmentengineeriisustaining|zimmerbiomet",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4486967845"
+}
+]
+},
+{
+"title": "Verification Engineer",
+"company": "Arm",
+"location": "Bengaluru, Karnataka, India",
+"url": "https://www.linkedin.com/jobs/view/4478492154",
+"source": "linkedin",
+"posted": "2026-11-27",
+"level": "open",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "verificationengineer|arm",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4478492154"
+}
+]
+},
+{
+"title": "Junior Data Analyst",
+"company": "Essence transmedia pvt. ltd.",
+"location": "MH, India",
+"url": "https://in.indeed.com/viewjob?jk=e6bb7936ecf55765",
+"source": "indeed",
+"posted": "2026-11-27",
+"level": "open",
+"skills": [],
+"experience": null,
+"salary": "INR 25000.0–35000.0 monthly",
+"remote": false,
+"snippet": "Conversation with Gemini Need a job profile for office assistent to post job on indeed Job Title: Office Assistant Location: City/Area, e.g., Andheri East, Mumbai (On-site) Job Type: Full-time Salary: ₹ Min – ₹ Max per month Job Summary We are looking for a reliable, organized Office Assistant to manage daily administrative operations, vendor coordination, and front-desk support. You will ensure the office runs smoot…",
+"id": "juniordataanalyst|essencetransmediapvtltd",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://in.indeed.com/viewjob?jk=e6bb7936ecf55765"
+}
+]
+},
+{
+"title": "HPLC Analyst – Pharmaceutical Analytical Laboratory",
+"company": "VIOBILITY RESEARCH PRIVATE LIMITED",
+"location": "UL, India",
+"url": "https://in.indeed.com/viewjob?jk=5c446410d0cad480",
+"source": "indeed",
+"posted": "2026-11-27",
+"level": "fresher",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": "Job Summary: VIOBILITY Research Private Limited is a qualified and detail-oriented HPLC Analyst to join our Quality Control laboratory. The candidate will be responsible for performing HPLC analysis of pharmaceutical products , along with assay and dissolution testing to ensure product quality and compliance with regulatory standards. The role involves sample preparation and maintaining laboratory documentation as pe…",
+"id": "hplcanalystpharmaceuticalanalyticallaboratory|viobilityresearchprivatelimited",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://in.indeed.com/viewjob?jk=5c446410d0cad480"
+}
+]
+},
+{
+"title": "Python Research Programmer",
+"company": "Panacorp Groups",
+"location": "TN, India",
+"url": "https://in.indeed.com/viewjob?jk=04902246fe21f535",
+"source": "indeed",
+"posted": "2026-11-27",
+"level": "open",
+"skills": [
+"Python",
+"AI/ML"
+],
+"experience": null,
+"salary": "INR 12000.0–25000.0 monthly",
+"remote": false,
+"snippet": "Company: Panacorp Software Solutions Pvt. Ltd. Location: Nagercoil, Kanyakumari Experience: 0–2 Years Salary: ₹12,000–₹25,000 per month (Negotiable based on skills and experience) Job Type: Full-Time | Work From Office Job Summary Panacorp is looking for a skilled Python Research Programmer to work on technical and academic research projects. The candidate will be responsible for implementing research methodologies, …",
+"id": "pythonresearchprogrammer|panacorpgroups",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://in.indeed.com/viewjob?jk=04902246fe21f535"
+}
+]
+},
+{
+"title": "Junior Analyst – Data Process & Automation",
+"company": "Team Everest NGO",
+"location": "Chennai, Tamil Nadu, India",
+"url": "https://www.linkedin.com/jobs/view/4495871986",
+"source": "linkedin",
+"posted": "2026-11-27",
+"level": "fresher",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "junioranalystdataprocessautomation|teameverestngo",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4495871986"
+}
+]
+},
+{
+"title": "Entry Data Analyst",
+"company": "Vamstar",
+"location": "India",
+"url": "https://www.linkedin.com/jobs/view/4493822158",
+"source": "linkedin",
+"posted": "2026-11-27",
+"level": "open",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "entrydataanalyst|vamstar",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4493822158"
+}
+]
+},
+{
+"title": "Associate Analyst - Insights",
+"company": "Levi Strauss & Co.",
+"location": "Bengaluru, Karnataka, India",
+"url": "https://www.linkedin.com/jobs/view/4495076945",
+"source": "linkedin",
+"posted": "2026-11-27",
+"level": "open",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "associateanalystinsights|levistraussco",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4495076945"
+}
+]
+},
+{
+"title": "Data Analyst - Customer Ops",
+"company": "Kissht",
+"location": "Navi Mumbai, Maharashtra, India",
+"url": "https://www.linkedin.com/jobs/view/4495577938",
+"source": "linkedin",
+"posted": "2026-11-27",
+"level": "open",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "dataanalystcustomerops|kissht",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4495577938"
+}
+]
+},
+{
+"title": "Graduate Engineer Trainee- Design",
+"company": "CERATIZIT INDIA",
+"location": "Bengaluru, Karnataka, India",
+"url": "https://www.linkedin.com/jobs/view/4486967159",
+"source": "linkedin",
+"posted": "2026-11-26",
+"level": "fresher",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "graduateengineertraineedesign|ceratizitindia",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4486967159"
+}
+]
+},
+{
+"title": "Junior Electrical Engineer ( Data Centre)",
+"company": "Submer",
+"location": "Greater Kolkata Area",
+"url": "https://www.linkedin.com/jobs/view/4452607932",
+"source": "linkedin",
+"posted": "2026-11-26",
+"level": "fresher",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "juniorelectricalengineerdatacentre|submer",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4452607932"
+}
+]
+},
+{
+"title": "Software Engineer - AI",
+"company": "Barclays",
+"location": "MH, India",
+"url": "https://search.jobs.barclays/job/pune/software-engineer-ai/13015/103826303872",
+"source": "indeed",
+"posted": "2026-11-26",
+"level": "fresher",
+"skills": [
+"Java",
+"JavaScript",
+"React",
+"SQL",
+"AI/ML"
+],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": "Date live: 11/26/2026 Business Area: Customer Digital and Data Area of Expertise: Technology Contract: Permanent Reference Code: JR-0000137699 Join us as Lead Engineering at Barclays, responsible for supporting the successful delivery of location strategy projects to plan, budget, agreed quality and governance standards. You'll spearhead the evolution of our digital landscape, driving innovation and excellence. You w…",
+"id": "softwareengineerai|barclays",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://search.jobs.barclays/job/pune/software-engineer-ai/13015/103826303872"
+}
+]
+},
+{
+"title": "Analyst Developer",
+"company": "FNZ",
+"location": "HR, India",
+"url": "https://fnz.wd3.myworkdayjobs.com/en-US/fnz_careers/job/Gurugram-Job-Posting-Location---India/Analyst-Developer_REQ-14036",
+"source": "indeed",
+"posted": "2026-11-26",
+"level": "open",
+"skills": [
+"Java",
+"SQL"
+],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": "Role Description -------------------- As an RPG Analyst Developer, you will be responsible for the technical design and implementation of the FNZ products. You will work in a self-organized Delivery Team that takes care of developing applications from the initial design phase to the final release. You will interact with people in our different offices around the world and with different expertise. We strongly believe…",
+"id": "analystdeveloper|fnz",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "indeed",
+"url": "https://fnz.wd3.myworkdayjobs.com/en-US/fnz_careers/job/Gurugram-Job-Posting-Location---India/Analyst-Developer_REQ-14036"
+}
+]
+},
+{
+"title": "Associate Software Engineer",
+"company": "Franklin Templeton",
+"location": "Greater Hyderabad Area",
+"url": "https://www.linkedin.com/jobs/view/4495524088",
+"source": "linkedin",
+"posted": "2026-11-26",
+"level": "fresher",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "associatesoftwareengineer|franklintempleton",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4495524088"
+}
+]
+},
+{
+"title": "Programmer/Analyst",
+"company": "Amazon",
+"location": "Gurugram, Haryana, India",
+"url": "https://www.linkedin.com/jobs/view/4495547092",
+"source": "linkedin",
+"posted": "2026-11-26",
+"level": "open",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "programmeranalyst|amazon",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4495547092"
+}
+]
+},
+{
+"title": "AI Engineer – P&B",
+"company": "WSP in India",
+"location": "Bengaluru, Karnataka, India",
+"url": "https://www.linkedin.com/jobs/view/4495027784",
+"source": "linkedin",
+"posted": "2026-11-26",
+"level": "open",
+"skills": [
+"AI/ML"
+],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "aiengineerpb|wspinindia",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4495027784"
+}
+]
+},
+{
+"title": "AI Engineer – Advisory",
+"company": "WSP in India",
+"location": "Bengaluru, Karnataka, India",
+"url": "https://www.linkedin.com/jobs/view/4493840295",
+"source": "linkedin",
+"posted": "2026-11-26",
+"level": "open",
+"skills": [
+"AI/ML"
+],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "aiengineeradvisory|wspinindia",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4493840295"
+}
+]
+},
+{
+"title": "Software Engineer, Delivery Platform",
+"company": "Cisco",
+"location": "Bengaluru, Karnataka, India",
+"url": "https://www.linkedin.com/jobs/view/4442560017",
+"source": "linkedin",
+"posted": "2026-11-26",
+"level": "open",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "softwareengineerdeliveryplatform|cisco",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4442560017"
+}
+]
+},
+{
+"title": "DSP Systems Engineer",
+"company": "Qualcomm",
+"location": "Greater Hyderabad Area",
+"url": "https://www.linkedin.com/jobs/view/4495023979",
+"source": "linkedin",
+"posted": "2026-11-26",
+"level": "open",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "dspsystemsengineer|qualcomm",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4495023979"
+}
+]
+},
+{
+"title": "Embedded PCB Design Engineer — Analog & Sensor Systems (Hybrid/Remote in Bangalore Only)",
+"company": "ANX Labs (formerly Antariksha Labs)",
+"location": "Greater Bengaluru Area",
+"url": "https://www.linkedin.com/jobs/view/4495043348",
+"source": "linkedin",
+"posted": "2026-11-26",
+"level": "open",
+"skills": [
+"Embedded C"
+],
+"experience": null,
+"salary": null,
+"remote": true,
+"snippet": null,
+"id": "embeddedpcbdesignengineeranalogsensorsystemshybridremoteinbangaloreonly|anxlabsformerlyantarikshalabs",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4495043348"
+}
+]
+},
+{
+"title": "Embedded Engineer (UAV Avionics)",
+"company": "ENHANSAFE INDIA PVT LTD",
+"location": "Pune Division, Maharashtra, India",
+"url": "https://www.linkedin.com/jobs/view/4493841440",
+"source": "linkedin",
+"posted": "2026-11-26",
+"level": "open",
+"skills": [
+"Embedded C"
+],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "embeddedengineeruavavionics|enhansafeindiapvtltd",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4493841440"
+}
+]
+},
+{
+"title": "Associate Specialist Data Science",
+"company": "MSD",
+"location": "Pune Division, Maharashtra, India",
+"url": "https://www.linkedin.com/jobs/view/4495514812",
+"source": "linkedin",
+"posted": "2026-11-26",
+"level": "open",
+"skills": [],
+"experience": null,
+"salary": null,
+"remote": false,
+"snippet": null,
+"id": "associatespecialistdatascience|msd",
+"first_seen": "2026-11-29",
+"last_seen": "2026-11-29",
+"links": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4495514812"
+}
+]
+},
 {
 "title": "SYSTEMS ADMINISTRATOR, TECHNOLOGY SERVICES",
 "company": "Walmart",
