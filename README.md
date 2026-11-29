@@ -2,8 +2,10 @@
 
 A daily-updated board of fresher / entry-level tech jobs in India.
 
-- **Scraper**: `scraper/scrape.py` uses [JobSpy](https://github.com/speedyapply/JobSpy) to search LinkedIn, Indeed, Glassdoor and Naukri, plus company career sites on Workday (Walmart). Senior roles are filtered out.
-- **Automation**: `.github/workflows/daily.yml` runs the scraper on GitHub Actions every day at 07:00 IST and commits `docs/jobs.json`.
+- **Job sites**: `scraper/scrape.py` uses [JobSpy](https://github.com/speedyapply/JobSpy) to search LinkedIn, Indeed, Glassdoor and Naukri.
+- **Company career sites**: `scraper/discover.py` takes the company lists (~28,000 Workday, Greenhouse, Lever and Ashby boards) from [feashliaa/job-board-aggregator](https://github.com/feashliaa/job-board-aggregator) (MIT), checks each one for jobs in India, and saves the hits to `scraper/india_companies.json`. The daily scrape then reads every India role from those companies. Walmart plus any companies you add in `config.py` are always included.
+- **Filtering**: non-tech and senior roles are dropped; the rest are tagged *Fresher-friendly* or *Experience not stated*.
+- **Automation**: GitHub Actions runs discovery weekly (Sunday 01:30 IST, `.github/workflows/discover.yml`) and the scrape daily (07:00 IST, `.github/workflows/daily.yml`), committing the results.
 - **UI**: `docs/index.html` is served by GitHub Pages. It has search, filters, "New since yesterday", and Save / Applied / Hide marks (stored in your browser).
 
 ## Change what it searches
@@ -14,6 +16,7 @@ Edit `scraper/config.py` (search terms, sites, skills to highlight, extra Workda
 
 ```sh
 pip install -r scraper/requirements.txt
+python scraper/discover.py --sample 200   # optional: quick India company list
 python scraper/scrape.py
 python -m http.server -d docs 8000   # open http://localhost:8000
 ```

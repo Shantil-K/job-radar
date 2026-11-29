@@ -12,9 +12,11 @@ import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-import requests
+from concurrent.futures import ThreadPoolExecutor, as_completed
+
 from jobspy import scrape_jobs
 
+import ats
 import config
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -172,83 +174,66 @@ def run_jobspy():
     return jobs
 
 
-POSTED_RE = re.compile(r"(\d+)\+? Days? Ago", re.I)
+COMPANIES = Path(__file__).resolve().parent / "india_companies.json"
+MAX_WORKDAY_DETAILS = 60  # full-description fetches per Workday site per run
 
 
-def workday_posted(text):
-    if not text:
-        return None
-    if "today" in text.lower():
-        return NOW.date().isoformat()
-    if "yesterday" in text.lower():
-        return (NOW - timedelta(days=1)).date().isoformat()
-    m = POSTED_RE.search(text)
-    return (NOW - timedelta(days=int(m.group(1)))).date().isoformat() if m else None
+def wants_detail(title):
+    return is_tech(title) and not SENIOR_RE.search(title or "")
 
 
-HTTP = requests.Session()
-HTTP.headers["User-Agent"] = "Mozilla/5.0 (job-radar)"
+def scrape_company(platform, c, known_urls):
+    """Return (label, raw records) for one company career site."""
+    if platform == "workday":
+        def want(title):
+            # Hand-picked keyword searches (e.g. Walmart "intern") also keep grad/intern titles.
+            ok = wants_detail(title) or (c.get("search") and FRESHER_RE.search(title or "")
+                                         and not SENIOR_RE.search(title or ""))
+            return bool(ok)
+
+        recs = ats.workday_jobs(c, want, known_urls=known_urls, search=c.get("search", ""),
+                                company=c.get("company"), max_details=MAX_WORKDAY_DETAILS)
+        label = f"{c.get('company') or c['tenant']}/{c['site']}{' ' + c['search'] if c.get('search') else ''}"
+        return label, recs
+    return c["slug"], ats.FETCHERS[platform](c["slug"])
 
 
-def http(method, url, **kw):
-    """Request with polite retries on 429/5xx."""
-    for attempt in range(5):
-        r = HTTP.request(method, url, timeout=30, **kw)
-        if r.status_code in (429, 500, 502, 503) and attempt < 4:
-            time.sleep(15 * (attempt + 1))
-            continue
-        r.raise_for_status()
-        return r.json()
+def run_companies(known_urls):
+    """Company career sites: hand-picked config.WORKDAY + everything discover.py found."""
+    tasks = [("workday", c) for c in config.WORKDAY]
+    if COMPANIES.exists():
+        found = json.loads(COMPANIES.read_text())
+        hand = {(c["tenant"], c["site"].lower()) for c in config.WORKDAY}
+        tasks += [("workday", c) for c in found.get("workday", [])
+                  if (c["tenant"], c["site"].lower()) not in hand]
+        for platform in ("greenhouse", "lever", "ashby"):
+            tasks += [(platform, c) for c in found.get(platform, [])]
+    else:
+        print("  (no india_companies.json yet: run scraper/discover.py)")
 
-
-def run_workday():
-    jobs = []
-    for c in config.WORKDAY:
-        api = f"https://{c['host']}/wday/cxs/{c['tenant']}/{c['site']}"
-        found, offset, total = 0, 0, None
-        while True:
+    jobs, stats = [], {}
+    with ThreadPoolExecutor(10) as pool:
+        futs = {pool.submit(scrape_company, p, c, known_urls): (p, c) for p, c in tasks}
+        for f in as_completed(futs):
+            platform, c = futs[f]
             try:
-                data = http("POST", f"{api}/jobs", json={
-                    "appliedFacets": c.get("facets", {}), "limit": 20,
-                    "offset": offset, "searchText": c.get("search", ""),
-                })
+                label, recs = f.result()
             except Exception as e:
-                print(f"  ! workday {c['company']}: {e}", file=sys.stderr)
-                break
-            posts = data.get("jobPostings", [])
-            if total is None:  # Workday only reports the total on the first page
-                total = data.get("total", 0)
-            for p in posts:
-                title = p.get("title", "")
-                if SENIOR_RE.search(title):
-                    continue
-                # Fetch the full posting only for possibly-junior roles.
-                desc = None
-                try:
-                    time.sleep(2)
-                    d = http("GET", api + p["externalPath"])
-                    desc = re.sub(r"<[^>]+>", " ", d["jobPostingInfo"].get("jobDescription", ""))
-                except Exception:
-                    pass
-                j = make_job(
-                    source=c["company"].lower(),
-                    title=title,
-                    company=c["company"],
-                    location=p.get("locationsText"),
-                    url=f"https://{c['host']}/{c['site']}{p['externalPath']}",
-                    posted=workday_posted(p.get("postedOn")),
-                    desc=desc,
-                    # Job-family facets already limit to tech; keyword searches don't.
-                    require_tech=bool(c.get("search")) and not FRESHER_RE.search(title),
-                )
-                if j:
+                print(f"  ! {platform} {c.get('slug') or c.get('tenant')}: {str(e)[:120]}", file=sys.stderr)
+                continue
+            kept = 0
+            for r in recs:
+                j = make_job(source="careers", title=r["title"], company=r["company"],
+                             location=r["location"], url=r["url"], posted=r["posted"], desc=r["desc"],
+                             require_tech=not (c.get("search") and FRESHER_RE.search(r["title"] or "")))
+                if j and j["url"]:
+                    j["platform"] = platform
                     jobs.append(j)
-            found += len(posts)
-            offset += 20
-            time.sleep(1)
-            if not posts or offset >= total or offset > 600:
-                break
-        print(f"  workday {c['company']} {c.get('search') or ''}: {found} scanned")
+                    kept += 1
+            s = stats.setdefault(platform, [0, 0, 0])
+            s[0] += 1; s[1] += len(recs); s[2] += kept
+    for platform, (n, seen, kept) in stats.items():
+        print(f"  {platform:10} {n} companies, {seen} India roles checked, {kept} kept")
     return jobs
 
 
@@ -262,22 +247,31 @@ def main():
     if OUT.exists():
         for j in json.loads(OUT.read_text()).get("jobs", []):
             if is_tech(j["title"]) and not SENIOR_RE.search(j["title"]):
+                for l in j.get("links", []):  # older runs labelled Walmart links "walmart"
+                    if l["source"] == "walmart":
+                        l["source"] = "careers"
                 old[j["id"]] = j
 
-    fresh = ([] if "--workday-only" in sys.argv else run_jobspy()) + run_workday()
+    known_urls = {l["url"] for j in old.values() for l in j.get("links", [])}
+    fresh = ([] if "--companies-only" in sys.argv else run_jobspy()) + run_companies(known_urls)
     today = NOW.date().isoformat()
     merged = dict(old)
     for j in fresh:
         k = key(j)
         if k in merged:
             prev = merged[k]
-            links = {l["source"]: l["url"] for l in prev.get("links", [])}
-            links.setdefault(j["source"], j["url"])
+            links, urls = {}, set()
+            for l in prev.get("links", []) + [{"source": j["source"], "url": j["url"]}]:
+                if l["source"] not in links and l["url"] not in urls:
+                    links[l["source"]] = l["url"]
+                    urls.add(l["url"])
             prev["links"] = [{"source": s, "url": u} for s, u in links.items()]
             prev["skills"] = sorted(set(prev["skills"]) | set(j["skills"]))
             prev["last_seen"] = today
             # Re-classify with the latest rules; any source calling it fresher wins.
-            prev["level"] = "fresher" if "fresher" in (j["level"], prev.get("_run_level")) else j["level"]
+            # Without a description this run (not re-fetched), keep the earlier verdict.
+            new_level = j["level"] if j["snippet"] else prev["level"]
+            prev["level"] = "fresher" if "fresher" in (new_level, prev.get("_run_level")) else new_level
             prev["_run_level"] = prev["level"]
             for f in ("snippet", "salary", "experience", "posted"):
                 prev[f] = prev.get(f) or j[f]

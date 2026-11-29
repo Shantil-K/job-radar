@@ -130,13 +130,13 @@ footer{color:var(--muted);font-size:12.5px;text-align:center;padding:0 16px 40px
   <div class="list" id="list"></div>
   <button class="more" id="more" hidden>Show more</button>
 </div></main>
-<footer>Scraped daily from LinkedIn, Indeed, Glassdoor, Naukri and company career sites. Saved/applied marks are stored on this device only.</footer>
+<footer>Scraped daily from LinkedIn, Indeed, Glassdoor, Naukri and the career sites of companies hiring in India (Workday, Greenhouse, Lever, Ashby; company list from <a href="https://github.com/feashliaa/job-board-aggregator">job-board-aggregator</a>). Saved/applied marks are stored on this device only.</footer>
 <div class="toast" id="toast"></div>
 
 <script>
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const SRC = {linkedin:"LinkedIn",indeed:"Indeed",glassdoor:"Glassdoor",naukri:"Naukri",walmart:"Walmart"};
+const SRC = {linkedin:"LinkedIn",indeed:"Indeed",glassdoor:"Glassdoor",naukri:"Naukri",careers:"Company site",walmart:"Company site"};
 const srcName = s => SRC[s] || s.replace(/^./, c => c.toUpperCase());
 
 const store = {
