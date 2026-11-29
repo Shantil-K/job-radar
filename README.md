@@ -4,6 +4,7 @@ A daily-updated board of fresher / entry-level tech jobs in India.
 
 - **Job sites**: `scraper/scrape.py` uses [JobSpy](https://github.com/speedyapply/JobSpy) to search LinkedIn, Indeed, Glassdoor and Naukri.
 - **Company career sites**: `scraper/discover.py` takes the company lists (~28,000 Workday, Greenhouse, Lever and Ashby boards) from [feashliaa/job-board-aggregator](https://github.com/feashliaa/job-board-aggregator) (MIT), checks each one for jobs in India, and saves the hits to `scraper/india_companies.json`. The daily scrape then reads every India role from those companies. Walmart plus any companies you add in `config.py` are always included.
+- **Govt / PSU notices**: `scraper/govt.py` reads the recruitment pages of AAI, ISRO, BEL and HAL into `docs/govt.json` (own tab in the UI). Add another organisation by writing a `fetch_<org>()` function and adding it to `SOURCES`.
 - **Filtering**: non-tech and senior roles are dropped; the rest are tagged *Fresher-friendly* or *Experience not stated*.
 - **Automation**: GitHub Actions runs discovery weekly (Sunday 01:30 IST, `.github/workflows/discover.yml`) and the scrape daily (07:00 IST, `.github/workflows/daily.yml`), committing the results.
 - **UI**: `docs/index.html` is served by GitHub Pages. It has search, filters, "New since yesterday", and Save / Applied / Hide marks (stored in your browser).

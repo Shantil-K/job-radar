@@ -16,7 +16,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 
 from jobspy import scrape_jobs
 
-import aai
+import govt
 import ats
 import config
 
@@ -244,7 +244,7 @@ def key(j):
 
 
 def main():
-    aai.main()  # AAI recruitment notices -> docs/aai.json (separate tab in the UI)
+    govt.main()  # AAI / ISRO / BEL / HAL notices -> docs/govt.json (Govt / PSU tab in the UI)
     old = {}
     if OUT.exists():
         for j in json.loads(OUT.read_text()).get("jobs", []):

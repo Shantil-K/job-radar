@@ -1,0 +1,2485 @@
+{
+"updated": "2026-11-29T18:49+00:00",
+"orgs": {
+"AAI": {
+"ok": true,
+"count": 56,
+"checked": "2026-11-29"
+},
+"ISRO": {
+"ok": true,
+"count": 17,
+"checked": "2026-11-29"
+},
+"BEL": {
+"ok": true,
+"count": 8,
+"checked": "2026-11-29"
+},
+"HAL": {
+"ok": true,
+"count": 10,
+"checked": "2026-11-29"
+}
+},
+"notices": [
+{
+"org": "HAL",
+"title": "Engagement of Lab Technician Part time / Visit Basis in Industrial Health Center HAL Bangalore",
+"url": "https://hal-india.co.in/backend/wp-content/uploads/career/Lab Technician HAL Website_1795839293.pdf",
+"unit": "Industrial Health Center",
+"posted": "2026-11-28",
+"deadline": "2026-12-12",
+"updated": "2026-11-28",
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://hal-india.co.in/backend/wp-content/uploads/career/Lab Technician HAL Website_1795839293.pdf"
+},
+{
+"label": "HAL careers",
+"url": "https://hal-india.co.in/career"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-11-28\", \"2026-12-12\", null, 2]",
+"changed": "2026-11-29"
+},
+{
+"org": "HAL",
+"title": "2nd List of candidates shortlisted for apprenticeship in HAL Nasik- Graduate Diploma",
+"url": "https://hal-india.co.in/backend/wp-content/uploads/career/Dress code 2026_1795859608.pdf",
+"unit": "Aircraft Manufacturing Division, Nasik",
+"posted": "2026-11-28",
+"deadline": "2026-12-12",
+"updated": "2026-11-28",
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://hal-india.co.in/backend/wp-content/uploads/career/Dress code 2026_1795859608.pdf"
+},
+{
+"label": "Document 2",
+"url": "https://hal-india.co.in/backend/wp-content/uploads/career/GD_Joining of Apprentices 2026_website_28Nov26_1795859608.pdf"
+},
+{
+"label": "Document 3",
+"url": "https://hal-india.co.in/backend/wp-content/uploads/career/2nd Shortlist GD 2026-27_1795859608.pdf"
+},
+{
+"label": "HAL careers",
+"url": "https://hal-india.co.in/career"
+}
+],
+"relevant": true,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-11-28\", \"2026-12-12\", null, 4]",
+"changed": "2026-11-29"
+},
+{
+"org": "HAL",
+"title": "2nd List of candidates shortlisted for apprenticeship in HAL Nasik-ITI Trades",
+"url": "https://hal-india.co.in/backend/wp-content/uploads/career/Dress code 2026_1795863796.pdf",
+"unit": "Aircraft Manufacturing Division, Nasik",
+"posted": "2026-11-28",
+"deadline": "2026-12-12",
+"updated": "2026-11-28",
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://hal-india.co.in/backend/wp-content/uploads/career/Dress code 2026_1795863796.pdf"
+},
+{
+"label": "Document 2",
+"url": "https://hal-india.co.in/backend/wp-content/uploads/career/ITI_2nd Display Instructions 2026_1795863796.pdf"
+},
+{
+"label": "Document 3",
+"url": "https://hal-india.co.in/backend/wp-content/uploads/career/2nd Shortlist ITI 2026_27_1795863796.pdf"
+},
+{
+"label": "HAL careers",
+"url": "https://hal-india.co.in/career"
+}
+],
+"relevant": true,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-11-28\", \"2026-12-12\", null, 4]",
+"changed": "2026-11-29"
+},
+{
+"org": "HAL",
+"title": "Engagement of X-Ray Technician Part time / Visit Basis in Industrial Health Center HAL Bangalore",
+"url": "https://hal-india.co.in/backend/wp-content/uploads/career/X-Ray HAL WEBSITE_1795579022.pdf",
+"unit": "Industrial Health Center",
+"posted": "2026-11-25",
+"deadline": "2026-12-09",
+"updated": "2026-11-25",
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://hal-india.co.in/backend/wp-content/uploads/career/X-Ray HAL WEBSITE_1795579022.pdf"
+},
+{
+"label": "HAL careers",
+"url": "https://hal-india.co.in/career"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-11-25\", \"2026-12-09\", null, 2]",
+"changed": "2026-11-29"
+},
+{
+"org": "HAL",
+"title": "ENGAGEMENT OF CONSULTANT / EXPERIMENTAL TEST PILOT ROTARY WING FLIGHT TEST ENGINEER ROTARY WING AT HAL FLIGHT OPERATIONS ROTARY WING BENGALURU ON CONTRACT BASIS",
+"url": "https://hal-india.co.in/backend/wp-content/uploads/career/Notification-for-Consultant-RW-Pilots-FTEs-25.11.26.pdf",
+"unit": "HAL Corporate Office",
+"posted": "2026-11-25",
+"deadline": "2026-12-10",
+"updated": "2026-11-25",
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://hal-india.co.in/backend/wp-content/uploads/career/Notification-for-Consultant-RW-Pilots-FTEs-25.11.26.pdf"
+},
+{
+"label": "HAL careers",
+"url": "https://hal-india.co.in/career"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-11-25\", \"2026-12-10\", null, 2]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "DIRECT RECRUITMENT OF JUNIOR EXECUTIVES THROUGH GATE 2023/GATE 2024/GATE 2025 UNDER ADVERTISEMENT NO. 09/2025/CHQ",
+"url": "https://www.aai.aero/en/recruitment/release/618077",
+"unit": "Human Resource",
+"posted": "2025-08-08",
+"deadline": null,
+"updated": "2026-11-23",
+"posts": "976",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/618077",
+"updated": "2025-08-14"
+},
+{
+"label": "Press note",
+"url": "https://www.aai.aero/en/recruitment/press-note/618077",
+"updated": "2026-11-23"
+},
+{
+"label": "Register",
+"url": "https://cdn.digialm.com/EForms/configuredHtml/1258/95484/Index.html",
+"updated": null
+},
+{
+"label": "Result",
+"url": "https://www.aai.aero/en/recruitment/result/618077",
+"updated": "2026-11-10"
+}
+],
+"relevant": true,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-11-23\", null, null, 4]",
+"changed": "2026-11-29"
+},
+{
+"org": "HAL",
+"title": "LIST OF CANDIDATES PROVISIONALLY SELECTED FOR ENGAGEMENT OF JUNIOR EXECUTIVES ON SHORT TERM BASIS",
+"url": "https://hal-india.co.in/backend/wp-content/uploads/career/AERONAUTICAL_1795445704.pdf",
+"unit": "CHRC-Talent Acquisition Vertical",
+"posted": "2026-11-23",
+"deadline": "2026-12-07",
+"updated": "2026-11-23",
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://hal-india.co.in/backend/wp-content/uploads/career/AERONAUTICAL_1795445704.pdf"
+},
+{
+"label": "Document 2",
+"url": "https://hal-india.co.in/backend/wp-content/uploads/career/CHEMICAL_1795445704.pdf"
+},
+{
+"label": "Document 3",
+"url": "https://hal-india.co.in/backend/wp-content/uploads/career/CIVIL_1795445704.pdf"
+},
+{
+"label": "Document 4",
+"url": "https://hal-india.co.in/backend/wp-content/uploads/career/COMPUTER SCIENCE_1795445704.pdf"
+},
+{
+"label": "Document 5",
+"url": "https://hal-india.co.in/backend/wp-content/uploads/career/ELECTRICAL_1795445704.pdf"
+},
+{
+"label": "Document 6",
+"url": "https://hal-india.co.in/backend/wp-content/uploads/career/ELECTRONICS_1795445704.pdf"
+},
+{
+"label": "Document 7",
+"url": "https://hal-india.co.in/backend/wp-content/uploads/career/MECHANICAL_1795445704.pdf"
+},
+{
+"label": "Document 8",
+"url": "https://hal-india.co.in/backend/wp-content/uploads/career/METALLURGY_1795445704.pdf"
+},
+{
+"label": "Document 9",
+"url": "https://hal-india.co.in/backend/wp-content/uploads/career/PRODUCTION_1795445704.pdf"
+},
+{
+"label": "HAL careers",
+"url": "https://hal-india.co.in/career"
+}
+],
+"relevant": true,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-11-23\", \"2026-12-07\", null, 10]",
+"changed": "2026-11-29"
+},
+{
+"org": "HAL",
+"title": "Engagement of Physiotherapist on Part Time / Visit Basis for Industrial Health Centre IHC HAL Aircraft Division Nasik",
+"url": "https://hal-india.co.in/backend/wp-content/uploads/career/Application Form for Physiotherapist_1795062708.pdf",
+"unit": "Aircraft Manufacturing Division, Nasik",
+"posted": "2026-11-19",
+"deadline": "2026-12-03",
+"updated": "2026-11-19",
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://hal-india.co.in/backend/wp-content/uploads/career/Application Form for Physiotherapist_1795062708.pdf"
+},
+{
+"label": "Document 2",
+"url": "https://hal-india.co.in/backend/wp-content/uploads/career/Notification for Physiotherapist - 19.11.2026_1795062708.pdf"
+},
+{
+"label": "HAL careers",
+"url": "https://hal-india.co.in/career"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-11-19\", \"2026-12-03\", null, 3]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "DIRECT RECRUITMENT TO FILL UP THE POST OF SR.ASST(OFFICIAL LANGUAGE ) IN AAI-SOUTHERN REGION - ADVT. NO.SR / 01/ 2025",
+"url": "https://www.aai.aero/en/recruitment/release/646808",
+"unit": "Human Resource",
+"posted": "2025-11-14",
+"deadline": null,
+"updated": "2026-11-17",
+"posts": "1",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/646808",
+"updated": "2025-11-14"
+},
+{
+"label": "Press note",
+"url": "https://www.aai.aero/en/recruitment/press-note/646808",
+"updated": "2026-01-09"
+},
+{
+"label": "Register",
+"url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96095/Index.html",
+"updated": null
+},
+{
+"label": "Objection",
+"url": "https://www.digialm.com:443//EForms/configuredHtml/1258/96095/login.html",
+"updated": null
+},
+{
+"label": "Syllabus",
+"url": "https://www.aai.aero/en/recruitment/syllabus/646808",
+"updated": "2026-10-16"
+},
+{
+"label": "Admit card",
+"url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96095/login.html",
+"updated": null
+},
+{
+"label": "Result",
+"url": "https://www.aai.aero/en/recruitment/result/646808",
+"updated": "2026-11-11"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-11-17\", null, null, 7]",
+"changed": "2026-11-29"
+},
+{
+"org": "HAL",
+"title": "Advertisement for Engagement of Non-Engineering Graduate BSc-Nursing Apprentices 2026-27 under Apprentice Act-1961",
+"url": "https://hal-india.co.in/backend/wp-content/uploads/career/Performa for HAL Wards of Serving_1794893360.pdf",
+"unit": "Avionics Division, Korwa",
+"posted": "2026-11-17",
+"deadline": "2026-12-01",
+"updated": "2026-11-17",
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://hal-india.co.in/backend/wp-content/uploads/career/Performa for HAL Wards of Serving_1794893360.pdf"
+},
+{
+"label": "Document 2",
+"url": "https://hal-india.co.in/backend/wp-content/uploads/career/Advertisement for Selection of Non- Engineering Graduate Apprentice _BSc in Nursing 2026-27_1794893360.pdf"
+},
+{
+"label": "HAL careers",
+"url": "https://hal-india.co.in/career"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-11-17\", \"2026-12-01\", null, 3]",
+"changed": "2026-11-29"
+},
+{
+"org": "HAL",
+"title": "Advertisement for Engagement of Degree and Diploma Apprentices 2026-27 under Apprentice Act-1961",
+"url": "https://hal-india.co.in/backend/wp-content/uploads/career/Degree and Diploma Apprenticeship Notification 2026-27_1794905502.pdf",
+"unit": "TAD, Kanpur",
+"posted": "2026-11-17",
+"deadline": "2026-12-07",
+"updated": "2026-11-17",
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://hal-india.co.in/backend/wp-content/uploads/career/Degree and Diploma Apprenticeship Notification 2026-27_1794905502.pdf"
+},
+{
+"label": "HAL careers",
+"url": "https://hal-india.co.in/career"
+}
+],
+"relevant": true,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-11-17\", \"2026-12-07\", null, 2]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "Advertisement No.15/2026/CHQ/AD Engagement of Advisors in Airports Authority of India in ATM Directorate on Contract basis",
+"url": "https://www.aai.aero/en/recruitment/release/761837",
+"unit": "Human Resource",
+"posted": "2026-11-13",
+"deadline": null,
+"updated": "2026-11-13",
+"posts": "14",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/761837",
+"updated": "2026-11-13"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-11-13\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "Selection for The Post of Member (Operations) , Airports Authority of India Through SCSC Mode",
+"url": "https://www.aai.aero/en/recruitment/release/756700",
+"unit": "Human Resource",
+"posted": "2026-10-27",
+"deadline": null,
+"updated": "2026-11-10",
+"posts": "1",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/756700",
+"updated": "2026-10-27"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-11-10\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "Advertisement No. 01/HR/2026/RHQ-SR: ENGAGEMENT OF CONSULTANTS IN VARIOUS DISCIPLINES AT AIRPORTS AUTHORITY OF INDIA, REGIONAL HEAD QUARTERS, SOUTHERN REGION, CHENNAI-2026 - REG.",
+"url": "https://www.aai.aero/en/recruitment/release/751189",
+"unit": "Human Resource",
+"posted": "2026-10-06",
+"deadline": null,
+"updated": "2026-11-10",
+"posts": "18",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/751189",
+"updated": "2026-10-07"
+},
+{
+"label": "Press note",
+"url": "https://www.aai.aero/en/recruitment/press-note/751189",
+"updated": "2026-11-10"
+},
+{
+"label": "Register",
+"url": "https://cdn.digialm.com/EForms/configuredHtml/1258/101793/QvNJMDegfNTchALodY/Index.html",
+"updated": null
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-11-10\", null, null, 3]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "DIRECT RECRUITMENT OF JUNIOR EXECUTIVES IN VARIOUS DISCIPLINES IN AIRPORTS AUTHORITY OF INDIA UNDER ADVERTISEMENT No. 01/2025/CHQ",
+"url": "https://www.aai.aero/en/recruitment/release/558472",
+"unit": "Human Resource",
+"posted": "2025-01-31",
+"deadline": null,
+"updated": "2026-11-09",
+"posts": "83",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/558472",
+"updated": "2025-02-24"
+},
+{
+"label": "Press note",
+"url": "https://www.aai.aero/en/recruitment/press-note/558472",
+"updated": "2026-11-09"
+},
+{
+"label": "Register",
+"url": "https://cdn.digialm.com/EForms/configuredHtml/1258/93051/Index.html",
+"updated": null
+},
+{
+"label": "Objection",
+"url": "https://cdn.digialm.com/EForms/configuredHtml/1258/93051/login.html",
+"updated": null
+},
+{
+"label": "Syllabus",
+"url": "https://www.aai.aero/en/recruitment/syllabus/558472",
+"updated": "2025-01-31"
+},
+{
+"label": "Admit card",
+"url": "https://cdn.digialm.com:443//EForms/configuredHtml/1258/93051/login.html",
+"updated": null
+},
+{
+"label": "Result",
+"url": "https://www.aai.aero/en/recruitment/result/558472",
+"updated": "2026-07-01"
+}
+],
+"relevant": true,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-11-09\", null, null, 7]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "DIRECT RECRUITMENT OF JUNIOR EXECUTIVES (AIR TRAFFIC CONTROL) IN AIRPORTS AUTHORITY OF INDIA UNDER ADVERTISEMENT No. 02/2025/CHQ",
+"url": "https://www.aai.aero/en/recruitment/release/580603",
+"unit": "Human Resource",
+"posted": "2025-04-04",
+"deadline": null,
+"updated": "2026-11-02",
+"posts": "309",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/580603",
+"updated": "2025-04-16"
+},
+{
+"label": "Press note",
+"url": "https://www.aai.aero/en/recruitment/press-note/580603",
+"updated": "2026-01-28"
+},
+{
+"label": "Register",
+"url": "https://cdn.digialm.com/EForms/configuredHtml/1258/93875/Index.html",
+"updated": null
+},
+{
+"label": "Objection",
+"url": "https://cdn.digialm.com//EForms/configuredHtml/1258/93875/login.html",
+"updated": null
+},
+{
+"label": "Syllabus",
+"url": "https://www.aai.aero/en/recruitment/syllabus/580603",
+"updated": "2025-04-23"
+},
+{
+"label": "Admit card",
+"url": "https://cdn.digialm.com//EForms/configuredHtml/1258/93875/login.html",
+"updated": null
+},
+{
+"label": "Result",
+"url": "https://www.aai.aero/en/recruitment/result/580603",
+"updated": "2026-11-02"
+}
+],
+"relevant": true,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-11-02\", null, null, 7]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "DIRECT RECRUITMENT OF NON EXECUTIVES IN VARIOUS DISCIPLINES UNDER AIRPORTS AUTHORITY OF INDIA, WESTERN REGION",
+"url": "https://www.aai.aero/en/recruitment/release/567625",
+"unit": "Human Resource",
+"posted": "2025-02-24",
+"deadline": null,
+"updated": "2026-11-02",
+"posts": "206",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/567625",
+"updated": "2025-02-24"
+},
+{
+"label": "Press note",
+"url": "https://www.aai.aero/en/recruitment/press-note/567625",
+"updated": "2025-12-15"
+},
+{
+"label": "Register",
+"url": "https://cdn.digialm.com/EForms/configuredHtml/1258/92789/Index.html",
+"updated": null
+},
+{
+"label": "Objection",
+"url": "https://cdn.digialm.com:443//EForms/configuredHtml/1258/92789/login.html",
+"updated": null
+},
+{
+"label": "Syllabus",
+"url": "https://www.aai.aero/en/recruitment/syllabus/567625",
+"updated": "2025-08-07"
+},
+{
+"label": "Admit card",
+"url": "https://cdn.digialm.com:443//EForms/configuredHtml/1258/92789/login.html",
+"updated": null
+},
+{
+"label": "Result",
+"url": "https://www.aai.aero/en/recruitment/result/567625",
+"updated": "2026-11-02"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-11-02\", null, null, 7]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "ENGAGEMENT OF MEDICAL CONSULTANT (NON-SPECIALIST DOCTOR) ON CONTRACT BASIS AT AIRPORTS AUTHORITY OF INDIA, REGIONAL HEAD QUARTERS, SOUTHERN REGION, CHENNAI",
+"url": "https://www.aai.aero/en/recruitment/release/748316",
+"unit": "Human Resource",
+"posted": "2026-09-28",
+"deadline": null,
+"updated": "2026-10-29",
+"posts": "1",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/748316",
+"updated": "2026-09-28"
+},
+{
+"label": "Press note",
+"url": "https://www.aai.aero/en/recruitment/press-note/748316",
+"updated": "2026-10-29"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-10-29\", null, null, 2]",
+"changed": "2026-11-29"
+},
+{
+"org": "ISRO",
+"title": "ADVT NO. A.26012/1/2023-I (Vol.II) DATED 26.10.2026: - Inviting online applications for the post of Accounts Officer (Finance).",
+"url": "https://www.isro.gov.in/DOSRecruitment11.html",
+"unit": "DOS",
+"posted": "2026-10-26",
+"deadline": null,
+"updated": "2026-10-26",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.isro.gov.in/DOSRecruitment11.html"
+}
+],
+"relevant": false,
+"updates": [],
+"first_seen": "2026-11-29",
+"sig": "[\"2026-10-26\", null, [], 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "ISRO",
+"title": "Advt No. URSC:04:2026 dated 24.10.2026: The last date for receipt of application and making payment is extended till 20.11.2026 (05.00 PM).",
+"url": "https://www.isro.gov.in/URSCRecruitment13.html",
+"unit": "URSC",
+"posted": "2026-10-24",
+"deadline": null,
+"updated": "2026-10-24",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.isro.gov.in/URSCRecruitment13.html"
+}
+],
+"relevant": false,
+"updates": [],
+"first_seen": "2026-11-29",
+"sig": "[\"2026-10-24\", null, [], 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "AAI ADVERTISEMENT NO.14/2026/CHQ/SSCOs For ENGAGEMENT OF SHORT SERVICE COMMISSION OFFICERS AS CONSULTANTS IN AAI ON CONTRACT BASIS.",
+"url": "https://www.aai.aero/en/recruitment/release/744118",
+"unit": "Human Resource",
+"posted": "2026-09-16",
+"deadline": null,
+"updated": "2026-10-21",
+"posts": "39",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/744118",
+"updated": "2026-10-21"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-10-21\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "Recruitment Notification (Advt. 01/2025/NR) for filling up vacancies in Non-Executive cadres in Northern Region-AAI.",
+"url": "https://www.aai.aero/en/recruitment/release/559022",
+"unit": "Human Resource",
+"posted": "2025-02-03",
+"deadline": null,
+"updated": "2026-10-21",
+"posts": "224",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/559022",
+"updated": "2025-02-04"
+},
+{
+"label": "Press note",
+"url": "https://www.aai.aero/en/recruitment/press-note/559022",
+"updated": "2026-04-24"
+},
+{
+"label": "Register",
+"url": "https://cdn.digialm.com/EForms/configuredHtml/1258/92378/Registration.html",
+"updated": null
+},
+{
+"label": "Objection",
+"url": "https://cdn.digialm.com/EForms/configuredHtml/1258/92378/login.html",
+"updated": null
+},
+{
+"label": "Syllabus",
+"url": "https://www.aai.aero/en/recruitment/syllabus/559022",
+"updated": "2025-03-27"
+},
+{
+"label": "Admit card",
+"url": "https://cdn.digialm.com/EForms/configuredHtml/1258/92378/login.html",
+"updated": null
+},
+{
+"label": "Result",
+"url": "https://www.aai.aero/en/recruitment/result/559022",
+"updated": "2026-10-19"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-10-21\", null, null, 7]",
+"changed": "2026-11-29"
+},
+{
+"org": "ISRO",
+"title": "ADVT NO. SDSC SHAR/RMT/03/2026 Dated 19.10.2026 Recruitment to the post of Technical Assistant, Scientific Assistant, Library Assistant ‘A’, Nurse ‘B’, Technician ‘B’/Draughtsman ‘B’, Fireman ‘A’, LVD ‘A’ & HVD ‘A’, Multi-Tasking Staff in SDSC SHAR.",
+"url": "https://www.isro.gov.in/SDSCRecruitment26.html",
+"unit": "SDSC",
+"posted": "2026-10-19",
+"deadline": null,
+"updated": "2026-10-19",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.isro.gov.in/SDSCRecruitment26.html"
+}
+],
+"relevant": false,
+"updates": [],
+"first_seen": "2026-11-29",
+"sig": "[\"2026-10-19\", null, [], 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "Direct Recruitment of Managers and Junior Executives in various disciplines under Advt. No: 12/2026/CHQ/DR‐CBT",
+"url": "https://www.aai.aero/en/recruitment/release/721425",
+"unit": "Human Resource",
+"posted": "2026-07-22",
+"deadline": null,
+"updated": "2026-10-14",
+"posts": "389",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/721425",
+"updated": "2026-08-03"
+},
+{
+"label": "Press note",
+"url": "https://www.aai.aero/en/recruitment/press-note/721425",
+"updated": "2026-10-14"
+},
+{
+"label": "Register",
+"url": "https://ibpsreg.ibps.in/aaioct25/",
+"updated": null
+},
+{
+"label": "Syllabus",
+"url": "https://www.aai.aero/en/recruitment/syllabus/721425",
+"updated": "2026-08-13"
+},
+{
+"label": "Admit card",
+"url": "http://ibpsreg.ibps.in/aaioct25/oecla_sep26/login.php?appid=c29840a936e11a8543bb8d3a80f48ed4",
+"updated": null
+}
+],
+"relevant": true,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-10-14\", null, null, 5]",
+"changed": "2026-11-29"
+},
+{
+"org": "ISRO",
+"title": "Extension of time for receipt of applications to the post of Group-A and Group-B in DOS Secretariat, Bengaluru, on deputation basis - Advertisement No : A.26011/1/2025-I (Vol.II) dated 09.10.2026",
+"url": "https://www.isro.gov.in/DOSRecruitment10.html",
+"unit": "DOS",
+"posted": "2026-10-09",
+"deadline": null,
+"updated": "2026-10-09",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.isro.gov.in/DOSRecruitment10.html"
+}
+],
+"relevant": false,
+"updates": [
+"Advt. No. A.26011/1/2025-I, Dated:15.10.2026 - Inviting applications for filling up of Group-A and Group-B posts in Department of Space Secretariat, Bengaluru on deputation basis"
+],
+"first_seen": "2026-11-29",
+"sig": "[\"2026-10-09\", null, [\"Advt. No. A.26011/1/2025-I, Dated:15.10.2026 - Inviting applications for filling up of Group-A and Group-B posts in Department of Space Secretariat, Bengaluru on deputation basis\"], 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "ISRO",
+"title": "Extension of time for receipt of applications to the post of Medical Officer 'SD' - HSFC Advt. No.HSFC:02:RMT:2026 dated 09.10.2026",
+"url": "https://www.isro.gov.in/HSFCRecruitment2026_2.html",
+"unit": "HSFC",
+"posted": "2026-10-09",
+"deadline": null,
+"updated": "2026-10-09",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.isro.gov.in/HSFCRecruitment2026_2.html"
+}
+],
+"relevant": false,
+"updates": [
+"Advt. No. HSFC:02:RMT:2026, Dated:09.10.2026 - Inviting applications for the post GROUP ‘A’ Medical Officer - SD"
+],
+"first_seen": "2026-11-29",
+"sig": "[\"2026-10-09\", null, [\"Advt. No. HSFC:02:RMT:2026, Dated:09.10.2026 - Inviting applications for the post GROUP \\u2018A\\u2019 Medical Officer - SD\"], 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "ENGAGEMENT OF CONSULTANTS FOR CORPORATE COMMUNICATIONS (CC) DIRECTORATE IN AIRPORTS AUTHORITY OF INDIA (AAI) ON CONTRACT BASIS",
+"url": "https://www.aai.aero/en/recruitment/release/751327",
+"unit": "Human Resource",
+"posted": "2026-10-07",
+"deadline": null,
+"updated": "2026-10-07",
+"posts": "3",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/751327",
+"updated": "2026-10-07"
+},
+{
+"label": "Register",
+"url": "https://cdn.digialm.com/EForms/configuredHtml/1258/102195/OYhKYvew0GkEcV0kPJ/Index.html",
+"updated": null
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-10-07\", null, null, 2]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "Advertisement for Hiring of Quality Manager/Compliance Monitoring Manager on contracts basis at Flight Inspection Unit, AAI",
+"url": "https://www.aai.aero/en/recruitment/release/748307",
+"unit": "Human Resource",
+"posted": "2026-09-28",
+"deadline": null,
+"updated": "2026-10-06",
+"posts": "1",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/748307",
+"updated": "2026-09-28"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-10-06\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "ISRO",
+"title": "Revised: Advt. No. DS_8C-12012/1/2026-Sec.VIII dated 30/09/2026 - Inviting applications for the post of Director.",
+"url": "https://www.isro.gov.in/NESACRecruitment24.html",
+"unit": "NESAC",
+"posted": "2026-09-30",
+"deadline": null,
+"updated": "2026-09-30",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.isro.gov.in/NESACRecruitment24.html"
+}
+],
+"relevant": false,
+"updates": [
+"Advt. No. DS_8C-12012/1/2026-Sec.VIII dated 30/09/2026 - Inviting applications for the post of Director."
+],
+"first_seen": "2026-11-29",
+"sig": "[\"2026-09-30\", null, [\"Advt. No. DS_8C-12012/1/2026-Sec.VIII dated 30/09/2026 - Inviting applications for the post of Director.\"], 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "Advertisement for Hiring of Co-Pilot (P2) on contract basis at Flight Inspection Unit, AAI",
+"url": "https://www.aai.aero/en/recruitment/release/748705",
+"unit": "",
+"posted": "2026-09-29",
+"deadline": null,
+"updated": "2026-09-29",
+"posts": "1",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/748705",
+"updated": "2026-09-29"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-09-29\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "ISRO",
+"title": "Advt. No. LPSC/03/2026 dated 26.09.2026 - Recruitment to the post of Scientist / Engineer 'SC'",
+"url": "https://www.isro.gov.in/LPSCRecruitment14.html",
+"unit": "LPSC",
+"posted": "2026-09-26",
+"deadline": null,
+"updated": "2026-09-26",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.isro.gov.in/LPSCRecruitment14.html"
+}
+],
+"relevant": true,
+"updates": [],
+"first_seen": "2026-11-29",
+"sig": "[\"2026-09-26\", null, [], 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "ISRO",
+"title": "Advt. No. IPRC/RMT/2026/01 dated 12.09.2026 The last date of submission of online application is revised to 24.10.2026 (up to 5 pm). The last date of remittance of online application fee is extended up to 29.10.2026 (till 5 pm). The candidates, who already submitted their online applications and could not remit the fee, can also pay the fee up to 29.10.2026 (till 5 pm).",
+"url": "https://www.isro.gov.in/IPRCRecruitment4.html",
+"unit": "IPRC",
+"posted": "2026-09-12",
+"deadline": null,
+"updated": "2026-09-12",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.isro.gov.in/IPRCRecruitment4.html"
+}
+],
+"relevant": true,
+"updates": [
+"Advt. No. IPRC/RMT/2026/01 dated 12.09.2026 - Inviting online applications for the posts of Technical Assistant, Technician 'B', Cook 'A' and Fireman 'A'."
+],
+"first_seen": "2026-11-29",
+"sig": "[\"2026-09-12\", null, [\"Advt. No. IPRC/RMT/2026/01 dated 12.09.2026 - Inviting online applications for the posts of Technical Assistant, Technician 'B', Cook 'A' and Fireman 'A'.\"], 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "Application for Empanelment as Arbitrator in AAI",
+"url": "https://www.aai.aero/en/recruitment/release/741728",
+"unit": "Law",
+"posted": "2026-09-09",
+"deadline": null,
+"updated": "2026-09-10",
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/741728",
+"updated": "2026-09-10"
+},
+{
+"label": "Register",
+"url": "https://www.aai.aero/en/application-receiving-form",
+"updated": null
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-09-10\", null, null, 2]",
+"changed": "2026-11-29"
+},
+{
+"org": "ISRO",
+"title": "Advt No. SAC:02:2026 dated 10.09.2026 - Inviting online applications for the posts of Junior Research Fellows, Research Associate and Project Scientist-I.",
+"url": "https://www.isro.gov.in/SACRecruitment21.html",
+"unit": "SAC",
+"posted": "2026-09-10",
+"deadline": null,
+"updated": "2026-09-10",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.isro.gov.in/SACRecruitment21.html"
+}
+],
+"relevant": false,
+"updates": [],
+"first_seen": "2026-11-29",
+"sig": "[\"2026-09-10\", null, [], 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "Engagement of Graduate/Diploma apprentices for the Year 2026-27 at Dr. Babasaheb Ambedkar International Airport, Nagpur.",
+"url": "https://www.aai.aero/en/recruitment/release/740868",
+"unit": "Human Resource",
+"posted": "2026-09-07",
+"deadline": null,
+"updated": "2026-09-07",
+"posts": "8",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/740868",
+"updated": "2026-08-28"
+}
+],
+"relevant": true,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-09-07\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "ISRO",
+"title": "Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: - Link for raising Objections on Answer Keys",
+"url": "https://www.isro.gov.in/ICRB_Recruitment13.html",
+"unit": "ICRB",
+"posted": "2026-08-27",
+"deadline": null,
+"updated": "2026-08-27",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.isro.gov.in/ICRB_Recruitment13.html"
+}
+],
+"relevant": false,
+"updates": [
+"Advt. No. ISRO:ICRB:03(EMC):2026 Dated 27-08-2026 - Date of conduct of Computer Based Test (CBT) is postponed to 29.10.2026 (Thursday)",
+"Advt. No. ISRO:ICRB:03(EMC):2026 Dated 27-08-2026 - Date of conducting CBT - 19th October, 2026"
+],
+"first_seen": "2026-11-29",
+"sig": "[\"2026-08-27\", null, [\"Advt. No. ISRO:ICRB:03(EMC):2026 Dated 27-08-2026 - Date of conduct of Computer Based Test (CBT) is postponed to 29.10.2026 (Thursday)\", \"Advt. No. ISRO:ICRB:03(EMC):2026 Dated 27-08-2026 - Date of conducting CBT - 19th October, 2026\"], 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "ISRO",
+"title": "Advt No. DS_IX-14011/1/2024-Section_9-DOS dated 21.08.2026 - Inviting applications for the post of Chairman-cum-Managing Director in NSIL on Deputation/Contract Basis",
+"url": "https://www.isro.gov.in/NSILRecruitment2.html",
+"unit": "NSIL",
+"posted": "2026-08-21",
+"deadline": null,
+"updated": "2026-08-21",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.isro.gov.in/NSILRecruitment2.html"
+}
+],
+"relevant": false,
+"updates": [],
+"first_seen": "2026-11-29",
+"sig": "[\"2026-08-21\", null, [], 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "ISRO",
+"title": "Advt No. LPSC/02/2026 dated 15.08.2026 Recruitment to the post of Technical Assistant, Technician 'B', Draughtsman 'B' and Fireman 'A' in LPSC.",
+"url": "https://www.isro.gov.in/LPSCRecruitment13.html",
+"unit": "LPSC",
+"posted": "2026-08-15",
+"deadline": null,
+"updated": "2026-08-15",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.isro.gov.in/LPSCRecruitment13.html"
+}
+],
+"relevant": true,
+"updates": [],
+"first_seen": "2026-11-29",
+"sig": "[\"2026-08-15\", null, [], 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "Advertisement No. 01/2026/NR: Notification for Engagement of Graduate/Diploma/ITI Apprentices (under Apprentices Act, 1961) for year 2026-27 at AAI-Northern Region, New Delhi.",
+"url": "https://www.aai.aero/en/recruitment/release/728186",
+"unit": "Human Resource",
+"posted": "2026-08-14",
+"deadline": null,
+"updated": "2026-08-14",
+"posts": "205",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/728186",
+"updated": "2026-08-14"
+}
+],
+"relevant": true,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-08-14\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "Notification for Engagement of Medical Consultant (Non-Specialist Doctor) at Airports Authority of India, Regional Head Quarters, Eastern Region, Kolkata",
+"url": "https://www.aai.aero/en/recruitment/release/727419",
+"unit": "Human Resource",
+"posted": "2026-08-12",
+"deadline": null,
+"updated": "2026-08-12",
+"posts": "1",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/727419",
+"updated": "2026-08-12"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-08-12\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "NOTIFICATION FOR ENGAGEMENT OF MEDICAL CONSULTANT(Non-Specialist Doctor) ON CONTRACTUAL BASIS AT AIRPORTS AUTHORITY OF INDIA NORTH EASTERN REGION GUWAHATI- Advt. No.01/2026/Medical Consultant/NER",
+"url": "https://www.aai.aero/en/recruitment/release/723832",
+"unit": "Human Resource",
+"posted": "2026-07-31",
+"deadline": null,
+"updated": "2026-08-05",
+"posts": "1",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/723832",
+"updated": "2026-08-05"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-08-05\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "Engagement of Graduate / Diploma Apprentices at RHQ, Mumbai WR FY-2026-27",
+"url": "https://www.aai.aero/en/recruitment/release/724555",
+"unit": "Human Resource",
+"posted": "2026-08-03",
+"deadline": null,
+"updated": "2026-08-03",
+"posts": "36",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/724555",
+"updated": "2026-08-03"
+}
+],
+"relevant": true,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-08-03\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "Advertisement No.13/2026/CHQ/AD Engagement of an Advisor in Airports Authority of India in Airport Systems Directorate on Contract basis",
+"url": "https://www.aai.aero/en/recruitment/release/723546",
+"unit": "Human Resource",
+"posted": "2026-07-30",
+"deadline": null,
+"updated": "2026-07-30",
+"posts": "1",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/723546",
+"updated": "2026-07-30"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-07-30\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "Notification for Engagement of Graduate/Diploma/ITI Apprentices (under Apprentices Act, 1961) for year 2026-27 in Airports Authority of India, Eastern Region",
+"url": "https://www.aai.aero/en/recruitment/release/722962",
+"unit": "Human Resource",
+"posted": "2026-07-28",
+"deadline": null,
+"updated": "2026-07-28",
+"posts": "140",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/722962",
+"updated": "2026-07-28"
+}
+],
+"relevant": true,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-07-28\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "Notification for Engagement of Graduate/Diploma/ITI Apprentices (under Apprentices Act, 1961) for year 2026-27 at Airports Authority of India, NSCBI Airport, Kolkata",
+"url": "https://www.aai.aero/en/recruitment/release/722931",
+"unit": "Human Resource",
+"posted": "2026-07-27",
+"deadline": null,
+"updated": "2026-07-28",
+"posts": "38",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/722931",
+"updated": "2026-07-27"
+}
+],
+"relevant": true,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-07-28\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "ISRO",
+"title": "Advt No.ISRO:ICRB:02(EMC-CEPO):2026 dated 28.07.2026 - Results of the interviews for CEPO posts",
+"url": "https://www.isro.gov.in/ICRB_Recruitment12.html",
+"unit": "ICRB",
+"posted": "2026-07-28",
+"deadline": null,
+"updated": "2026-07-28",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.isro.gov.in/ICRB_Recruitment12.html"
+}
+],
+"relevant": true,
+"updates": [
+"Advt No.ISRO:ICRB:02(EMC-CEPO):2026 dated 28.07.2026 - Selection Panel for the post of Scientist/Engineer 'SC' (Electronics)",
+"Advt. No. ISRO:ICRB:02(EMC-CEPO):2026 dated 28-07-2026 - List of candidates screened in for interview",
+"Advt. No. ISRO:ICRB:02(EMC-CEPO):2026 dated 28-07-2026 - List of candidates screened-in for interview"
+],
+"first_seen": "2026-11-29",
+"sig": "[\"2026-07-28\", null, [\"Advt No.ISRO:ICRB:02(EMC-CEPO):2026 dated 28.07.2026 - Selection Panel for the post of Scientist/Engineer 'SC' (Electronics)\", \"Advt. No. ISRO:ICRB:02(EMC-CEPO):2026 dated 28-07-2026 - List of candidates screened in for interview\", \"Advt. No. ISRO:ICRB:02(EMC-CEPO):2026 dated 28-07-2026 - List of candidates screened-in for interview\"], 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "RECRUITMENT FOR THE POST OF JUNIOR ASSISTANT (FIRE SERVICE) IN AAI, EASTERN REGION (ADVT NO. ER/01/2024)",
+"url": "https://www.aai.aero/en/recruitment/release/545277",
+"unit": "Fire Services",
+"posted": "2025-04-04",
+"deadline": null,
+"updated": "2026-07-27",
+"posts": "89",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/545277",
+"updated": "2024-12-19"
+},
+{
+"label": "Press note",
+"url": "https://www.aai.aero/en/recruitment/press-note/545277",
+"updated": "2026-05-26"
+},
+{
+"label": "Register",
+"url": "https://cdn.digialm.com/EForms/configuredHtml/1258/94524/login.html",
+"updated": null
+},
+{
+"label": "Objection",
+"url": "https://cdn.digialm.com/EForms/configuredHtml/1258/94524/login.html",
+"updated": null
+},
+{
+"label": "Syllabus",
+"url": "https://www.aai.aero/en/recruitment/syllabus/545277",
+"updated": "2025-05-16"
+},
+{
+"label": "Admit card",
+"url": "https://cdn.digialm.com:443//EForms/configuredHtml/1258/94524/login.html",
+"updated": null
+},
+{
+"label": "Result",
+"url": "https://www.aai.aero/en/recruitment/result/545277",
+"updated": "2026-07-27"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-07-27\", null, null, 7]",
+"changed": "2026-11-29"
+},
+{
+"org": "ISRO",
+"title": "ADVT NO. ISRO:ICRB:01(A-JPA):2026 Dated 27.07.2026: - Final/Revised Response Sheets for the CBT Held on 21-09-2026 for Assistant/UDC and JPA/Stenographer Posts and Redressal of Objections Received",
+"url": "https://www.isro.gov.in/ICRB_Recruitment11.html",
+"unit": "ICRB",
+"posted": "2026-07-27",
+"deadline": null,
+"updated": "2026-07-27",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.isro.gov.in/ICRB_Recruitment11.html"
+}
+],
+"relevant": false,
+"updates": [
+"ADVT NO. ISRO:ICRB:01(A-JPA):2026 Dated 27.07.2026: - REVISED ANSWER KEYS",
+"ADVT NO. ISRO:ICRB:01(A-JPA):2026 Dated 27.07.2026: - Revised Document Verification Schedule Ahead of Skill Test",
+"ADVT NO. ISRO:ICRB:01(A-JPA):2026 DATED 27.07.2026: - List of candidates short-listed for Skill Test [Results of Computer Based Test conducted on 21.09.2026], zone-wise for the post of Assistant and JPA"
+],
+"first_seen": "2026-11-29",
+"sig": "[\"2026-07-27\", null, [\"ADVT NO. ISRO:ICRB:01(A-JPA):2026 Dated 27.07.2026: - REVISED ANSWER KEYS\", \"ADVT NO. ISRO:ICRB:01(A-JPA):2026 Dated 27.07.2026: - Revised Document Verification Schedule Ahead of Skill Test\", \"ADVT NO. ISRO:ICRB:01(A-JPA):2026 DATED 27.07.2026: - List of candidates short-listed for Skill Test [Results of Computer Based Test conducted on 21.09.2026], zone-wise for the post of Assistant and JPA\"], 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "AAI ADVERTISEMENT NO. 01/2026/CHQ/CN ENGAGEMENT OF CONSULTANTS FOR CORPORATE COMMUNICATIONS (CC) DIRECTORATE IN AIRPORTS AUTHORITY OF INDIA (AAI) ON CONTRACT BASIS",
+"url": "https://www.aai.aero/en/recruitment/release/721998",
+"unit": "Human Resource",
+"posted": "2026-07-24",
+"deadline": null,
+"updated": "2026-07-24",
+"posts": "3",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/721998",
+"updated": "2026-07-24"
+},
+{
+"label": "Register",
+"url": "https://cdn.digialm.com/EForms/configuredHtml/1258/101548/Index.html",
+"updated": null
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-07-24\", null, null, 2]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "AAI ADVERTISEMENT NO. 10/2026/CHQ/CN ENGAGEMENT OF CONSULTANTS (CLINICAL PSYCHOLOGISTS) IN AIRPORTS AUTHORITY OF INDIA (AAI) ON CONTRACT BASIS",
+"url": "https://www.aai.aero/en/recruitment/release/722001",
+"unit": "Human Resource",
+"posted": "2026-07-24",
+"deadline": null,
+"updated": "2026-07-24",
+"posts": "2",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/722001",
+"updated": "2026-07-24"
+},
+{
+"label": "Register",
+"url": "https://cdn.digialm.com/EForms/configuredHtml/1258/101548/Index.html",
+"updated": null
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-07-24\", null, null, 2]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "AAI ADVERTISEMENT NO. 11/2026/CHQ/CN ENGAGEMENT OF SENIOR CONSULTANT IN LAW DIRECTORATE IN AIRPORTS AUTHORITY OF INDIA (AAI) ON CONTRACT BASIS",
+"url": "https://www.aai.aero/en/recruitment/release/722003",
+"unit": "Human Resource",
+"posted": "2026-07-24",
+"deadline": null,
+"updated": "2026-07-24",
+"posts": "5",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/722003",
+"updated": "2026-07-24"
+},
+{
+"label": "Register",
+"url": "https://cdn.digialm.com/EForms/configuredHtml/1258/101548/Index.html",
+"updated": null
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-07-24\", null, null, 2]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "Advertisement for Hiring of NSOP post holders (1.Head of training & 2. CAM) on contracts basis at Flight Inspection Unit, AAI",
+"url": "https://www.aai.aero/en/recruitment/release/717350",
+"unit": "",
+"posted": "2026-07-08",
+"deadline": null,
+"updated": "2026-07-14",
+"posts": "2",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/717350",
+"updated": "2026-07-08"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-07-14\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "Notification for Engagement of Graduate/Diploma Apprentices/Trade (under Apprentices Act, 1961) for the year 2026-27 in Airports Authority of India, North Eastern Region, Airports.",
+"url": "https://www.aai.aero/en/recruitment/release/717021",
+"unit": "Human Resource",
+"posted": "2026-07-07",
+"deadline": null,
+"updated": "2026-07-07",
+"posts": "95",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/717021",
+"updated": "2026-07-07"
+}
+],
+"relevant": true,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-07-07\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "ISRO",
+"title": "Advt No.ISTRAC:02:2026 dated 27.06.2026 - Download Skill Test Admit Card for shortlisted candidates",
+"url": "https://www.isro.gov.in/ISTRACRecruitment4.html",
+"unit": "ISTRAC",
+"posted": "2026-06-27",
+"deadline": null,
+"updated": "2026-06-27",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.isro.gov.in/ISTRACRecruitment4.html"
+}
+],
+"relevant": false,
+"updates": [
+"Advt No.ISTRAC:02:2026 dated 27.06.2026,Date of conducting the Skill Test: 07-16 December 2026.",
+"ADVT NO. ISTRAC:02:2026 dated 27.06.2026: - Revised Answer Key and Post-Objection Response Sheets",
+"Advertisement No. ISTRAC:02:2026 dated 27.06.2026 - The Computer Based Test (CBT) was successfully conducted on 25.09.2026. Candidates may now access their response sheets and can object to the published QP/Answer Key."
+],
+"first_seen": "2026-11-29",
+"sig": "[\"2026-06-27\", null, [\"Advt No.ISTRAC:02:2026 dated 27.06.2026,Date of conducting the Skill Test: 07-16 December 2026.\", \"ADVT NO. ISTRAC:02:2026 dated 27.06.2026: - Revised Answer Key and Post-Objection Response Sheets\", \"Advertisement No. ISTRAC:02:2026 dated 27.06.2026 - The Computer Based Test (CBT) was successfully conducted on 25.09.2026. Candidates may now access their response sheets and can object to the published QP/Answer Key.\"], 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "Recruitment Notification (Advt. No. 01/2025/DR/NER) for Non-Executive Cadres in North Eastern Region",
+"url": "https://www.aai.aero/en/recruitment/release/653237",
+"unit": "Human Resource",
+"posted": "2025-12-06",
+"deadline": null,
+"updated": "2026-06-19",
+"posts": "14",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/653237",
+"updated": "2025-12-06"
+},
+{
+"label": "Press note",
+"url": "https://www.aai.aero/en/recruitment/press-note/653237",
+"updated": "2026-05-11"
+},
+{
+"label": "Register",
+"url": "https://cdn.digialm.com//EForms/configuredHtml/1258/96365/Index.html",
+"updated": null
+},
+{
+"label": "Objection",
+"url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96365/login.html",
+"updated": null
+},
+{
+"label": "Syllabus",
+"url": "https://www.aai.aero/en/recruitment/syllabus/653237",
+"updated": "2026-05-07"
+},
+{
+"label": "Admit card",
+"url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96365/login.html",
+"updated": null
+},
+{
+"label": "Result",
+"url": "https://www.aai.aero/en/recruitment/result/653237",
+"updated": "2026-06-19"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-06-19\", null, null, 7]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "ADVERTISEMENT NO. 04/2026/CHQ/CN - ENGAGEMENT OF CONSULTANTS IN PLANNING DIRECTORATE, AIRPORTS AUTHORITY OF INDIA (AAI) ON CONTRACT BASIS",
+"url": "https://www.aai.aero/en/recruitment/release/711267",
+"unit": "Human Resource",
+"posted": "2026-06-12",
+"deadline": null,
+"updated": "2026-06-12",
+"posts": "9",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/711267",
+"updated": "2026-06-12"
+},
+{
+"label": "Register",
+"url": "https://cdn.digialm.com/EForms/configuredHtml/1258/100651/Index.html",
+"updated": null
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-06-12\", null, null, 2]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "ADVERTISEMENT NO. 06/2026/CHQ/CN ENGAGEMENT OF SENIOR CONSULTANT IN PENSION CELL, HRM DIRECTORATE, CHQ IN AIRPORTS AUTHORITY OF INDIA (AAI) ON CONTRACT BASIS",
+"url": "https://www.aai.aero/en/recruitment/release/711268",
+"unit": "Human Resource",
+"posted": "2026-06-12",
+"deadline": null,
+"updated": "2026-06-12",
+"posts": "1",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/711268",
+"updated": "2026-06-12"
+},
+{
+"label": "Register",
+"url": "https://cdn.digialm.com/EForms/configuredHtml/1258/100651/Index.html",
+"updated": null
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-06-12\", null, null, 2]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "ADVERTISEMENT NO. 07/2026/CHQ/CN ENGAGEMENT OF JUNIOR CONSULTANTS IN AIRPORTS AUTHORITY OF INDIA (AAI), STRATEGIC INITIATIVES UNIT (SIU) DIRECTORATE, CHQ (DELHI) ON CONTRACT BASIS",
+"url": "https://www.aai.aero/en/recruitment/release/711269",
+"unit": "Human Resource",
+"posted": "2026-06-12",
+"deadline": null,
+"updated": "2026-06-12",
+"posts": "2",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/711269",
+"updated": "2026-06-12"
+},
+{
+"label": "Register",
+"url": "https://cdn.digialm.com/EForms/configuredHtml/1258/100651/Index.html",
+"updated": null
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-06-12\", null, null, 2]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "ADVERTISEMENT NO. 02/2026/CHQ/CN - ENGAGEMENT OF CONSULTANTS IN SECURITY DIRECTORATE, AIRPORTS AUTHORITY OF INDIA (AAI) ON CONTRACT BASIS",
+"url": "https://www.aai.aero/en/recruitment/release/711266",
+"unit": "Human Resource",
+"posted": "2026-06-12",
+"deadline": null,
+"updated": "2026-06-12",
+"posts": "2",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/711266",
+"updated": "2026-06-12"
+},
+{
+"label": "Register",
+"url": "https://cdn.digialm.com/EForms/configuredHtml/1258/100651/Index.html",
+"updated": null
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-06-12\", null, null, 2]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "ADVERTISEMENT NO. 08/2026/CHQ/CN ENGAGEMENT OF CONSULTANTS IN CSR DIRECTORATE, AIRPORTS AUTHORITY OF INDIA (AAI) ON CONTRACT BASIS",
+"url": "https://www.aai.aero/en/recruitment/release/711270",
+"unit": "Human Resource",
+"posted": "2026-06-12",
+"deadline": null,
+"updated": "2026-06-12",
+"posts": "2",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/711270",
+"updated": "2026-06-12"
+},
+{
+"label": "Register",
+"url": "https://cdn.digialm.com/EForms/configuredHtml/1258/100651/Index.html",
+"updated": null
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-06-12\", null, null, 2]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "Recruitment of Sr. Asstt (Electronics), Sr. Asstt (Accounts), & Sr. Asstt (OL) in AAI, Eastern Region under Advertisement No. ER/02/2024",
+"url": "https://www.aai.aero/en/recruitment/release/614726",
+"unit": "Human Resource",
+"posted": "2025-07-28",
+"deadline": null,
+"updated": "2026-05-29",
+"posts": "32",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/614726",
+"updated": "2025-07-28"
+},
+{
+"label": "Press note",
+"url": "https://www.aai.aero/en/recruitment/press-note/614726",
+"updated": "2026-04-30"
+},
+{
+"label": "Register",
+"url": "https://cdn.digialm.com/EForms/configuredHtml/1258/94961/Index.html",
+"updated": null
+},
+{
+"label": "Objection",
+"url": "https://cdn.digialm.com//EForms/configuredHtml/1258/94961/Index.html",
+"updated": null
+},
+{
+"label": "Syllabus",
+"url": "https://www.aai.aero/en/recruitment/syllabus/614726",
+"updated": "2025-09-30"
+},
+{
+"label": "Admit card",
+"url": "https://cdn.digialm.com/EForms/configuredHtml/1258/94961/login.html",
+"updated": null
+},
+{
+"label": "Result",
+"url": "https://www.aai.aero/en/recruitment/result/614726",
+"updated": "2026-05-29"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-05-29\", null, null, 7]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "Advertisement No. 09/2026/CHQ/AD Engagement of an Advisor in Airports Authority of India in CAP Directorate on Contract basis",
+"url": "https://www.aai.aero/en/recruitment/release/705923",
+"unit": "Human Resource",
+"posted": "2026-05-26",
+"deadline": null,
+"updated": "2026-05-26",
+"posts": "1",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/705923",
+"updated": "2026-05-26"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-05-26\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "ENGAGEMENT OF ADVISORS IN AIRPORTS AUTHORITY OF INDIA IN LAW DEPTT AT RHQ, WR ON CONTRACT BASIS FOR A PERIOD OF 11 MONTHS.",
+"url": "https://www.aai.aero/en/recruitment/release/702428",
+"unit": "Human Resource",
+"posted": "2026-05-14",
+"deadline": null,
+"updated": "2026-05-14",
+"posts": "1",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/702428",
+"updated": "2026-05-14"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-05-14\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "RECRUITMENT NOTIFICATION No. 2/2026: FOR THE HIRING OF ILHBS SCREENERS (FRESHER) ON FIXED TERM CONTRACT BASIS",
+"url": "https://www.aai.aero/en/recruitment/release/695618",
+"unit": "Human Resource",
+"posted": "2026-04-22",
+"deadline": null,
+"updated": "2026-04-22",
+"posts": "17",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/695618",
+"updated": "2026-04-22"
+}
+],
+"relevant": true,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-04-22\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "Advt. No. 05/2026/CHQ/AD - Engagement of Advisor in Airports Authority of India in JVC Directorate at CHQ, on Contract basis",
+"url": "https://www.aai.aero/en/recruitment/release/691982",
+"unit": "Human Resource",
+"posted": "2026-04-08",
+"deadline": null,
+"updated": "2026-04-08",
+"posts": "1",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/691982",
+"updated": "2026-04-08"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-04-08\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "NOTIFICATION NO 01/IAU/RCDU-2025-26: Notification for Engagement of Graduate/Diploma Apprentices (under Apprentices Act,1961)- in RCDU/FlU/CRSD & E&M Workshop and its related units",
+"url": "https://www.aai.aero/en/recruitment/release/687934",
+"unit": "Radio Construction & Development Unit",
+"posted": "2026-03-24",
+"deadline": null,
+"updated": "2026-03-24",
+"posts": "10",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/687934",
+"updated": "2026-03-24"
+}
+],
+"relevant": true,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-03-24\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "ISRO",
+"title": "Schedule of Interview for the post of Sci/ Eng.- 'SC' (Industrial Engineering) against Advertisement No. URSC:01:2026 dated 21.03.2026.",
+"url": "https://www.isro.gov.in/URSCRecruitment2026_1.html",
+"unit": "URSC",
+"posted": "2026-03-21",
+"deadline": null,
+"updated": "2026-03-21",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.isro.gov.in/URSCRecruitment2026_1.html"
+}
+],
+"relevant": false,
+"updates": [
+"Advertisement No. URSC:01:2026 dated 21.03.2026 - Final Answer keys for the written test to the post of Scientist/Engineer - 'SC' (Industrial Engineering) held on 27.09.2026.",
+"Advertisement No. URSC:01:2026 dated 21.03.2026 -Answer keys for the written test to the post of Scientist/Engineer - 'SC' (Industrial Engineering) held on 27.09.2026.",
+"Selection Panel for the post of Medical Officer- 'SC' against Advertisement No. URSC:01:2026 dated 21.03.2026."
+],
+"first_seen": "2026-11-29",
+"sig": "[\"2026-03-21\", null, [\"Advertisement No. URSC:01:2026 dated 21.03.2026 - Final Answer keys for the written test to the post of Scientist/Engineer - 'SC' (Industrial Engineering) held on 27.09.2026.\", \"Advertisement No. URSC:01:2026 dated 21.03.2026 -Answer keys for the written test to the post of Scientist/Engineer - 'SC' (Industrial Engineering) held on 27.09.2026.\", \"Selection Panel for the post of Medical Officer- 'SC' against Advertisement No. URSC:01:2026 dated 21.03.2026.\"], 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "ADVT. NO. 02/2026/APPRENTICE/GRADUATE/DIPLOMA/ITI/NR: Notification for Engagement of Graduate/Diploma & ITI Apprentices (under Apprentices Act, 1961) for year 2025-26 in Airports Authority of India, Northern Region",
+"url": "https://www.aai.aero/en/recruitment/release/683172",
+"unit": "Human Resource",
+"posted": "2026-03-11",
+"deadline": null,
+"updated": "2026-03-11",
+"posts": "133",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/683172",
+"updated": "2026-03-11"
+}
+],
+"relevant": true,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-03-11\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "NOTIFICATION FOR ENGAGEMENT OF MEDICAL CONSULTANT (NON-SPECIALIST DOCTOR) ON CONTRACTUAL BASIS AT AIRPORTS AUTHORITY OF INDIA, INA MEDICAL CENTRE, NEW DELHI-Advertisement No. 02/2026/CHQ",
+"url": "https://www.aai.aero/en/recruitment/release/677838",
+"unit": "",
+"posted": "2026-02-23",
+"deadline": null,
+"updated": "2026-02-23",
+"posts": "2",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/677838",
+"updated": "2026-02-23"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-02-23\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "Advertisement for the engagement of a Company Secretary at Deoghar Airport Limited",
+"url": "https://www.aai.aero/en/recruitment/release/677007",
+"unit": "Human Resource",
+"posted": "2026-02-20",
+"deadline": null,
+"updated": "2026-02-20",
+"posts": "1",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/677007",
+"updated": "2026-02-20"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-02-20\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "ENGAGEMENT OF MEDICAL CONSULTANT (NON-SPECIALIST DOCTOR) AT AIRPORTS AUTHORITY OF INDIA, CHENNAI AIRPORT, CHENNAI-600016.",
+"url": "https://www.aai.aero/en/recruitment/release/668344",
+"unit": "Human Resource",
+"posted": "2026-01-22",
+"deadline": null,
+"updated": "2026-02-05",
+"posts": "1",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/668344",
+"updated": "2026-01-22"
+},
+{
+"label": "Press note",
+"url": "https://www.aai.aero/en/recruitment/press-note/668344",
+"updated": "2026-02-05"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-02-05\", null, null, 2]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "ADVERTISEMENT NO. 12/2025/CHQ ENGAGEMENT OF PRINCIPAL CONSULTANT AND SENIOR CONSULTANT IN CAP DIRECTORATE FOR AIRPORTS AUTHORITY OF INDIA (AAI) ON CONTRACT BASIS",
+"url": "https://www.aai.aero/en/recruitment/release/670042",
+"unit": "Human Resource",
+"posted": "2026-01-29",
+"deadline": null,
+"updated": "2026-01-29",
+"posts": "2",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/670042",
+"updated": "2026-01-29"
+},
+{
+"label": "Register",
+"url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96928/Index.html",
+"updated": null
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-01-29\", null, null, 2]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "ADVERTISEMENT NO. 14/2025/CHQ ENGAGEMENT OF CONSULTANTS IN CSR DIRECTORATE FOR AIRPORTS AUTHORITY OF INDIA (AAI) ON CONTRACT BASIS",
+"url": "https://www.aai.aero/en/recruitment/release/670043",
+"unit": "Human Resource",
+"posted": "2026-01-29",
+"deadline": null,
+"updated": "2026-01-29",
+"posts": "3",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/670043",
+"updated": "2026-01-29"
+},
+{
+"label": "Register",
+"url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96928/Index.html",
+"updated": null
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-01-29\", null, null, 2]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "ADVERTISEMENT NO. 10/2025/CHQ ENGAGEMENT OF ASSOCIATE CONSULTANTS FOR AIRPORTS AUTHORITY OF INDIA (AAI) ON CONTRACT BASIS",
+"url": "https://www.aai.aero/en/recruitment/release/670040",
+"unit": "Human Resource",
+"posted": "2026-01-29",
+"deadline": null,
+"updated": "2026-01-29",
+"posts": "30",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/670040",
+"updated": "2026-01-29"
+},
+{
+"label": "Register",
+"url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96928/Index.html",
+"updated": null
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-01-29\", null, null, 2]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "Advertisement for Hiring of Co-Pilots (P2)- B350/B360 on contracts basis at Flight Inspection Unit, AAI",
+"url": "https://www.aai.aero/en/recruitment/release/669874",
+"unit": "",
+"posted": "2026-01-28",
+"deadline": null,
+"updated": "2026-01-29",
+"posts": "2",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/669874",
+"updated": "2026-01-28"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-01-29\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "Advertisement No.01/2026/NR: Notification for Engagement of Medical Consultant (Non Specialist Doctor) on Contractual Basis at Airports Authority of India Regional Headquarters Northern Region NATS Building IGI Airport New Delhi -110037",
+"url": "https://www.aai.aero/en/recruitment/release/669318",
+"unit": "Human Resource",
+"posted": "2026-01-27",
+"deadline": null,
+"updated": "2026-01-27",
+"posts": "1",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/669318",
+"updated": "2026-01-27"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-01-27\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "ADVT. NO. 2/2025/AAC/APPRENTICE-GRADUATE/DIPLOMA/ AAI-NSCBI AIRPORT: Notification for Engagement of Graduate/Diploma (under Apprentices Act, 1961) for year 2025-26 at Airports Authority of India, NSCBI Airport, Kolkata",
+"url": "https://www.aai.aero/en/recruitment/release/669301",
+"unit": "Human Resource",
+"posted": "2026-01-27",
+"deadline": null,
+"updated": "2026-01-27",
+"posts": "6",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/669301",
+"updated": "2026-01-27"
+}
+],
+"relevant": true,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-01-27\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "Advertisement No. 03/2026/CHQ : Engagement of Advisors in AAI on Contract basis",
+"url": "https://www.aai.aero/en/recruitment/release/668615",
+"unit": "Human Resource",
+"posted": "2026-01-23",
+"deadline": null,
+"updated": "2026-01-23",
+"posts": "2",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/668615",
+"updated": "2026-01-23"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-01-23\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "RECRUITMENT NOTIFICATION (REVISED) No. 1/2026 FOR THE HIRING OF EXECUTIVES AND MANAGERS ACROSS DEPARTMENTS ON FIXED TERM CONTRACT BASIS",
+"url": "https://www.aai.aero/en/recruitment/release/666355",
+"unit": "Human Resource",
+"posted": "2026-01-16",
+"deadline": null,
+"updated": "2026-01-16",
+"posts": "12",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/666355",
+"updated": "2026-01-16"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-01-16\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "HAL",
+"title": "List of Provisionally qualified candidates in Written Test different Trades/Disciplines for Engagement of Tenure basis Personnel in Non-Executive Cadre for HAL Accessories Division Lucknow Avionics Division Korwa along with the schedule for Document Verification.",
+"url": "https://hal-india.co.in/backend/wp-content/uploads/career/Notice Dated 21.01.2026  for information of candidates who have been provisionally qualified in Written test held on 04-1-2026_1769000302.pdf",
+"unit": "Accessories Division, Lucknow",
+"posted": "2026-01-07",
+"deadline": "2026-12-01",
+"updated": "2026-01-07",
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://hal-india.co.in/backend/wp-content/uploads/career/Notice Dated 21.01.2026  for information of candidates who have been provisionally qualified in Written test held on 04-1-2026_1769000302.pdf"
+},
+{
+"label": "Document 2",
+"url": "https://hal-india.co.in/backend/wp-content/uploads/career/LIST OF CANDIDATES QUALIFIED IN WT 04.01.2026_1767772321.pdf"
+},
+{
+"label": "HAL careers",
+"url": "https://hal-india.co.in/career"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-01-07\", \"2026-12-01\", null, 3]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "Advt. No. 15/2025/CHQ Engagement of Advisors in AAI in Land Management Directorate on Contract basis for a period of 11 Months",
+"url": "https://www.aai.aero/en/recruitment/release/658585",
+"unit": "Human Resource",
+"posted": "2025-12-23",
+"deadline": null,
+"updated": "2025-12-23",
+"posts": "3",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/658585",
+"updated": "2025-12-23"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2025-12-23\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "Engagement of Apprenticeship - AAI - RCDU-2025-26 dt 07.11.2025",
+"url": "https://www.aai.aero/en/recruitment/release/644737",
+"unit": "Human Resource",
+"posted": "2025-11-07",
+"deadline": null,
+"updated": "2025-11-07",
+"posts": "20",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/644737",
+"updated": "2025-11-07"
+}
+],
+"relevant": true,
+"first_seen": "2026-11-29",
+"sig": "[\"2025-11-07\", null, null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "ISRO",
+"title": "Selection Panel for the post of Scientist/Engineer 'SC' (Mechanical) against Advertisement No. ISRO:ICRB:02(EMC):2025 dated 27.05.2025.",
+"url": "https://www.isro.gov.in/ICRB_Recruitment9.html",
+"unit": "ICRB",
+"posted": "2025-05-27",
+"deadline": null,
+"updated": "2025-05-27",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.isro.gov.in/ICRB_Recruitment9.html"
+}
+],
+"relevant": true,
+"updates": [
+"Advt No. ISRO:ICRB:02(EMC):2025 dated 27.05.2025 - Schedule of Interview for the post of Scientist/Engineer ‘SC’ [Mechanical] - BE002 - Phase-IV"
+],
+"first_seen": "2026-11-29",
+"sig": "[\"2025-05-27\", null, [\"Advt No. ISRO:ICRB:02(EMC):2025 dated 27.05.2025 - Schedule of Interview for the post of Scientist/Engineer \\u2018SC\\u2019 [Mechanical] - BE002 - Phase-IV\"], 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "BEL",
+"title": "Selection of Trainee Engineers for Panchkula Unit",
+"url": "https://bel-india.in/wp-content/uploads/2026/11/Trainee-Engineer-Advertisement.pdf",
+"unit": "Panchkula",
+"posted": null,
+"deadline": "2026-12-10",
+"updated": null,
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://bel-india.in/wp-content/uploads/2026/11/Trainee-Engineer-Advertisement.pdf"
+},
+{
+"label": "Apply",
+"url": "https://jobapply.in/BEL2026PANCHKULATE"
+},
+{
+"label": "Pay fee",
+"url": "https://www.onlinesbi.sbi/sbicollect/icollecthome.htm?corpID=14842"
+},
+{
+"label": "Payment help",
+"url": "https://bel-india.in/wp-content/uploads/2026/11/Instructions-for-making-payment-through-SBI-Collect-1-1.doc"
+}
+],
+"relevant": true,
+"first_seen": "2026-11-29",
+"sig": "[null, \"2026-12-10\", null, 4]",
+"changed": "2026-11-29"
+},
+{
+"org": "BEL",
+"title": "Recruitment of Deputy Engineers (Electronics & Mechanical) and Manager (Supply Chain) on fixed tenure basis for BEL-THALES Systems Limited.",
+"url": "https://bel-india.in/wp-content/uploads/2026/11/Deputy_Engineers_Manager_Supply_chain-FTE-2026-web-advertisement_25.11.2026_uploaded_link.pdf",
+"unit": null,
+"posted": null,
+"deadline": null,
+"updated": null,
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://bel-india.in/wp-content/uploads/2026/11/Deputy_Engineers_Manager_Supply_chain-FTE-2026-web-advertisement_25.11.2026_uploaded_link.pdf"
+},
+{
+"label": "Application form",
+"url": "https://bel-india.in/wp-content/uploads/2026/11/Click-here-to-download-Application-Format_hindi.pdf"
+},
+{
+"label": "Pay fee",
+"url": " https://sbcollect.sbi.bank.in/sbicollect/icollecthome.htm?corpID=374797"
+},
+{
+"label": "Payment help",
+"url": "https://bel-india.in/wp-content/uploads/2026/11/user-manual-for-recruitment-fees.pdf"
+}
+],
+"relevant": true,
+"first_seen": "2026-11-29",
+"sig": "[null, null, null, 4]",
+"changed": "2026-11-29"
+},
+{
+"org": "BEL",
+"title": "RECRUITMENT FOR THE POST OF MEDICAL OFFICER (E-II) ON FIXED TERM BASIS FOR BEL-NAVI MUMBAI",
+"url": "https://bel-india.in/wp-content/uploads/2026/11/Medical-Officer-FT-ADV.pdf",
+"unit": "Navi Mumbai and Pune",
+"posted": null,
+"deadline": "2026-12-15",
+"updated": null,
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://bel-india.in/wp-content/uploads/2026/11/Medical-Officer-FT-ADV.pdf"
+},
+{
+"label": "Application form",
+"url": "https://bel-india.in/wp-content/uploads/2026/11/Application-Form-1.pdf"
+},
+{
+"label": "Payment help",
+"url": "https://bel-india.in/wp-content/uploads/2026/11/FEE-PAYMENT-11-1.doc"
+},
+{
+"label": "Pay fee",
+"url": "https://sbcollect.sbi.bank.in/sbicollect/icollecthome.htm?corpID=14842"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[null, \"2026-12-15\", null, 4]",
+"changed": "2026-11-29"
+},
+{
+"org": "BEL",
+"title": "Recruitment of Senior Engineer permanent and Deputy Manager on Fixed tenure basis for NWCS SBU-Bg.Cx.",
+"url": "https://bel-india.in/wp-content/uploads/2026/11/NWCS-DM-SE-Web-Advertisement-Fiinal.pdf",
+"unit": null,
+"posted": null,
+"deadline": "2026-12-08",
+"updated": null,
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://bel-india.in/wp-content/uploads/2026/11/NWCS-DM-SE-Web-Advertisement-Fiinal.pdf"
+},
+{
+"label": "Apply",
+"url": "https://jobapply.in/bel2026NWCSDMSE/"
+},
+{
+"label": "Pay fee",
+"url": "https://sbcollect.sbi.bank.in/sbicollect/icollecthome.htm?corpID=14842"
+},
+{
+"label": "Payment help",
+"url": "https://bel-india.in/wp-content/uploads/2026/11/Instruction-payment-through-SBCollect-19-01-2021-1.pdf"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[null, \"2026-12-08\", null, 4]",
+"changed": "2026-11-29"
+},
+{
+"org": "BEL",
+"title": "Engagement of Management Industrial Trainees - Machilipatnam Unit",
+"url": "https://bel-india.in/wp-content/uploads/2026/11/MIT-Advertisement-2026-271.pdf",
+"unit": "Machilipatnam Unit",
+"posted": null,
+"deadline": "2026-12-08",
+"updated": null,
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://bel-india.in/wp-content/uploads/2026/11/MIT-Advertisement-2026-271.pdf"
+},
+{
+"label": "Application form",
+"url": "https://bel-india.in/wp-content/uploads/2026/11/MIT-Application-Form-2026-27.pdf"
+}
+],
+"relevant": true,
+"first_seen": "2026-11-29",
+"sig": "[null, \"2026-12-08\", null, 2]",
+"changed": "2026-11-29"
+},
+{
+"org": "BEL",
+"title": "Recruitment for temporary posts of Senior Field Operation Engineer, Field Operation Engineer and Project Engineer-I for HLS and SCB SBU for its NexGen UP 112 Project in Uttar Pradesh.",
+"url": "https://bel-india.in/wp-content/uploads/2026/11/WEB_Advt_UP112_23Posts.pdf",
+"unit": "Uttar Pradesh",
+"posted": null,
+"deadline": "2026-12-09",
+"updated": null,
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://bel-india.in/wp-content/uploads/2026/11/WEB_Advt_UP112_23Posts.pdf"
+},
+{
+"label": "Apply",
+"url": "https://jobapply.in/BEL2026BNGHLSSCB"
+},
+{
+"label": "Pay fee",
+"url": "https://sbcollect.sbi.bank.in/sbicollect/icollecthome.htm?corpID=14842"
+},
+{
+"label": "Payment help",
+"url": "https://bel-india.in/wp-content/uploads/2026/11/Instructions-for-making-payment-through-SBI-Collect-.doc"
+}
+],
+"relevant": true,
+"first_seen": "2026-11-29",
+"sig": "[null, \"2026-12-09\", null, 4]",
+"changed": "2026-11-29"
+},
+{
+"org": "BEL",
+"title": "Selection of Graduate Apprentices in BEL Ghaziabad",
+"url": "https://bel-india.in/wp-content/uploads/2026/11/Graduate-Adv.pdf",
+"unit": "BEL Ghaziabad",
+"posted": null,
+"deadline": "2026-11-30",
+"updated": null,
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://bel-india.in/wp-content/uploads/2026/11/Graduate-Adv.pdf"
+}
+],
+"relevant": true,
+"first_seen": "2026-11-29",
+"sig": "[null, \"2026-11-30\", null, 1]",
+"changed": "2026-11-29"
+},
+{
+"org": "BEL",
+"title": "WALK-IN SELECTION FOR THE POST OF TRAINEE ENGINEER-I FOR BEL KOTDWAR",
+"url": "https://bel-india.in/wp-content/uploads/2026/11/AdvertisementTE-I.pdf",
+"unit": "BEL KOTDWAR",
+"posted": null,
+"deadline": "2026-11-26",
+"updated": null,
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://bel-india.in/wp-content/uploads/2026/11/AdvertisementTE-I.pdf"
+},
+{
+"label": "Pre-register",
+"url": "https://jobapply.in/bel2026kotdwarte"
+},
+{
+"label": "Pay fee",
+"url": "https://sbcollect.sbi.bank.in/sbicollect/icollecthome.htm?corpID=14842"
+},
+{
+"label": "Payment help",
+"url": "https://bel-india.in/wp-content/uploads/2026/11/Instructions-for-making-payment-through-SBI-Collect-.doc"
+}
+],
+"relevant": true,
+"first_seen": "2026-11-29",
+"sig": "[null, \"2026-11-26\", null, 4]",
+"changed": "2026-11-29"
+}
+]
+}
