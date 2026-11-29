@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f3d2e">
+<title>Job Radar — fresher jobs, updated daily</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%230f3d2e'/><circle cx='16' cy='16' r='8' fill='none' stroke='%237ee2b8' stroke-width='2'/><path d='M16 16 L27 9' stroke='%237ee2b8' stroke-width='2.5' stroke-linecap='round'/><circle cx='21' cy='12' r='2' fill='%23fff'/></svg>">
+<style>
+:root{
+  --bg:#f6f4ef; --surface:#ffffff; --ink:#16201b; --muted:#5f6b64; --line:#e3e0d8;
+  --brand:#0f3d2e; --accent:#14a06f; --accent-soft:#ddf4ea; --warn:#b45309; --warn-soft:#fdf0dc;
+  --new:#d9480f; --shadow:0 1px 2px rgba(20,30,25,.06),0 4px 16px rgba(20,30,25,.05);
+  --radius:14px;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0e1411;--surface:#161e1a;--ink:#e8efe9;--muted:#93a198;--line:#26322c;
+    --brand:#0b2b20;--accent:#4fd1a0;--accent-soft:#173a2c;--warn:#f5b25c;--warn-soft:#3a2b14;
+    --new:#ff8a5c;--shadow:none}
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font:15px/1.5 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+
+header{background:var(--brand);color:#eaf6f0;padding:22px 16px 18px;
+  padding-top:max(22px,env(safe-area-inset-top))}
+.wrap{max-width:980px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:10px}
+.brand h1{margin:0;font-size:22px;letter-spacing:-.02em;font-weight:750}
+.brand .dot{width:10px;height:10px;border-radius:50%;background:#7ee2b8;box-shadow:0 0 0 0 rgba(126,226,184,.7);animation:ping 2.4s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(126,226,184,.6)}80%,100%{box-shadow:0 0 0 12px rgba(126,226,184,0)}}
+.sub{margin:6px 0 0;color:#a9cdbd;font-size:13.5px}
+.stats{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+.stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.1);border-radius:10px;padding:6px 12px;font-size:13px}
+.stat b{font-size:17px;display:block;color:#fff;font-variant-numeric:tabular-nums}
+
+.bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:10px 16px}
+.search{display:flex;gap:8px}
+.search input{flex:1;min-width:0;padding:11px 14px;border:1px solid var(--line);border-radius:12px;
+  background:var(--surface);color:var(--ink);font-size:16px;outline:none}
+.search input:focus{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.tabs{display:flex;gap:6px;margin-top:10px;overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.chip{white-space:nowrap;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 12px;font-size:13.5px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip .n{opacity:.6;margin-left:4px;font-variant-numeric:tabular-nums}
+.filters-btn{border:1px solid var(--line);background:var(--surface);border-radius:12px;padding:0 14px;font-size:14px}
+.filters{display:none;margin-top:10px;gap:14px;flex-wrap:wrap}
+.filters.open{display:flex}
+.fgroup{display:flex;flex-direction:column;gap:6px}
+.fgroup label{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:600}
+.fgroup .row{display:flex;gap:6px;flex-wrap:wrap}
+select{padding:7px 10px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:14px}
+
+main{padding:14px 16px 60px}
+.list{display:grid;gap:12px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;box-shadow:var(--shadow);position:relative}
+.card.applied{opacity:.62}
+.top{display:flex;gap:12px;align-items:flex-start}
+.logo{flex:none;width:40px;height:40px;border-radius:10px;background:var(--accent-soft);color:var(--accent);
+  display:grid;place-items:center;font-weight:750;font-size:16px}
+.ttl{flex:1;min-width:0}
+.ttl h2{margin:0;font-size:16px;line-height:1.3;font-weight:650;letter-spacing:-.01em}
+.ttl h2 a{text-decoration:none}
+.ttl h2 a:hover{text-decoration:underline}
+.meta{color:var(--muted);font-size:13.5px;margin-top:2px;display:flex;flex-wrap:wrap;gap:4px 10px}
+.badges{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.b{font-size:12px;padding:2px 8px;border-radius:6px;background:var(--bg);border:1px solid var(--line);color:var(--muted)}
+.b.fresher{background:var(--accent-soft);color:var(--accent);border-color:transparent;font-weight:600}
+.b.open{background:var(--warn-soft);color:var(--warn);border-color:transparent}
+.b.skill{border-style:dashed;color:var(--ink)}
+.b.new{background:var(--new);color:#fff;border-color:transparent;font-weight:700;letter-spacing:.03em}
+.snip{margin:10px 0 0;color:var(--muted);font-size:13.5px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;cursor:pointer}
+.snip.full{-webkit-line-clamp:unset}
+.actions{display:flex;gap:8px;margin-top:12px;align-items:center;flex-wrap:wrap}
+.apply{background:var(--accent);color:#fff;text-decoration:none;padding:8px 14px;border-radius:10px;font-weight:600;font-size:14px}
+@media (prefers-color-scheme:dark){.apply{color:#06140e}}
+.alt{font-size:13px;color:var(--muted)}
+.alt a{color:var(--accent)}
+.icon{border:1px solid var(--line);background:transparent;border-radius:10px;padding:7px 11px;font-size:13.5px}
+.icon[aria-pressed=true].save{background:#fff3c4;border-color:#e9c84a;color:#6b5100}
+.icon[aria-pressed=true].done{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+.spacer{flex:1}
+.empty{text-align:center;color:var(--muted);padding:60px 20px}
+.more{display:block;margin:18px auto 0;padding:10px 20px;border-radius:12px;border:1px solid var(--line);background:var(--surface)}
+footer{color:var(--muted);font-size:12.5px;text-align:center;padding:0 16px 40px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(80px);background:var(--ink);color:var(--bg);
+  padding:10px 16px;border-radius:12px;font-size:14px;transition:transform .25s;z-index:10}
+.toast.show{transform:translateX(-50%) translateY(0)}
+@media (min-width:720px){
+  header{padding:30px 24px 22px}.bar,main{padding-left:24px;padding-right:24px}
+  .brand h1{font-size:26px}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="brand"><span class="dot"></span><h1>Job Radar</h1></div>
+    <p class="sub" id="updated">Loading…</p>
+    <div class="stats" id="stats"></div>
+  </div>
+</header>
+
+<div class="bar">
+  <div class="wrap">
+    <div class="search">
+      <input id="q" type="search" placeholder="Search title, company, city, skill…" autocomplete="off">
+      <button class="filters-btn" id="ftoggle" aria-expanded="false">Filters</button>
+    </div>
+    <div class="filters" id="filters">
+      <div class="fgroup"><label>Level</label><div class="row" id="f-level"></div></div>
+      <div class="fgroup"><label>Posted</label>
+        <select id="f-age"><option value="0">Any time</option><option value="1">Last 24 h</option><option value="3">Last 3 days</option><option value="7">Last week</option><option value="14">Last 2 weeks</option></select>
+      </div>
+      <div class="fgroup"><label>Source</label><div class="row" id="f-source"></div></div>
+      <div class="fgroup"><label>Sort</label>
+        <select id="f-sort"><option value="date">Newest first</option><option value="match">Best skill match</option><option value="company">Company A–Z</option></select>
+      </div>
+    </div>
+    <div class="tabs" id="tabs"></div>
+  </div>
+</div>
+
+<main><div class="wrap">
+  <div class="list" id="list"></div>
+  <button class="more" id="more" hidden>Show more</button>
+</div></main>
+<footer>Scraped daily from LinkedIn, Indeed, Glassdoor, Naukri and company career sites. Saved/applied marks are stored on this device only.</footer>
+<div class="toast" id="toast"></div>
+
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const SRC = {linkedin:"LinkedIn",indeed:"Indeed",glassdoor:"Glassdoor",naukri:"Naukri",walmart:"Walmart"};
+const srcName = s => SRC[s] || s.replace(/^./, c => c.toUpperCase());
+
+const store = {
+  get(k, d){ try { return JSON.parse(localStorage.getItem("jr:"+k)) ?? d } catch { return d } },
+  set(k, v){ localStorage.setItem("jr:"+k, JSON.stringify(v)) }
+};
+let marks = store.get("marks", {});           // id -> "saved" | "applied" | "hidden"
+let visit = store.get("visit", {current:null, baseline:null}); // baseline = data version seen before the latest one
+const state = { tab:"all", q:"", level:new Set(["fresher","open"]), sources:new Set(), age:0, sort:"date", shown:40 };
+let JOBS = [], UPDATED = null;
+
+function daysAgo(d){ if(!d) return null; return Math.floor((Date.now() - new Date(d+"T00:00:00").getTime())/864e5) }
+function rel(d){ const n = daysAgo(d); if(n===null) return ""; return n<=0 ? "today" : n===1 ? "yesterday" : n+" days ago" }
+function isNew(j){ const b = visit.baseline; return b ? j.first_seen > b.slice(0,10) : j.first_seen === (UPDATED||"").slice(0,10) }
+
+function toast(msg){ const t=$("#toast"); t.textContent=msg; t.classList.add("show"); clearTimeout(t._h); t._h=setTimeout(()=>t.classList.remove("show"),1600) }
+
+function matches(j){
+  const m = marks[j.id];
+  if (state.tab==="new" && (!isNew(j) || m==="hidden")) return false;
+  if (state.tab==="all" && m==="hidden") return false;
+  if (state.tab==="saved" && m!=="saved") return false;
+  if (state.tab==="applied" && m!=="applied") return false;
+  if (state.tab==="hidden" && m!=="hidden") return false;
+  if (!state.level.has(j.level)) return false;
+  if (state.sources.size && !j.links.some(l => state.sources.has(l.source))) return false;
+  if (state.age && (daysAgo(j.posted || j.first_seen) ?? 99) > state.age) return false;
+  if (state.q){
+    const hay = [j.title,j.company,j.location,j.skills.join(" "),j.snippet].join(" ").toLowerCase();
+    if (!state.q.toLowerCase().split(/\s+/).every(w => hay.includes(w))) return false;
+  }
+  return true;
+}
+
+function card(j){
+  const m = marks[j.id];
+  const initials = (j.company||"?").replace(/[^A-Za-z0-9 ]/g,"").split(/\s+/).filter(Boolean).slice(0,2).map(w=>w[0]).join("").toUpperCase() || "?";
+  const others = j.links.slice(1).map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(srcName(l.source))}</a>`).join(" · ");
+  return `<article class="card ${m==="applied"?"applied":""}" data-id="${esc(j.id)}">
+    <div class="top">
+      <div class="logo" aria-hidden="true">${esc(initials)}</div>
+      <div class="ttl">
+        <h2><a href="${esc(j.links[0].url)}" target="_blank" rel="noopener">${esc(j.title)}</a></h2>
+        <div class="meta"><span>${esc(j.company)}</span><span>· ${esc(j.location)}</span>${j.posted?`<span>· ${rel(j.posted)}</span>`:""}</div>
+      </div>
+    </div>
+    <div class="badges">
+      ${isNew(j)?`<span class="b new">NEW</span>`:""}
+      ${j.level==="fresher"?`<span class="b fresher">Fresher-friendly</span>`:`<span class="b open">Experience not stated</span>`}
+      ${j.experience?`<span class="b">${esc(j.experience)}</span>`:""}
+      ${j.remote?`<span class="b">Remote</span>`:""}
+      ${j.salary?`<span class="b">${esc(j.salary)}</span>`:""}
+      ${j.skills.map(s=>`<span class="b skill">✓ ${esc(s)}</span>`).join("")}
+    </div>
+    ${j.snippet?`<p class="snip">${esc(j.snippet)}</p>`:""}
+    <div class="actions">
+      <a class="apply" href="${esc(j.links[0].url)}" target="_blank" rel="noopener">Open on ${esc(srcName(j.links[0].source))}</a>
+      ${others?`<span class="alt">also on ${others}</span>`:""}
+      <span class="spacer"></span>
+      <button class="icon save" data-mark="saved" aria-pressed="${m==="saved"}" title="Save">★ ${m==="saved"?"Saved":"Save"}</button>
+      <button class="icon done" data-mark="applied" aria-pressed="${m==="applied"}" title="Mark applied">✓ ${m==="applied"?"Applied":"Applied?"}</button>
+      <button class="icon" data-mark="hidden" title="${m==="hidden"?"Unhide":"Hide"}">${m==="hidden"?"Unhide":"✕"}</button>
+    </div>
+  </article>`;
+}
+
+function count(fn){ return JOBS.filter(fn).length }
+
+function renderTabs(){
+  const tabs = [
+    ["new","New", count(j=>isNew(j)&&marks[j.id]!=="hidden")],
+    ["all","All", count(j=>marks[j.id]!=="hidden")],
+    ["saved","Saved", count(j=>marks[j.id]==="saved")],
+    ["applied","Applied", count(j=>marks[j.id]==="applied")],
+    ["hidden","Hidden", count(j=>marks[j.id]==="hidden")],
+  ];
+  $("#tabs").innerHTML = tabs.map(([k,l,n]) => `<button class="chip" data-tab="${k}" aria-pressed="${state.tab===k}">${l}<span class="n">${n}</span></button>`).join("");
+}
+
+function render(){
+  renderTabs();
+  let list = JOBS.filter(matches);
+  if (state.sort==="match") list.sort((a,b)=>b.skills.length-a.skills.length || (b.level==="fresher")-(a.level==="fresher"));
+  if (state.sort==="company") list.sort((a,b)=>a.company.localeCompare(b.company));
+  $("#list").innerHTML = list.length ? list.slice(0,state.shown).map(card).join("")
+    : `<div class="empty">${state.tab==="new"?"Nothing new since your last visit. Check back tomorrow.":"No jobs match these filters."}</div>`;
+  const more = $("#more"); more.hidden = list.length <= state.shown;
+  more.textContent = `Show more (${list.length - state.shown} left)`;
+}
+
+function renderStats(){
+  const fresh = count(j=>j.level==="fresher"), nw = count(isNew), today = count(j=>daysAgo(j.posted)<=1);
+  $("#stats").innerHTML = [[JOBS.length,"jobs tracked"],[fresh,"fresher-friendly"],[nw,"new for you"],[today,"posted ≤ 24 h"]]
+    .map(([n,l])=>`<div class="stat"><b>${n}</b>${l}</div>`).join("");
+  const u = new Date(UPDATED);
+  $("#updated").textContent = `Updated ${u.toLocaleString(undefined,{weekday:"short",day:"numeric",month:"short",hour:"numeric",minute:"2-digit"})} · refreshes every morning`;
+}
+
+function renderFilters(){
+  const lv = [["fresher","Fresher-friendly"],["open","Experience not stated"]];
+  $("#f-level").innerHTML = lv.map(([k,l])=>`<button class="chip" data-level="${k}" aria-pressed="${state.level.has(k)}">${l}</button>`).join("");
+  const srcs = [...new Set(JOBS.flatMap(j=>j.links.map(l=>l.source)))].sort();
+  $("#f-source").innerHTML = srcs.map(s=>`<button class="chip" data-source="${esc(s)}" aria-pressed="${state.sources.has(s)}">${esc(srcName(s))}</button>`).join("");
+}
+
+document.addEventListener("click", e => {
+  const t = e.target.closest("button, .snip"); if (!t) return;
+  if (t.classList.contains("snip")) return t.classList.toggle("full");
+  if (t.dataset.tab){ state.tab=t.dataset.tab; state.shown=40; render(); }
+  else if (t.dataset.level){ const k=t.dataset.level; state.level.has(k)?state.level.delete(k):state.level.add(k); if(!state.level.size) state.level.add(k); renderFilters(); render(); }
+  else if (t.dataset.source){ const k=t.dataset.source; state.sources.has(k)?state.sources.delete(k):state.sources.add(k); renderFilters(); render(); }
+  else if (t.dataset.mark){
+    const id = t.closest(".card").dataset.id, k = t.dataset.mark;
+    if (marks[id]===k) delete marks[id]; else marks[id]=k;
+    store.set("marks", marks);
+    toast({saved:"Saved ★",applied:"Marked as applied ✓",hidden:"Hidden"}[marks[id]] || "Removed mark");
+    render();
+  }
+  else if (t.id==="ftoggle"){ const f=$("#filters"); f.classList.toggle("open"); t.setAttribute("aria-expanded", f.classList.contains("open")); }
+  else if (t.id==="more"){ state.shown+=40; render(); }
+});
+let deb; $("#q").addEventListener("input", e => { clearTimeout(deb); deb=setTimeout(()=>{ state.q=e.target.value.trim(); state.shown=40; render(); },120) });
+$("#f-age").addEventListener("change", e => { state.age=+e.target.value; render() });
+$("#f-sort").addEventListener("change", e => { state.sort=e.target.value; render() });
+
+fetch("jobs.json?ts="+Date.now()).then(r=>r.json()).then(d=>{
+  JOBS = d.jobs; UPDATED = d.updated;
+  // "New" = first seen after the data version you saw before this one; stays until the next daily update.
+  if (visit.current !== UPDATED){ visit = {baseline: visit.current, current: UPDATED}; store.set("visit", visit); }
+  if (count(isNew) > 0) state.tab = "new";
+  renderStats(); renderFilters(); render();
+}).catch(()=>{ $("#list").innerHTML = `<div class="empty">Couldn't load jobs.json. If this is the first deploy, the first scrape may still be running.</div>` });
+</script>
+</body>
+</html>
