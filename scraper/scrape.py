@@ -195,7 +195,7 @@ def http(method, url, **kw):
     for attempt in range(5):
         r = HTTP.request(method, url, timeout=30, **kw)
         if r.status_code in (429, 500, 502, 503) and attempt < 4:
-            time.sleep(5 * (attempt + 1))
+            time.sleep(15 * (attempt + 1))
             continue
         r.raise_for_status()
         return r.json()
@@ -225,7 +225,7 @@ def run_workday():
                 # Fetch the full posting only for possibly-junior roles.
                 desc = None
                 try:
-                    time.sleep(1)
+                    time.sleep(2)
                     d = http("GET", api + p["externalPath"])
                     desc = re.sub(r"<[^>]+>", " ", d["jobPostingInfo"].get("jobDescription", ""))
                 except Exception:
