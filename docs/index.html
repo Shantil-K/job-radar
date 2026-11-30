@@ -94,8 +94,12 @@ footer{color:var(--muted);font-size:12.5px;text-align:center;padding:0 16px 40px
 .notice .links a.primary{background:var(--accent);color:#fff;border-color:var(--accent);font-weight:600}
 @media (prefers-color-scheme:dark){.notice .links a.primary{color:#06140e}}
 .notice .links a small{color:var(--muted);margin-left:4px}
+.b.pay{background:#fff3c4;color:#6b5100;border-color:transparent;font-weight:700}
+@media (prefers-color-scheme:dark){.b.pay{background:#3a3110;color:#ffd866}}
 .b.rel{background:#e7ecff;color:#3346a8;border-color:transparent;font-weight:600}
-@media (prefers-color-scheme:dark){.b.rel{background:#1e2650;color:#a9b6ff}}
+@media (prefers-color-scheme:dark){.b.pay{background:#fff3c4;color:#6b5100;border-color:transparent;font-weight:700}
+@media (prefers-color-scheme:dark){.b.pay{background:#3a3110;color:#ffd866}}
+.b.rel{background:#1e2650;color:#a9b6ff}}
 .hint{font-size:13px;color:var(--muted);margin:0 0 12px}
 .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(80px);background:var(--ink);color:var(--bg);
   padding:10px 16px;border-radius:12px;font-size:14px;transition:transform .25s;z-index:10}
@@ -126,9 +130,10 @@ footer{color:var(--muted);font-size:12.5px;text-align:center;padding:0 16px 40px
       <div class="fgroup"><label>Posted</label>
         <select id="f-age"><option value="0">Any time</option><option value="1">Last 24 h</option><option value="3">Last 3 days</option><option value="7">Last week</option><option value="14">Last 2 weeks</option></select>
       </div>
+      <div class="fgroup"><label>Pay</label><div class="row" id="f-pay"></div></div>
       <div class="fgroup"><label>Source</label><div class="row" id="f-source"></div></div>
       <div class="fgroup"><label>Sort</label>
-        <select id="f-sort"><option value="date">Newest first</option><option value="match">Best skill match</option><option value="company">Company A–Z</option></select>
+        <select id="f-sort"><option value="date">Newest first</option><option value="pay">Highest salary</option><option value="match">Best skill match</option><option value="company">Company A–Z</option></select>
       </div>
     </div>
     <div class="tabs" id="tabs"></div>
@@ -139,7 +144,7 @@ footer{color:var(--muted);font-size:12.5px;text-align:center;padding:0 16px 40px
   <div class="list" id="list"></div>
   <button class="more" id="more" hidden>Show more</button>
 </div></main>
-<footer>Govt / PSU tab: AAI, ISRO, BEL, HAL, DRDO, BHEL, NTPC, ONGC and SEBI recruitment pages. Jobs scraped daily from LinkedIn, Indeed, Glassdoor, Naukri and the career sites of companies hiring in India (Workday, Greenhouse, Lever, Ashby; company list from <a href="https://github.com/feashliaa/job-board-aggregator">job-board-aggregator</a>). Saved/applied marks are stored on this device only.</footer>
+<footer>Govt / PSU tab: AAI, ISRO, BEL, HAL, DRDO, BHEL, NTPC, ONGC and SEBI recruitment pages. Jobs scraped daily from LinkedIn, Indeed, Glassdoor, Naukri and the career sites of companies hiring in India (Workday, Greenhouse, Lever, Ashby; company list from <a href="https://github.com/feashliaa/job-board-aggregator">job-board-aggregator</a>). Jobs asking for 1+ years of experience are removed; "Experience not mentioned" means the posting doesn't say. Salaries are read from the posting where stated. Saved/applied marks are stored on this device only.</footer>
 <div class="toast" id="toast"></div>
 
 <script>
@@ -154,7 +159,7 @@ const store = {
 };
 let marks = store.get("marks", {});           // id -> "saved" | "applied" | "hidden"
 let visit = store.get("visit", {current:null, baseline:null}); // baseline = data version seen before the latest one
-const state = { tab:"all", q:"", level:new Set(["fresher","open"]), sources:new Set(), age:0, sort:"date", shown:40 };
+const state = { tab:"all", q:"", level:new Set(["fresher","open"]), sources:new Set(), age:0, sort:"date", shown:40, payOnly:false };
 let JOBS = [], UPDATED = null, GOV = [], GOV_ORGS = {}, govRelevantOnly = true, govOrg = "";
 
 function daysAgo(d){ if(!d) return null; return Math.floor((Date.now() - new Date(d+"T00:00:00").getTime())/864e5) }
@@ -173,6 +178,7 @@ function matches(j){
   if (!state.level.has(j.level)) return false;
   if (state.sources.size && !j.links.some(l => state.sources.has(l.source))) return false;
   if (state.age && (daysAgo(j.posted || j.first_seen) ?? 99) > state.age) return false;
+  if (state.payOnly && !j.pay_max) return false;
   if (state.q){
     const hay = [j.title,j.company,j.location,j.skills.join(" "),j.snippet].join(" ").toLowerCase();
     if (!state.q.toLowerCase().split(/\s+/).every(w => hay.includes(w))) return false;
@@ -194,10 +200,10 @@ function card(j){
     </div>
     <div class="badges">
       ${isNew(j)?`<span class="b new">NEW</span>`:""}
-      ${j.level==="fresher"?`<span class="b fresher">Fresher-friendly</span>`:`<span class="b open">Experience not stated</span>`}
+      ${j.salary?`<span class="b pay">💰 ${esc(j.salary)}</span>`:""}
+      ${j.level==="fresher"?`<span class="b fresher">0 yrs OK${j.experience&&j.experience!=="Fresher"?` · ${esc(j.experience)}`:""}</span>`:`<span class="b open">Experience not mentioned</span>`}
       ${j.experience?`<span class="b">${esc(j.experience)}</span>`:""}
       ${j.remote?`<span class="b">Remote</span>`:""}
-      ${j.salary?`<span class="b">${esc(j.salary)}</span>`:""}
       ${j.skills.map(s=>`<span class="b skill">✓ ${esc(s)}</span>`).join("")}
     </div>
     ${j.snippet?`<p class="snip">${esc(j.snippet)}</p>`:""}
@@ -277,6 +283,7 @@ function render(){
   let list = JOBS.filter(matches);
   if (state.sort==="match") list.sort((a,b)=>b.skills.length-a.skills.length || (b.level==="fresher")-(a.level==="fresher"));
   if (state.sort==="company") list.sort((a,b)=>a.company.localeCompare(b.company));
+  if (state.sort==="pay") list.sort((a,b)=>(b.pay_max||0)-(a.pay_max||0) || (b.pay_min||0)-(a.pay_min||0));
   $("#list").innerHTML = list.length ? list.slice(0,state.shown).map(card).join("")
     : `<div class="empty">${state.tab==="new"?"Nothing new since your last visit. Check back tomorrow.":"No jobs match these filters."}</div>`;
   const more = $("#more"); more.hidden = list.length <= state.shown;
@@ -285,16 +292,17 @@ function render(){
 
 function renderStats(){
   const fresh = count(j=>j.level==="fresher"), nw = count(isNew), today = count(j=>daysAgo(j.posted)<=1);
-  $("#stats").innerHTML = [[JOBS.length,"jobs tracked"],[fresh,"fresher-friendly"],[nw,"new for you"],[today,"posted ≤ 24 h"]]
+  $("#stats").innerHTML = [[JOBS.length,"jobs (0 yrs OK)"],[fresh,"clearly fresher"],[count(j=>j.pay_max),"show salary"],[nw,"new for you"]]
     .map(([n,l])=>`<div class="stat"><b>${n}</b>${l}</div>`).join("");
   const u = new Date(UPDATED);
   $("#updated").textContent = `Updated ${u.toLocaleString(undefined,{weekday:"short",day:"numeric",month:"short",hour:"numeric",minute:"2-digit"})} · refreshes every morning`;
 }
 
 function renderFilters(){
-  const lv = [["fresher","Fresher-friendly"],["open","Experience not stated"]];
+  const lv = [["fresher","Says 0 yrs / fresher"],["open","Experience not mentioned"]];
   $("#f-level").innerHTML = lv.map(([k,l])=>`<button class="chip" data-level="${k}" aria-pressed="${state.level.has(k)}">${l}</button>`).join("");
   const srcs = [...new Set(JOBS.flatMap(j=>j.links.map(l=>l.source)))].sort();
+  $("#f-pay").innerHTML = `<button class="chip" id="pay-only" aria-pressed="${state.payOnly}">💰 Salary listed only<span class="n">${count(j=>j.pay_max)}</span></button>`;
   $("#f-source").innerHTML = srcs.map(s=>`<button class="chip" data-source="${esc(s)}" aria-pressed="${state.sources.has(s)}">${esc(srcName(s))}</button>`).join("");
 }
 
@@ -312,6 +320,7 @@ document.addEventListener("click", e => {
     render();
   }
   else if (t.id==="ftoggle"){ const f=$("#filters"); f.classList.toggle("open"); t.setAttribute("aria-expanded", f.classList.contains("open")); }
+  else if (t.id==="pay-only"){ state.payOnly=!state.payOnly; if(state.payOnly&&state.sort==="date"){ state.sort="pay"; $("#f-sort").value="pay"; } renderFilters(); render(); }
   else if (t.id==="gov-rel"){ govRelevantOnly=!govRelevantOnly; render(); }
   else if (t.dataset.org!==undefined){ govOrg=t.dataset.org; render(); }
   else if (t.id==="more"){ state.shown+=40; render(); }

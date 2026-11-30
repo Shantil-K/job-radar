@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "30 1 * * *"   # 07:00 IST every day
   workflow_dispatch:        # "Run workflow" button for a manual refresh
+    inputs:
+      rebuild:
+        description: "Re-check every job from scratch (after changing filters)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -29,6 +34,7 @@ jobs:
           # Cloudflare Worker (worker/) that fetches DRDO/BHEL/NTPC/ONGC from India
           FETCH_URL: ${{ secrets.FETCH_URL }}
           FETCH_TOKEN: ${{ secrets.FETCH_TOKEN }}
+          REBUILD: ${{ inputs.rebuild && '1' || '' }}
       - name: Commit results
         run: |
           # Put the generated files on top of the latest main (code may have been

@@ -6,6 +6,7 @@ date it was first seen. Senior roles are dropped; the rest are tagged
 """
 import json
 import math
+import os
 import re
 import sys
 import time
@@ -53,37 +54,146 @@ def is_tech(title):
     return bool(TECH_RE.search(title or "")) and not NOISE_RE.search(title or "")
 
 
-YEARS_RE = re.compile(r"(\d{1,2})\s*(?:\+|-\s*\d{1,2}|to\s*\d{1,2})?\s*(?:years?|yrs?)", re.I)
+# ---------------------------------------------------------------- experience
+# The user has 0 years of experience: keep a job only if it accepts 0 years
+# ("fresher", "0-2 years", "0+ years"...). Anything whose minimum is 1+ years is dropped.
+
+WORDNUM = {"zero": 0, "one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6,
+           "seven": 7, "eight": 8, "nine": 9, "ten": 10, "twelve": 12, "fifteen": 15}
+NUM = r"(\d{1,2}|" + "|".join(WORDNUM) + r")"
+# "2+ years of experience", "0-2 yrs exp", "1 to 3 years' relevant experience", "minimum of 2 years experience"
+YEARS_BEFORE_RE = re.compile(NUM + r"\s*(?:\+|plus)?\s*(?:(?:-|–|to)\s*" + NUM + r"\s*\+?)?\s*(?:years?|yrs?)\b"
+                             r"(?:['’]s?)?(?:\s+(?:of|in|working|relevant|hands[- ]on|professional|industry|"
+                             r"total|overall|prior|proven|practical|work|related|the|software|development|"
+                             r"experience\s+in)){0,4}\s+(?:experience|exp\b)", re.I)
+# "Experience: 0-2 years", "experience of 2+ years", "Exp - 1 to 3 Yrs", "experience required: 3 years"
+YEARS_AFTER_RE = re.compile(r"\b(?:experience|exp)\b\.?\s*(?:required|level|range)?\s*(?:of|:|-|–|\(|is|at least|min(?:imum)?\.?)?\s*"
+                            r"(?:of\s+)?(?:at least\s+|min(?:imum)?\s+(?:of\s+)?)?" + NUM +
+                            r"\s*\+?\s*(?:(?:-|–|to)\s*" + NUM + r"\s*\+?)?\s*(?:years?|yrs?)\b", re.I)
 
 
-def years_list(text):
-    """All 'N years' figures in text that look like experience requirements."""
+def _n(v):
+    return None if v is None else (int(v) if v.isdigit() else WORDNUM[v.lower()])
+
+
+def experience_req(desc, exp_range=None):
+    """(min_years, max_years) the job asks for, or None if it doesn't say.
+
+    Naukri-style ranges ("0-2 Yrs") are trusted as-is. In descriptions only
+    figures tied to the word "experience" count, and anything over 15 years is
+    ignored (that's usually the company bragging, not a requirement).
+    """
+    if exp_range:
+        m = re.search(r"(\d{1,2})\s*(?:-|–|to)?\s*(\d{1,2})?", exp_range)
+        if m:
+            lo = int(m.group(1))
+            return lo, int(m.group(2)) if m.group(2) else lo
+    if not desc:
+        return None
+    # "Option 2: 3 years' experience" (Workday) is an alternative to a degree, not a requirement.
+    text = re.sub(r"option\s*2\s*:[^.\n]*", " ", desc, flags=re.I)
+    found = []
+    for rx in (YEARS_BEFORE_RE, YEARS_AFTER_RE):
+        for m in rx.finditer(text):
+            lo, hi = _n(m.group(1)), _n(m.group(2))
+            if lo is not None and lo <= 15:
+                found.append((lo, hi if hi is not None and hi >= lo else lo))
+    if not found:
+        return None
+    return min(f[0] for f in found), max(f[1] for f in found)
+
+
+FRESHER_DESC_RE = re.compile(
+    r"\bfreshers?\b|entry[- ]level|no (prior |work )?experience (is )?(required|needed)|new grad|recent graduates?|"
+    r"campus (hiring|recruit)|20(25|26|27) (batch|pass[- ]?outs?|graduates)|batch (of )?20(25|26|27)", re.I)
+JUNIOR_LEVELS = {"entry level", "internship"}
+SENIOR_LEVELS = {"mid-senior level", "director", "executive"}
+
+
+def classify(title, desc, exp_range, job_level=None):
+    """Return (level, experience_text). level is 'fresher', 'open' or None (= drop)."""
+    if SENIOR_RE.search(title or ""):
+        return None, None
+    lvl = (job_level or "").lower()
+    if lvl in SENIOR_LEVELS:
+        return None, None
+    req = experience_req(desc, exp_range)
+    if req and req[0] >= 1:
+        return None, None  # asks for 1+ years
+    if req:  # minimum is 0
+        return "fresher", exp_range or ("Fresher" if req[1] == 0 else f"0–{req[1]} yrs")
+    if FRESHER_RE.search(title or "") or lvl in JUNIOR_LEVELS or FRESHER_DESC_RE.search((desc or "")[:4000]):
+        return "fresher", "Fresher" if lvl != "internship" else "Internship"
+    return "open", None
+
+
+# ---------------------------------------------------------------- salary
+FX = {"INR": 1, "USD": 85, "EUR": 92, "GBP": 108}  # rough, only used for sorting
+PER_YEAR = {"yearly": 1, "monthly": 12, "weekly": 52, "daily": 260, "hourly": 2080}
+AMT = r"(\d+(?:\.\d+)?)"
+LPA_RE = re.compile(r"(?:₹|rs\.?|inr)?\s*" + AMT + r"\s*(?:-|–|to)\s*(?:₹|rs\.?|inr)?\s*" + AMT +
+                    r"\s*(?:lpa\b|l\.p\.a|lakhs?\b|lacs?\b|lakh per annum)", re.I)
+LPA1_RE = re.compile(r"(?:ctc|salary|stipend|package|pay)[^.\n]{0,25}?(?:₹|rs\.?|inr)?\s*" + AMT +
+                     r"\s*(?:lpa\b|l\.p\.a|lakhs?\b|lacs?\b)", re.I)
+MONTH_RE = re.compile(r"(?:₹|rs\.?|inr)\s*([\d,]{4,8})(?:\s*/-)?(?:\s*(?:-|–|to)\s*(?:₹|rs\.?|inr)?\s*([\d,]{4,8}))?"
+                      r"(?:\s*/-)?\s*(?:per month|/\s*month|p\.?\s?m\b|pm\b|monthly|a month)", re.I)
+YEAR_RE = re.compile(r"(?:₹|rs\.?|inr)\s*([\d,]{6,10})(?:\s*/-)?(?:\s*(?:-|–|to)\s*(?:₹|rs\.?|inr)?\s*([\d,]{6,10}))?"
+                     r"(?:\s*/-)?\s*(?:per annum|p\.?\s?a\b|pa\b|/\s*year|per year|annually|ctc)", re.I)
+
+
+def _num(x):
+    return float(x.replace(",", "")) if x else None
+
+
+def pay_from_text(text):
+    """Annual INR (lo, hi) from phrases like '₹4-6 LPA', 'Rs 25,000 per month', 'CTC 3.5 LPA'."""
     if not text:
         return None
-    vals = []
-    for m in YEARS_RE.finditer(text):
-        ctx = text[max(0, m.start() - 60): m.end() + 60].lower()
-        if "experience" in ctx or "exp" in ctx:
-            vals.append(int(m.group(1)))
-    return vals
+    m = LPA_RE.search(text)
+    if m:
+        lo, hi = _num(m.group(1)), _num(m.group(2))
+        return lo * 1e5, hi * 1e5
+    m = LPA1_RE.search(text)
+    if m:
+        v = _num(m.group(1)) * 1e5
+        return v, v
+    m = MONTH_RE.search(text)
+    if m:
+        lo = _num(m.group(1)); hi = _num(m.group(2)) or lo
+        return lo * 12, hi * 12
+    m = YEAR_RE.search(text)
+    if m:
+        lo = _num(m.group(1)); hi = _num(m.group(2)) or lo
+        return lo, hi
+    return None
 
 
-def classify(title, desc, exp_range):
-    """Return 'fresher', 'open' or 'senior'."""
-    # Ignore "Option 2: N years' experience" lines: an alternative to a degree, not a requirement.
-    desc_req = re.sub(r"option\s*2\s*:[^.\n]*", " ", desc or "", flags=re.I)
-    yrs = years_list(exp_range or "") or years_list(desc_req)
-    if SENIOR_RE.search(title or ""):
-        return "senior"
-    if yrs and min(yrs) >= 3:
-        return "senior"
-    if yrs and max(yrs) >= 2:
-        return "open"  # mixed or 2+ years asked: show, but don't promise it's fresher-friendly
-    if FRESHER_RE.search(title or "") or yrs:
-        return "fresher"
-    if FRESHER_RE.search((desc or "")[:3000]):
-        return "fresher"
-    return "open"
+def pay_from_fields(lo, hi, currency, interval):
+    """Annual INR (lo, hi) from JobSpy's structured salary fields."""
+    try:
+        lo, hi = float(lo) if lo else None, float(hi) if hi else None
+    except ValueError:
+        return None
+    if not (lo or hi):
+        return None
+    mult = PER_YEAR.get((interval or "yearly").lower(), 1) * FX.get((currency or "INR").upper(), 0)
+    if not mult:
+        return None
+    lo, hi = (lo or hi) * mult, (hi or lo) * mult
+    return lo, hi
+
+
+def pay_text(pay):
+    lo, hi = pay
+    if hi < 2.4e5 and lo >= 1e4:  # small amounts read better per month (stipends)
+        f = lambda v: f"₹{v / 12 / 1000:.0f}k"
+        return f"{f(lo)}–{f(hi)}/month" if round(lo) != round(hi) else f"{f(lo)}/month"
+    f = lambda v: f"{v / 1e5:.1f}".rstrip("0").rstrip(".")
+    return f"₹{f(lo)}–{f(hi)} LPA" if round(lo) != round(hi) else f"₹{f(lo)} LPA"
+
+
+def sane(pay):
+    return pay if pay and 3e4 <= pay[1] <= 2e7 and pay[0] <= pay[1] else None
 
 
 def skills_in(text):
@@ -109,12 +219,13 @@ def snippet(desc):
 
 
 def make_job(source, title, company, location, url, posted, desc, exp_range=None,
-             salary=None, remote=False, require_tech=True):
+             pay=None, remote=False, require_tech=True, job_level=None):
     if require_tech and not is_tech(title):
         return None
-    level = classify(title, desc, exp_range)
-    if level == "senior":
+    level, exp_text = classify(title, desc, exp_range, job_level)
+    if level is None:
         return None
+    pay = sane(pay) or sane(pay_from_text(f"{title}. {desc or ''}"))
     return {
         "title": title,
         "company": company or "Unknown",
@@ -124,8 +235,10 @@ def make_job(source, title, company, location, url, posted, desc, exp_range=None
         "posted": posted,
         "level": level,
         "skills": skills_in(f"{title} {desc or ''}"),
-        "experience": exp_range,
-        "salary": salary,
+        "experience": exp_text,
+        "salary": pay_text(pay) if pay else None,
+        "pay_min": round(pay[0]) if pay else None,
+        "pay_max": round(pay[1]) if pay else None,
         "remote": bool(remote),
         "snippet": snippet(desc),
     }
@@ -143,6 +256,7 @@ def run_jobspy():
                     country_indeed=config.COUNTRY_INDEED,
                     results_wanted=config.RESULTS_PER_SEARCH,
                     hours_old=config.HOURS_OLD,
+                    linkedin_fetch_description=True,  # needed to read experience + seniority level
                     verbose=0,
                 )
             except Exception as e:  # one blocked site must not kill the run
@@ -150,10 +264,8 @@ def run_jobspy():
                 continue
             n = 0
             for r in df.to_dict("records"):
-                salary = None
-                lo, hi, cur = clean(r.get("min_amount")), clean(r.get("max_amount")), clean(r.get("currency"))
-                if lo or hi:
-                    salary = f"{cur or ''} {lo or ''}{'–' + hi if hi else ''} {clean(r.get('interval')) or ''}".strip()
+                pay = pay_from_fields(clean(r.get("min_amount")), clean(r.get("max_amount")),
+                                      clean(r.get("currency")), clean(r.get("interval")))
                 posted = clean(r.get("date_posted"))
                 j = make_job(
                     source=site,
@@ -164,8 +276,9 @@ def run_jobspy():
                     posted=posted[:10] if posted else None,
                     desc=clean(r.get("description")),
                     exp_range=clean(r.get("experience_range")),
-                    salary=salary,
+                    pay=pay,
                     remote=r.get("is_remote") is True,
+                    job_level=clean(r.get("job_level")),
                 )
                 if j and j["title"] and j["url"]:
                     jobs.append(j)
@@ -176,7 +289,7 @@ def run_jobspy():
 
 
 COMPANIES = Path(__file__).resolve().parent / "india_companies.json"
-MAX_WORKDAY_DETAILS = 60  # full-description fetches per Workday site per run
+MAX_WORKDAY_DETAILS = 400  # full-description fetches per Workday site per run (needed to read experience)
 
 
 def wants_detail(title):
@@ -246,7 +359,8 @@ def key(j):
 def main():
     govt.main()  # AAI / ISRO / BEL / HAL notices -> docs/govt.json (Govt / PSU tab in the UI)
     old = {}
-    if OUT.exists():
+    # REBUILD=1 starts from scratch, e.g. after changing the filtering rules.
+    if OUT.exists() and os.environ.get("REBUILD") != "1":
         for j in json.loads(OUT.read_text()).get("jobs", []):
             if is_tech(j["title"]) and not SENIOR_RE.search(j["title"]):
                 for l in j.get("links", []):  # older runs labelled Walmart links "walmart"
@@ -275,7 +389,7 @@ def main():
             new_level = j["level"] if j["snippet"] else prev["level"]
             prev["level"] = "fresher" if "fresher" in (new_level, prev.get("_run_level")) else new_level
             prev["_run_level"] = prev["level"]
-            for f in ("snippet", "salary", "experience", "posted"):
+            for f in ("snippet", "salary", "pay_min", "pay_max", "experience", "posted"):
                 prev[f] = prev.get(f) or j[f]
         else:
             j["id"] = k
