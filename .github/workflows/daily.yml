@@ -25,6 +25,10 @@ jobs:
           cache-dependency-path: scraper/requirements.txt
       - run: pip install -r scraper/requirements.txt
       - run: python scraper/scrape.py
+        env:
+          # Cloudflare Worker (worker/) that fetches DRDO/BHEL/NTPC/ONGC from India
+          FETCH_URL: ${{ secrets.FETCH_URL }}
+          FETCH_TOKEN: ${{ secrets.FETCH_TOKEN }}
       - name: Commit results
         run: |
           # Put the generated files on top of the latest main (code may have been

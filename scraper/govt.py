@@ -7,6 +7,7 @@ to SOURCES.
 """
 import html
 import json
+import os
 import re
 import sys
 import time
@@ -65,8 +66,36 @@ def dmy(s):
     return None
 
 
+# These sites refuse connections from GitHub's US servers. When the Cloudflare
+# Worker in worker/ is configured (FETCH_URL + FETCH_TOKEN env vars, set as
+# GitHub secrets), their pages are fetched through it from a Cloudflare data
+# centre near Mumbai.
+PROXY_HOSTS = {"www.drdo.gov.in", "drdo.gov.in", "careers.bhel.in", "careers.ntpc.co.in",
+               "ongcindia.com", "www.ongcindia.com"}
+FETCH_URL, FETCH_TOKEN = os.environ.get("FETCH_URL"), os.environ.get("FETCH_TOKEN")
+
+
+def via_worker(url, params=None):
+    from urllib.parse import urlencode, urlparse
+    if params:
+        url += ("&" if "?" in url else "?") + urlencode(params)
+    if not (FETCH_URL and FETCH_TOKEN and urlparse(url).hostname in PROXY_HOSTS):
+        return None
+    r = requests.get(f"{FETCH_URL.rstrip('/')}/fetch", params={"url": url},
+                     headers={"x-token": FETCH_TOKEN}, timeout=120)
+    r.raise_for_status()
+    return r
+
+
 def get(url, method="GET", plain=False, **kw):
     """plain=True uses python-requests (HAL's firewall rejects the browser-impersonating client)."""
+    if method == "GET" and FETCH_URL:
+        try:
+            r = via_worker(url, kw.get("params"))
+            if r is not None:
+                return r
+        except Exception as e:
+            print(f"  (worker fetch failed for {url}: {str(e)[:100]}; trying direct)", file=sys.stderr)
     for attempt in range(3):
         try:
             if plain:
