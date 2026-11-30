@@ -94,11 +94,39 @@ footer{color:var(--muted);font-size:12.5px;text-align:center;padding:0 16px 40px
 .notice .links a.primary{background:var(--accent);color:#fff;border-color:var(--accent);font-weight:600}
 @media (prefers-color-scheme:dark){.notice .links a.primary{color:#06140e}}
 .notice .links a small{color:var(--muted);margin-left:4px}
+.fgroup.loc{flex-basis:100%}
+.fgroup.loc input{flex:1;min-width:200px;padding:7px 10px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:15px}
+#loc-pill{margin-top:8px}
+#loc-pill:empty{display:none}
+.pill{display:inline-flex;align-items:center;gap:6px;background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:5px 6px 5px 12px;font-size:13.5px;font-weight:600}
+.pill button{border:0;background:transparent;color:inherit;font-size:15px;padding:0 6px}
+.b.dist{background:var(--accent-soft);color:var(--accent);border-color:transparent;font-weight:600}
 .b.pay{background:#fff3c4;color:#6b5100;border-color:transparent;font-weight:700}
-@media (prefers-color-scheme:dark){.b.pay{background:#3a3110;color:#ffd866}}
+@media (prefers-color-scheme:dark){.fgroup.loc{flex-basis:100%}
+.fgroup.loc input{flex:1;min-width:200px;padding:7px 10px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:15px}
+#loc-pill{margin-top:8px}
+#loc-pill:empty{display:none}
+.pill{display:inline-flex;align-items:center;gap:6px;background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:5px 6px 5px 12px;font-size:13.5px;font-weight:600}
+.pill button{border:0;background:transparent;color:inherit;font-size:15px;padding:0 6px}
+.b.dist{background:var(--accent-soft);color:var(--accent);border-color:transparent;font-weight:600}
+.b.pay{background:#3a3110;color:#ffd866}}
 .b.rel{background:#e7ecff;color:#3346a8;border-color:transparent;font-weight:600}
-@media (prefers-color-scheme:dark){.b.pay{background:#fff3c4;color:#6b5100;border-color:transparent;font-weight:700}
-@media (prefers-color-scheme:dark){.b.pay{background:#3a3110;color:#ffd866}}
+@media (prefers-color-scheme:dark){.fgroup.loc{flex-basis:100%}
+.fgroup.loc input{flex:1;min-width:200px;padding:7px 10px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:15px}
+#loc-pill{margin-top:8px}
+#loc-pill:empty{display:none}
+.pill{display:inline-flex;align-items:center;gap:6px;background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:5px 6px 5px 12px;font-size:13.5px;font-weight:600}
+.pill button{border:0;background:transparent;color:inherit;font-size:15px;padding:0 6px}
+.b.dist{background:var(--accent-soft);color:var(--accent);border-color:transparent;font-weight:600}
+.b.pay{background:#fff3c4;color:#6b5100;border-color:transparent;font-weight:700}
+@media (prefers-color-scheme:dark){.fgroup.loc{flex-basis:100%}
+.fgroup.loc input{flex:1;min-width:200px;padding:7px 10px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:15px}
+#loc-pill{margin-top:8px}
+#loc-pill:empty{display:none}
+.pill{display:inline-flex;align-items:center;gap:6px;background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:5px 6px 5px 12px;font-size:13.5px;font-weight:600}
+.pill button{border:0;background:transparent;color:inherit;font-size:15px;padding:0 6px}
+.b.dist{background:var(--accent-soft);color:var(--accent);border-color:transparent;font-weight:600}
+.b.pay{background:#3a3110;color:#ffd866}}
 .b.rel{background:#1e2650;color:#a9b6ff}}
 .hint{font-size:13px;color:var(--muted);margin:0 0 12px}
 .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(80px);background:var(--ink);color:var(--bg);
@@ -130,12 +158,25 @@ footer{color:var(--muted);font-size:12.5px;text-align:center;padding:0 16px 40px
       <div class="fgroup"><label>Posted</label>
         <select id="f-age"><option value="0">Any time</option><option value="1">Last 24 h</option><option value="3">Last 3 days</option><option value="7">Last week</option><option value="14">Last 2 weeks</option></select>
       </div>
+      <div class="fgroup loc"><label>Location</label>
+        <div class="row">
+          <input id="loc-in" list="loc-list" placeholder="Your city, area or PIN (e.g. Badlapur)" autocomplete="off">
+          <button class="chip" id="geo-btn">📍 Use my location</button>
+        </div>
+        <div class="row">
+          <select id="radius"><option value="0">Any distance</option><option value="10">Within 10 km</option><option value="25">Within 25 km</option><option value="50">Within 50 km</option><option value="100">Within 100 km</option><option value="250">Within 250 km</option></select>
+          <button class="chip" id="remote-btn">🏠 Include remote</button>
+        </div>
+        <div class="row" id="f-cities"></div>
+        <datalist id="loc-list"></datalist>
+      </div>
       <div class="fgroup"><label>Pay</label><div class="row" id="f-pay"></div></div>
       <div class="fgroup"><label>Source</label><div class="row" id="f-source"></div></div>
       <div class="fgroup"><label>Sort</label>
-        <select id="f-sort"><option value="date">Newest first</option><option value="pay">Highest salary</option><option value="match">Best skill match</option><option value="company">Company A–Z</option></select>
+        <select id="f-sort"><option value="date">Newest first</option><option value="pay">Highest salary</option><option value="near">Nearest first</option><option value="match">Best skill match</option><option value="company">Company A–Z</option></select>
       </div>
     </div>
+    <div id="loc-pill"></div>
     <div class="tabs" id="tabs"></div>
   </div>
 </div>
@@ -160,6 +201,39 @@ const store = {
 let marks = store.get("marks", {});           // id -> "saved" | "applied" | "hidden"
 let visit = store.get("visit", {current:null, baseline:null}); // baseline = data version seen before the latest one
 const state = { tab:"all", q:"", level:new Set(["fresher","open"]), sources:new Set(), age:0, sort:"date", shown:40, payOnly:false };
+let CITIES = {}, ALIAS = {};
+let geo = store.get("geo", {origin:null, radius:0, remote:true});   // origin: {name, ll:[lat,lon]}
+function km(a, b){ const R=6371, r=x=>x*Math.PI/180, dLa=r(b[0]-a[0]), dLo=r(b[1]-a[1]);
+  const h=Math.sin(dLa/2)**2+Math.cos(r(a[0]))*Math.cos(r(b[0]))*Math.sin(dLo/2)**2; return 2*R*Math.asin(Math.sqrt(h)); }
+const isRemote = j => j.remote || /remote|work from home|\bwfh\b/i.test(j.location||"");
+let ALIAS_RX = [];
+function matchCities(text){ // same rules as scraper/geo.py, for data scraped before city tags existed
+  let t=(text||"").toLowerCase(); const hits=[];
+  for (const [rx,name] of ALIAS_RX){ const m=rx.exec(t); if(m){ hits.push([m.index,name]); t=t.slice(0,m.index)+" ".repeat(m[0].length)+t.slice(m.index+m[0].length); } }
+  return [...new Set(hits.sort((a,b)=>a[0]-b[0]).map(h=>h[1]))];
+}
+function dist(j){ if(!geo.origin) return null; const d=(j.cities||[]).map(c=>CITIES[c]&&km(geo.origin.ll, CITIES[c].ll)).filter(x=>x!=null); return d.length?Math.min(...d):null; }
+function setOrigin(o, radius){ geo.origin=o; if(radius!=null) geo.radius=radius; store.set("geo", geo);
+  if(o && state.sort!=="near"){ state.sort="near"; $("#f-sort").value="near"; }
+  if(!o && state.sort==="near"){ state.sort="date"; $("#f-sort").value="date"; }
+  syncGeoUI(); render(); }
+function syncGeoUI(){
+  $("#radius").value = String(geo.radius||0);
+  $("#remote-btn").setAttribute("aria-pressed", geo.remote);
+  if (geo.origin && document.activeElement!==$("#loc-in")) $("#loc-in").value = geo.origin.name;
+  $("#loc-pill").innerHTML = geo.origin ? `<span class="pill">📍 Near ${esc(geo.origin.name)}${geo.radius?` · ${geo.radius} km`:""}<button id="loc-clear" aria-label="Clear location">✕</button></span>` : "";
+}
+async function lookupPlace(q){
+  q=q.trim(); if(!q) return setOrigin(null);
+  const hit = ALIAS[q.toLowerCase()];
+  if (hit) return setOrigin({name:hit, ll:CITIES[hit].ll}, geo.radius||50);
+  try{ // anything else (towns, PIN codes): ask OpenStreetMap from the browser
+    const r = await fetch("https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=in&q="+encodeURIComponent(q));
+    const a = await r.json();
+    if (a.length) return setOrigin({name:q.replace(/^./,c=>c.toUpperCase()), ll:[+a[0].lat, +a[0].lon]}, geo.radius||50);
+  }catch(e){}
+  toast("Couldn't find that place. Try the nearest city.");
+}
 let JOBS = [], UPDATED = null, GOV = [], GOV_ORGS = {}, govRelevantOnly = true, govOrg = "";
 
 function daysAgo(d){ if(!d) return null; return Math.floor((Date.now() - new Date(d+"T00:00:00").getTime())/864e5) }
@@ -179,6 +253,7 @@ function matches(j){
   if (state.sources.size && !j.links.some(l => state.sources.has(l.source))) return false;
   if (state.age && (daysAgo(j.posted || j.first_seen) ?? 99) > state.age) return false;
   if (state.payOnly && !j.pay_max) return false;
+  if (geo.origin && geo.radius){ const d=dist(j); if (!(d!=null && d<=geo.radius) && !(geo.remote && isRemote(j))) return false; }
   if (state.q){
     const hay = [j.title,j.company,j.location,j.skills.join(" "),j.snippet].join(" ").toLowerCase();
     if (!state.q.toLowerCase().split(/\s+/).every(w => hay.includes(w))) return false;
@@ -200,10 +275,10 @@ function card(j){
     </div>
     <div class="badges">
       ${isNew(j)?`<span class="b new">NEW</span>`:""}
+      ${(()=>{const d=dist(j); return d!=null?`<span class="b dist">📍 ${d<1?"<1":Math.round(d)} km</span>`:isRemote(j)?`<span class="b dist">🏠 Remote</span>`:""})()}
       ${j.salary?`<span class="b pay">💰 ${esc(j.salary)}</span>`:""}
       ${j.level==="fresher"?`<span class="b fresher">0 yrs OK${j.experience&&j.experience!=="Fresher"?` · ${esc(j.experience)}`:""}</span>`:`<span class="b open">Experience not mentioned</span>`}
       ${j.experience?`<span class="b">${esc(j.experience)}</span>`:""}
-      ${j.remote?`<span class="b">Remote</span>`:""}
       ${j.skills.map(s=>`<span class="b skill">✓ ${esc(s)}</span>`).join("")}
     </div>
     ${j.snippet?`<p class="snip">${esc(j.snippet)}</p>`:""}
@@ -283,6 +358,7 @@ function render(){
   let list = JOBS.filter(matches);
   if (state.sort==="match") list.sort((a,b)=>b.skills.length-a.skills.length || (b.level==="fresher")-(a.level==="fresher"));
   if (state.sort==="company") list.sort((a,b)=>a.company.localeCompare(b.company));
+  if (state.sort==="near") list.sort((a,b)=>(dist(a)??(isRemote(a)?5e4:9e4))-(dist(b)??(isRemote(b)?5e4:9e4)));
   if (state.sort==="pay") list.sort((a,b)=>(b.pay_max||0)-(a.pay_max||0) || (b.pay_min||0)-(a.pay_min||0));
   $("#list").innerHTML = list.length ? list.slice(0,state.shown).map(card).join("")
     : `<div class="empty">${state.tab==="new"?"Nothing new since your last visit. Check back tomorrow.":"No jobs match these filters."}</div>`;
@@ -302,6 +378,8 @@ function renderFilters(){
   const lv = [["fresher","Says 0 yrs / fresher"],["open","Experience not mentioned"]];
   $("#f-level").innerHTML = lv.map(([k,l])=>`<button class="chip" data-level="${k}" aria-pressed="${state.level.has(k)}">${l}</button>`).join("");
   const srcs = [...new Set(JOBS.flatMap(j=>j.links.map(l=>l.source)))].sort();
+  const top = Object.entries(JOBS.reduce((m,j)=>{(j.cities||[]).forEach(c=>m[c]=(m[c]||0)+1); return m;},{})).sort((a,b)=>b[1]-a[1]).slice(0,10);
+  $("#f-cities").innerHTML = top.map(([c,n])=>`<button class="chip" data-city="${esc(c)}" aria-pressed="${geo.origin&&geo.origin.name===c}">${esc(c)}<span class="n">${n}</span></button>`).join("");
   $("#f-pay").innerHTML = `<button class="chip" id="pay-only" aria-pressed="${state.payOnly}">💰 Salary listed only<span class="n">${count(j=>j.pay_max)}</span></button>`;
   $("#f-source").innerHTML = srcs.map(s=>`<button class="chip" data-source="${esc(s)}" aria-pressed="${state.sources.has(s)}">${esc(srcName(s))}</button>`).join("");
 }
@@ -320,6 +398,15 @@ document.addEventListener("click", e => {
     render();
   }
   else if (t.id==="ftoggle"){ const f=$("#filters"); f.classList.toggle("open"); t.setAttribute("aria-expanded", f.classList.contains("open")); }
+  else if (t.dataset.city){ const c=t.dataset.city; if(geo.origin&&geo.origin.name===c) setOrigin(null); else setOrigin({name:c, ll:CITIES[c].ll}, 30); renderFilters(); }
+  else if (t.id==="loc-clear"){ $("#loc-in").value=""; setOrigin(null); renderFilters(); }
+  else if (t.id==="remote-btn"){ geo.remote=!geo.remote; store.set("geo",geo); syncGeoUI(); render(); }
+  else if (t.id==="geo-btn"){
+    if(!navigator.geolocation) return toast("Location isn't available in this browser");
+    toast("Finding your location…");
+    navigator.geolocation.getCurrentPosition(p=>{ setOrigin({name:"your location", ll:[p.coords.latitude,p.coords.longitude]}, geo.radius||50); renderFilters(); },
+      ()=>toast("Location permission denied. Type your city instead."), {enableHighAccuracy:false, timeout:15000, maximumAge:6e5});
+  }
   else if (t.id==="pay-only"){ state.payOnly=!state.payOnly; if(state.payOnly&&state.sort==="date"){ state.sort="pay"; $("#f-sort").value="pay"; } renderFilters(); render(); }
   else if (t.id==="gov-rel"){ govRelevantOnly=!govRelevantOnly; render(); }
   else if (t.dataset.org!==undefined){ govOrg=t.dataset.org; render(); }
@@ -328,13 +415,22 @@ document.addEventListener("click", e => {
 let deb; $("#q").addEventListener("input", e => { clearTimeout(deb); deb=setTimeout(()=>{ state.q=e.target.value.trim(); state.shown=40; render(); },120) });
 $("#f-age").addEventListener("change", e => { state.age=+e.target.value; render() });
 $("#f-sort").addEventListener("change", e => { state.sort=e.target.value; render() });
+$("#loc-in").addEventListener("change", e => { lookupPlace(e.target.value).then(renderFilters); });
+$("#loc-in").addEventListener("keydown", e => { if(e.key==="Enter") e.target.blur(); });
+$("#radius").addEventListener("change", e => { geo.radius=+e.target.value; store.set("geo",geo); syncGeoUI(); render(); });
 
-fetch("jobs.json?ts="+Date.now()).then(r=>r.json()).then(d=>{
+fetch("cities.json").then(r=>r.json()).then(c=>{
+  CITIES=c; for (const [name,v] of Object.entries(c)) for (const a of v.aka) ALIAS[a]=name;
+  ALIAS_RX = Object.keys(ALIAS).sort((a,b)=>b.length-a.length).map(a=>[new RegExp("(?<![a-z])"+a.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+"(?![a-z])"), ALIAS[a]]);
+  $("#loc-list").innerHTML = Object.keys(c).sort().map(n=>`<option value="${esc(n)}">`).join("");
+}).catch(()=>{}).then(()=>fetch("jobs.json?ts="+Date.now())).then(r=>r.json()).then(d=>{
   JOBS = d.jobs; UPDATED = d.updated;
+  for (const j of JOBS) if (!j.cities) j.cities = matchCities(j.location);
   // "New" = first seen after the data version you saw before this one; stays until the next daily update.
   if (visit.current !== UPDATED){ visit = {baseline: visit.current, current: UPDATED}; store.set("visit", visit); }
   if (count(isNew) > 0) state.tab = "new";
-  renderStats(); renderFilters(); render();
+  if (geo.origin && state.sort==="date"){ state.sort="near"; $("#f-sort").value="near"; }
+  renderStats(); renderFilters(); syncGeoUI(); render();
   fetch("govt.json?ts="+Date.now()).then(r=>r.ok?r.json():null).then(g=>{ if(g){ GOV=g.notices||[]; GOV_ORGS=g.orgs||{}; render(); } }).catch(()=>{});
 }).catch(()=>{ $("#list").innerHTML = `<div class="empty">Couldn't load jobs.json. If this is the first deploy, the first scrape may still be running.</div>` });
 </script>

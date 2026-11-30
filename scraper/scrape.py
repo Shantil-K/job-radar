@@ -20,6 +20,7 @@ from jobspy import scrape_jobs
 import govt
 import ats
 import config
+import geo
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "docs" / "jobs.json"
@@ -402,6 +403,7 @@ def main():
     jobs = [j for j in merged.values() if j["first_seen"] >= cutoff]
     for j in jobs:
         j.pop("_run_level", None)
+        j["cities"] = geo.cities_in(j["location"])  # for the location filter / distance in the UI
     jobs.sort(key=lambda j: (j.get("posted") or j["first_seen"], j["first_seen"]), reverse=True)
 
     OUT.parent.mkdir(parents=True, exist_ok=True)

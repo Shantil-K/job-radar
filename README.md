@@ -9,6 +9,7 @@ A daily-updated board of fresher / entry-level tech jobs in India.
 - **Filtering**: non-tech and senior roles are dropped, and so is any job whose minimum experience is 1+ year (from Naukri's range, LinkedIn's seniority level, or "N years of experience" in the description). The rest are tagged *0 yrs OK* (explicitly accepts freshers / 0 years) or *Experience not mentioned*.
 - **Salary**: read from structured fields (Naukri/Indeed) or phrases like "₹4–6 LPA", "Rs 25,000 per month" in the posting, normalised to annual INR so the UI can sort by pay.
 - **Automation**: GitHub Actions runs discovery weekly (Sunday 01:30 IST, `.github/workflows/discover.yml`) and the scrape daily (07:00 IST, `.github/workflows/daily.yml`), committing the results.
+- **Location**: `scraper/geo.py` tags each job with cities from `docs/cities.json` (~115 Indian cities/areas with coordinates and spellings). The UI can filter by city, by distance from a typed place or PIN code (looked up on OpenStreetMap from the browser), or from the device's location; nothing about your location leaves your browser except that lookup.
 - **UI**: `docs/index.html` is served by GitHub Pages. It has search, filters, "New since yesterday", and Save / Applied / Hide marks (stored in your browser).
 
 ## Change what it searches
