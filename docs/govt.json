@@ -1,28 +1,28 @@
 {
-"updated": "2026-12-10T15:40+00:00",
+"updated": "2026-12-11T16:50+00:00",
 "orgs": {
 "AAI": {
 "ok": true,
 "count": 57,
-"checked": "2026-12-10"
+"checked": "2026-12-11"
 },
 "ISRO": {
 "ok": true,
 "count": 17,
-"checked": "2026-12-10"
+"checked": "2026-12-11"
 },
 "BEL": {
 "ok": true,
 "count": 8,
-"checked": "2026-12-10"
+"checked": "2026-12-11"
 },
 "HAL": {
 "ok": true,
-"count": 8,
-"checked": "2026-12-10"
+"count": 7,
+"checked": "2026-12-11"
 },
 "DRDO": {
-"ok": true,
+"ok": false,
 "count": 12,
 "checked": "2026-12-10"
 },
@@ -32,22 +32,68 @@
 "checked": "2026-11-29"
 },
 "NTPC": {
-"ok": true,
+"ok": false,
 "count": 41,
 "checked": "2026-12-10"
 },
 "ONGC": {
 "ok": true,
 "count": 52,
-"checked": "2026-12-10"
+"checked": "2026-12-11"
 },
 "SEBI": {
 "ok": true,
 "count": 10,
-"checked": "2026-12-10"
+"checked": "2026-12-11"
 }
 },
 "notices": [
+{
+"org": "AAI",
+"title": "ENGAGEMENT OF MEDICAL CONSULTANT (NON-SPECIALIST DOCTOR) ON CONTRACT BASIS AT AIRPORTS AUTHORITY OF INDIA, REGIONAL HEAD QUARTERS, SOUTHERN REGION, CHENNAI",
+"url": "https://www.aai.aero/en/recruitment/release/748316",
+"unit": "Human Resource",
+"posted": "2026-09-28",
+"deadline": null,
+"updated": "2026-12-11",
+"posts": "1",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/748316",
+"updated": "2026-09-28"
+},
+{
+"label": "Press note",
+"url": "https://www.aai.aero/en/recruitment/press-note/748316",
+"updated": "2026-12-11"
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-12-11\", null, null, 2]",
+"changed": "2026-12-11"
+},
+{
+"org": "BEL",
+"title": "WALK-IN WRITTEN TEST FOR ENGAGEMENT OF GRADUATE, OPTIONAL TRADE APPRENTICES FOR BEL-KOTDWAR UNIT",
+"url": "https://bel-india.in/wp-content/uploads/2026/12/APPPRENTICESHIP-TRAINING-MBA-BBA-B-TECH.pdf",
+"unit": "KOTDWAR",
+"posted": null,
+"deadline": "2026-12-18",
+"updated": null,
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://bel-india.in/wp-content/uploads/2026/12/APPPRENTICESHIP-TRAINING-MBA-BBA-B-TECH.pdf"
+}
+],
+"relevant": true,
+"first_seen": "2026-12-11",
+"sig": "[null, \"2026-12-18\", null, 1]",
+"changed": "2026-12-11"
+},
 {
 "org": "HAL",
 "title": "Apprenticeship Training at HAL Koraput Division under provisions of Apprentices Act 1961 for the Year 2026-27. The aspiring candidates shall register in NAPS portal",
@@ -314,38 +360,6 @@
 "relevant": false,
 "first_seen": "2026-12-09",
 "sig": "[null, \"2026-12-29\", null, 4]",
-"changed": "2026-12-09"
-},
-{
-"org": "BEL",
-"title": "Recruitment for temporary posts of Senior Field Operation Engineer, Field Operation Engineer and Project Engineer-I for HLS and SCB SBU for its NexGen UP 112 Project in Uttar Pradesh.",
-"url": "https://bel-india.in/wp-content/uploads/2026/12/WEB_Advt_UP112_23Posts-Extended-compressed.pdf",
-"unit": "Uttar Pradesh",
-"posted": null,
-"deadline": "2026-12-19",
-"updated": null,
-"posts": null,
-"links": [
-{
-"label": "Advertisement",
-"url": "https://bel-india.in/wp-content/uploads/2026/12/WEB_Advt_UP112_23Posts-Extended-compressed.pdf"
-},
-{
-"label": "Apply",
-"url": "https://jobapply.in/BEL2026BNGHLSSCB"
-},
-{
-"label": "Pay fee",
-"url": "https://sbcollect.sbi.bank.in/sbicollect/icollecthome.htm?corpID=14842"
-},
-{
-"label": "Payment help",
-"url": "https://bel-india.in/wp-content/uploads/2026/11/Instructions-for-making-payment-through-SBI-Collect-.doc"
-}
-],
-"relevant": true,
-"first_seen": "2026-11-29",
-"sig": "[null, \"2026-12-19\", null, 4]",
 "changed": "2026-12-09"
 },
 {
@@ -924,30 +938,6 @@
 "changed": "2026-11-29"
 },
 {
-"org": "HAL",
-"title": "ENGAGEMENT OF CONSULTANT / EXPERIMENTAL TEST PILOT ROTARY WING FLIGHT TEST ENGINEER ROTARY WING AT HAL FLIGHT OPERATIONS ROTARY WING BENGALURU ON CONTRACT BASIS",
-"url": "https://hal-india.co.in/backend/wp-content/uploads/career/Notification-for-Consultant-RW-Pilots-FTEs-25.11.26.pdf",
-"unit": "HAL Corporate Office",
-"posted": "2026-11-25",
-"deadline": "2026-12-10",
-"updated": "2026-11-25",
-"posts": null,
-"links": [
-{
-"label": "Advertisement",
-"url": "https://hal-india.co.in/backend/wp-content/uploads/career/Notification-for-Consultant-RW-Pilots-FTEs-25.11.26.pdf"
-},
-{
-"label": "HAL careers",
-"url": "https://hal-india.co.in/career"
-}
-],
-"relevant": false,
-"first_seen": "2026-11-29",
-"sig": "[\"2026-11-25\", \"2026-12-10\", null, 2]",
-"changed": "2026-11-29"
-},
-{
 "org": "AAI",
 "title": "DIRECT RECRUITMENT OF JUNIOR EXECUTIVES THROUGH GATE 2023/GATE 2024/GATE 2025 UNDER ADVERTISEMENT NO. 09/2025/CHQ",
 "url": "https://www.aai.aero/en/recruitment/release/618077",
@@ -1457,32 +1447,6 @@
 "relevant": false,
 "first_seen": "2026-11-29",
 "sig": "[\"2026-10-30\", \"2026-11-16\", null, 1]",
-"changed": "2026-11-29"
-},
-{
-"org": "AAI",
-"title": "ENGAGEMENT OF MEDICAL CONSULTANT (NON-SPECIALIST DOCTOR) ON CONTRACT BASIS AT AIRPORTS AUTHORITY OF INDIA, REGIONAL HEAD QUARTERS, SOUTHERN REGION, CHENNAI",
-"url": "https://www.aai.aero/en/recruitment/release/748316",
-"unit": "Human Resource",
-"posted": "2026-09-28",
-"deadline": null,
-"updated": "2026-10-29",
-"posts": "1",
-"links": [
-{
-"label": "Advertisement",
-"url": "https://www.aai.aero/en/recruitment/release/748316",
-"updated": "2026-09-28"
-},
-{
-"label": "Press note",
-"url": "https://www.aai.aero/en/recruitment/press-note/748316",
-"updated": "2026-10-29"
-}
-],
-"relevant": false,
-"first_seen": "2026-11-29",
-"sig": "[\"2026-10-29\", null, null, 2]",
 "changed": "2026-11-29"
 },
 {
@@ -2877,6 +2841,32 @@
 },
 {
 "org": "AAI",
+"title": "AAI ADVERTISEMENT NO. 01/2026/CHQ/CN ENGAGEMENT OF CONSULTANTS FOR CORPORATE COMMUNICATIONS (CC) DIRECTORATE IN AIRPORTS AUTHORITY OF INDIA (AAI) ON CONTRACT BASIS",
+"url": "https://www.aai.aero/en/recruitment/release/721998",
+"unit": "Human Resource",
+"posted": "2026-07-24",
+"deadline": null,
+"updated": "2026-07-24",
+"posts": "3",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/721998",
+"updated": "2026-07-24"
+},
+{
+"label": "Register",
+"url": "https://cdn.digialm.com/EForms/configuredHtml/1258/101548/Index.html",
+"updated": null
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-07-24\", null, null, 2]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
 "title": "AAI ADVERTISEMENT NO. 10/2026/CHQ/CN ENGAGEMENT OF CONSULTANTS (CLINICAL PSYCHOLOGISTS) IN AIRPORTS AUTHORITY OF INDIA (AAI) ON CONTRACT BASIS",
 "url": "https://www.aai.aero/en/recruitment/release/722001",
 "unit": "Human Resource",
@@ -2914,32 +2904,6 @@
 {
 "label": "Advertisement",
 "url": "https://www.aai.aero/en/recruitment/release/722003",
-"updated": "2026-07-24"
-},
-{
-"label": "Register",
-"url": "https://cdn.digialm.com/EForms/configuredHtml/1258/101548/Index.html",
-"updated": null
-}
-],
-"relevant": false,
-"first_seen": "2026-11-29",
-"sig": "[\"2026-07-24\", null, null, 2]",
-"changed": "2026-11-29"
-},
-{
-"org": "AAI",
-"title": "AAI ADVERTISEMENT NO. 01/2026/CHQ/CN ENGAGEMENT OF CONSULTANTS FOR CORPORATE COMMUNICATIONS (CC) DIRECTORATE IN AIRPORTS AUTHORITY OF INDIA (AAI) ON CONTRACT BASIS",
-"url": "https://www.aai.aero/en/recruitment/release/721998",
-"unit": "Human Resource",
-"posted": "2026-07-24",
-"deadline": null,
-"updated": "2026-07-24",
-"posts": "3",
-"links": [
-{
-"label": "Advertisement",
-"url": "https://www.aai.aero/en/recruitment/release/721998",
 "updated": "2026-07-24"
 },
 {
@@ -3153,32 +3117,6 @@
 },
 {
 "org": "AAI",
-"title": "ADVERTISEMENT NO. 06/2026/CHQ/CN ENGAGEMENT OF SENIOR CONSULTANT IN PENSION CELL, HRM DIRECTORATE, CHQ IN AIRPORTS AUTHORITY OF INDIA (AAI) ON CONTRACT BASIS",
-"url": "https://www.aai.aero/en/recruitment/release/711268",
-"unit": "Human Resource",
-"posted": "2026-06-12",
-"deadline": null,
-"updated": "2026-06-12",
-"posts": "1",
-"links": [
-{
-"label": "Advertisement",
-"url": "https://www.aai.aero/en/recruitment/release/711268",
-"updated": "2026-06-12"
-},
-{
-"label": "Register",
-"url": "https://cdn.digialm.com/EForms/configuredHtml/1258/100651/Index.html",
-"updated": null
-}
-],
-"relevant": false,
-"first_seen": "2026-11-29",
-"sig": "[\"2026-06-12\", null, null, 2]",
-"changed": "2026-11-29"
-},
-{
-"org": "AAI",
 "title": "ADVERTISEMENT NO. 07/2026/CHQ/CN ENGAGEMENT OF JUNIOR CONSULTANTS IN AIRPORTS AUTHORITY OF INDIA (AAI), STRATEGIC INITIATIVES UNIT (SIU) DIRECTORATE, CHQ (DELHI) ON CONTRACT BASIS",
 "url": "https://www.aai.aero/en/recruitment/release/711269",
 "unit": "Human Resource",
@@ -3268,6 +3206,32 @@
 {
 "label": "Advertisement",
 "url": "https://www.aai.aero/en/recruitment/release/711267",
+"updated": "2026-06-12"
+},
+{
+"label": "Register",
+"url": "https://cdn.digialm.com/EForms/configuredHtml/1258/100651/Index.html",
+"updated": null
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-06-12\", null, null, 2]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "ADVERTISEMENT NO. 06/2026/CHQ/CN ENGAGEMENT OF SENIOR CONSULTANT IN PENSION CELL, HRM DIRECTORATE, CHQ IN AIRPORTS AUTHORITY OF INDIA (AAI) ON CONTRACT BASIS",
+"url": "https://www.aai.aero/en/recruitment/release/711268",
+"unit": "Human Resource",
+"posted": "2026-06-12",
+"deadline": null,
+"updated": "2026-06-12",
+"posts": "1",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/711268",
 "updated": "2026-06-12"
 },
 {
@@ -3833,32 +3797,6 @@
 },
 {
 "org": "AAI",
-"title": "ADVERTISEMENT NO. 14/2025/CHQ ENGAGEMENT OF CONSULTANTS IN CSR DIRECTORATE FOR AIRPORTS AUTHORITY OF INDIA (AAI) ON CONTRACT BASIS",
-"url": "https://www.aai.aero/en/recruitment/release/670043",
-"unit": "Human Resource",
-"posted": "2026-01-29",
-"deadline": null,
-"updated": "2026-01-29",
-"posts": "3",
-"links": [
-{
-"label": "Advertisement",
-"url": "https://www.aai.aero/en/recruitment/release/670043",
-"updated": "2026-01-29"
-},
-{
-"label": "Register",
-"url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96928/Index.html",
-"updated": null
-}
-],
-"relevant": false,
-"first_seen": "2026-11-29",
-"sig": "[\"2026-01-29\", null, null, 2]",
-"changed": "2026-11-29"
-},
-{
-"org": "AAI",
 "title": "ADVERTISEMENT NO. 10/2025/CHQ ENGAGEMENT OF ASSOCIATE CONSULTANTS FOR AIRPORTS AUTHORITY OF INDIA (AAI) ON CONTRACT BASIS",
 "url": "https://www.aai.aero/en/recruitment/release/670040",
 "unit": "Human Resource",
@@ -3896,6 +3834,32 @@
 {
 "label": "Advertisement",
 "url": "https://www.aai.aero/en/recruitment/release/670042",
+"updated": "2026-01-29"
+},
+{
+"label": "Register",
+"url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96928/Index.html",
+"updated": null
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-01-29\", null, null, 2]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "ADVERTISEMENT NO. 14/2025/CHQ ENGAGEMENT OF CONSULTANTS IN CSR DIRECTORATE FOR AIRPORTS AUTHORITY OF INDIA (AAI) ON CONTRACT BASIS",
+"url": "https://www.aai.aero/en/recruitment/release/670043",
+"unit": "Human Resource",
+"posted": "2026-01-29",
+"deadline": null,
+"updated": "2026-01-29",
+"posts": "3",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/670043",
 "updated": "2026-01-29"
 },
 {
