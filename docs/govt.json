@@ -1,30 +1,30 @@
 {
-"updated": "2026-12-11T16:50+00:00",
+"updated": "2026-12-12T15:50+00:00",
 "orgs": {
 "AAI": {
 "ok": true,
 "count": 57,
-"checked": "2026-12-11"
+"checked": "2026-12-12"
 },
 "ISRO": {
 "ok": true,
 "count": 17,
-"checked": "2026-12-11"
+"checked": "2026-12-12"
 },
 "BEL": {
 "ok": true,
 "count": 8,
-"checked": "2026-12-11"
+"checked": "2026-12-12"
 },
 "HAL": {
 "ok": true,
 "count": 7,
-"checked": "2026-12-11"
+"checked": "2026-12-12"
 },
 "DRDO": {
-"ok": false,
+"ok": true,
 "count": 12,
-"checked": "2026-12-10"
+"checked": "2026-12-12"
 },
 "BHEL": {
 "ok": false,
@@ -39,15 +39,99 @@
 "ONGC": {
 "ok": true,
 "count": 52,
-"checked": "2026-12-11"
+"checked": "2026-12-12"
 },
 "SEBI": {
 "ok": true,
 "count": 10,
-"checked": "2026-12-11"
+"checked": "2026-12-12"
 }
 },
 "notices": [
+{
+"org": "DRDO",
+"title": "DFTM, DRDO invites application for engagement of Retired Government officials as Consultant on contract basis",
+"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/dftm-drdo-invites-application-engagement-retired-government-officials",
+"unit": "DFTM, DRDO",
+"posted": "2026-12-11",
+"deadline": "2027-01-01",
+"updated": "2026-12-11",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/dftm-drdo-invites-application-engagement-retired-government-officials"
+}
+],
+"relevant": false,
+"advt": "DFTM/01/12045/Consultant/Level-10/2026",
+"first_seen": "2026-12-12",
+"sig": "[\"2026-12-11\", \"2027-01-01\", null, 1]",
+"changed": "2026-12-12"
+},
+{
+"org": "DRDO",
+"title": "DHR&V, DRDO invites application for engagement of Retired Government officials as Consultant on contract basis",
+"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/dhrv-drdo-invites-application-engagement-retired-government-officials",
+"unit": "DHR&V, DRDO",
+"posted": "2026-12-11",
+"deadline": "2027-01-01",
+"updated": "2026-12-11",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/dhrv-drdo-invites-application-engagement-retired-government-officials"
+}
+],
+"relevant": false,
+"advt": "DHRV/01/60051/Consultant/Level-12/2026",
+"first_seen": "2026-12-12",
+"sig": "[\"2026-12-11\", \"2027-01-01\", null, 1]",
+"changed": "2026-12-12"
+},
+{
+"org": "DRDO",
+"title": "DIS, DRDO invites application for engagement of Retired Government officials as Consultant on contract basis",
+"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/dis-drdo-invites-application-engagement-retired-government-officials-consultant",
+"unit": "DIS, DRDO",
+"posted": "2026-12-11",
+"deadline": "2027-01-01",
+"updated": "2026-12-11",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/dis-drdo-invites-application-engagement-retired-government-officials-consultant"
+}
+],
+"relevant": false,
+"advt": "DIS/27014/Admin/Consultants /Level-7/8/2026",
+"first_seen": "2026-12-12",
+"sig": "[\"2026-12-11\", \"2027-01-01\", null, 1]",
+"changed": "2026-12-12"
+},
+{
+"org": "DRDO",
+"title": "DTDF, DRDO invites application for engagement of Retired Government officials as Consultant on contract basis",
+"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/dtdf-drdo-invites-application-engagement-retired-government-officials",
+"unit": "DTDF, DRDO",
+"posted": "2026-12-11",
+"deadline": "2027-01-01",
+"updated": "2026-12-11",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/dtdf-drdo-invites-application-engagement-retired-government-officials"
+}
+],
+"relevant": false,
+"advt": "DTDF/02/13118/Consultant/Level-10/11/12/2026",
+"first_seen": "2026-12-12",
+"sig": "[\"2026-12-11\", \"2027-01-01\", null, 1]",
+"changed": "2026-12-12"
+},
 {
 "org": "AAI",
 "title": "ENGAGEMENT OF MEDICAL CONSULTANT (NON-SPECIALIST DOCTOR) ON CONTRACT BASIS AT AIRPORTS AUTHORITY OF INDIA, REGIONAL HEAD QUARTERS, SOUTHERN REGION, CHENNAI",
@@ -137,27 +221,6 @@
 "advt": "CHESS/75/75500/APPR/Advt-4/2026",
 "first_seen": "2026-12-10",
 "sig": "[\"2026-12-10\", \"2026-12-31\", null, 1]",
-"changed": "2026-12-10"
-},
-{
-"org": "DRDO",
-"title": "CABS, Bengaluru invites applications for walk-in-Interview for the Award of Junior Research Fellow (JRF)",
-"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/cabs-bengaluru-invites-applications-walk-interview-award-junior-research-fellow",
-"unit": "CABS, Bengaluru",
-"posted": "2026-11-27",
-"deadline": "2027-01-29",
-"updated": "2026-11-27",
-"posts": null,
-"links": [
-{
-"label": "Details",
-"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/cabs-bengaluru-invites-applications-walk-interview-award-junior-research-fellow"
-}
-],
-"relevant": true,
-"advt": "CABS/JRF/2027/01",
-"first_seen": "2026-12-10",
-"sig": "[\"2026-11-27\", \"2027-01-29\", null, 1]",
 "changed": "2026-12-10"
 },
 {
@@ -678,27 +741,6 @@
 },
 {
 "org": "DRDO",
-"title": "DRDE, Gwailor invites eligible candidates for walk-in-interview for the Selection of JRF with CSIR/UGC/DBT/ICMR Fellowship Holder",
-"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/drde-gwailor-invites-eligible-candidates-walk-interview-selection-jrf",
-"unit": "DRDE, Gwailor",
-"posted": "2026-12-01",
-"deadline": "2027-01-06",
-"updated": "2026-12-01",
-"posts": null,
-"links": [
-{
-"label": "Details",
-"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/drde-gwailor-invites-eligible-candidates-walk-interview-selection-jrf"
-}
-],
-"relevant": true,
-"advt": "DRDE/HRD-15 (B)/JRF/2026-27/02",
-"first_seen": "2026-12-01",
-"sig": "[\"2026-12-01\", \"2027-01-06\", null, 1]",
-"changed": "2026-12-01"
-},
-{
-"org": "DRDO",
 "title": "List of selected candidates for Paid internship at CASDIC, Bengaluru",
 "url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/list-selected-candidates-paid-internship-casdic-bengaluru-0",
 "unit": null,
@@ -720,44 +762,23 @@
 },
 {
 "org": "DRDO",
-"title": "INMAS, Delhi invites application for Paid Internship for pursuing Engg/Science UG/PG Students",
-"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/inmas-delhi-invites-application-paid-internship-pursuing-enggscience-ugpg",
-"unit": "INMAS, Delhi",
-"posted": "2026-11-30",
-"deadline": "2026-12-30",
-"updated": "2026-11-30",
+"title": "DRDE, Gwailor invites eligible candidates for walk-in-interview for the Selection of JRF with CSIR/UGC/DBT/ICMR Fellowship Holder",
+"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/drde-gwailor-invites-eligible-candidates-walk-interview-selection-jrf",
+"unit": "DRDE, Gwailor",
+"posted": "2026-12-01",
+"deadline": "2027-01-06",
+"updated": "2026-12-01",
 "posts": null,
 "links": [
 {
 "label": "Details",
-"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/inmas-delhi-invites-application-paid-internship-pursuing-enggscience-ugpg"
+"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/drde-gwailor-invites-eligible-candidates-walk-interview-selection-jrf"
 }
 ],
-"relevant": false,
-"advt": "INMAS/I.R.A.C./PAIDINTERNSHIP/2026/03",
+"relevant": true,
+"advt": "DRDE/HRD-15 (B)/JRF/2026-27/02",
 "first_seen": "2026-12-01",
-"sig": "[\"2026-11-30\", \"2026-12-30\", null, 1]",
-"changed": "2026-12-01"
-},
-{
-"org": "DRDO",
-"title": "IRDE, Dehradun invites application for Paid Internship for pursuing Engg/Science UG/PG Students",
-"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/irde-dehradun-invites-application-paid-internship-pursuing-enggscience-ugpg",
-"unit": "IRDE, Dehradun",
-"posted": "2026-11-30",
-"deadline": "2026-12-11",
-"updated": "2026-11-30",
-"posts": null,
-"links": [
-{
-"label": "Details",
-"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/irde-dehradun-invites-application-paid-internship-pursuing-enggscience-ugpg"
-}
-],
-"relevant": false,
-"advt": "IRDE/HRD/PDINTERN/2026/01",
-"first_seen": "2026-11-30",
-"sig": "[\"2026-11-30\", \"2026-12-11\", null, 1]",
+"sig": "[\"2026-12-01\", \"2027-01-06\", null, 1]",
 "changed": "2026-12-01"
 },
 {
@@ -894,27 +915,6 @@
 "relevant": false,
 "first_seen": "2026-11-29",
 "sig": "[\"2026-11-28\", null, null, 1]",
-"changed": "2026-11-29"
-},
-{
-"org": "DRDO",
-"title": "DEAL, Dehradun invites applications for the Award of Junior Research Fellow (JRF)",
-"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/deal-dehradun-invites-applications-award-junior-research-fellow-jrf",
-"unit": "DEAL, Dehradun",
-"posted": "2026-11-27",
-"deadline": "2026-12-27",
-"updated": "2026-11-27",
-"posts": null,
-"links": [
-{
-"label": "Details",
-"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/deal-dehradun-invites-applications-award-junior-research-fellow-jrf"
-}
-],
-"relevant": true,
-"advt": "DEAL/HRD/JRF-2026",
-"first_seen": "2026-11-29",
-"sig": "[\"2026-11-27\", \"2026-12-27\", null, 1]",
 "changed": "2026-11-29"
 },
 {
@@ -3117,58 +3117,6 @@
 },
 {
 "org": "AAI",
-"title": "ADVERTISEMENT NO. 07/2026/CHQ/CN ENGAGEMENT OF JUNIOR CONSULTANTS IN AIRPORTS AUTHORITY OF INDIA (AAI), STRATEGIC INITIATIVES UNIT (SIU) DIRECTORATE, CHQ (DELHI) ON CONTRACT BASIS",
-"url": "https://www.aai.aero/en/recruitment/release/711269",
-"unit": "Human Resource",
-"posted": "2026-06-12",
-"deadline": null,
-"updated": "2026-06-12",
-"posts": "2",
-"links": [
-{
-"label": "Advertisement",
-"url": "https://www.aai.aero/en/recruitment/release/711269",
-"updated": "2026-06-12"
-},
-{
-"label": "Register",
-"url": "https://cdn.digialm.com/EForms/configuredHtml/1258/100651/Index.html",
-"updated": null
-}
-],
-"relevant": false,
-"first_seen": "2026-11-29",
-"sig": "[\"2026-06-12\", null, null, 2]",
-"changed": "2026-11-29"
-},
-{
-"org": "AAI",
-"title": "ADVERTISEMENT NO. 02/2026/CHQ/CN - ENGAGEMENT OF CONSULTANTS IN SECURITY DIRECTORATE, AIRPORTS AUTHORITY OF INDIA (AAI) ON CONTRACT BASIS",
-"url": "https://www.aai.aero/en/recruitment/release/711266",
-"unit": "Human Resource",
-"posted": "2026-06-12",
-"deadline": null,
-"updated": "2026-06-12",
-"posts": "2",
-"links": [
-{
-"label": "Advertisement",
-"url": "https://www.aai.aero/en/recruitment/release/711266",
-"updated": "2026-06-12"
-},
-{
-"label": "Register",
-"url": "https://cdn.digialm.com/EForms/configuredHtml/1258/100651/Index.html",
-"updated": null
-}
-],
-"relevant": false,
-"first_seen": "2026-11-29",
-"sig": "[\"2026-06-12\", null, null, 2]",
-"changed": "2026-11-29"
-},
-{
-"org": "AAI",
 "title": "ADVERTISEMENT NO. 08/2026/CHQ/CN ENGAGEMENT OF CONSULTANTS IN CSR DIRECTORATE, AIRPORTS AUTHORITY OF INDIA (AAI) ON CONTRACT BASIS",
 "url": "https://www.aai.aero/en/recruitment/release/711270",
 "unit": "Human Resource",
@@ -3232,6 +3180,58 @@
 {
 "label": "Advertisement",
 "url": "https://www.aai.aero/en/recruitment/release/711268",
+"updated": "2026-06-12"
+},
+{
+"label": "Register",
+"url": "https://cdn.digialm.com/EForms/configuredHtml/1258/100651/Index.html",
+"updated": null
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-06-12\", null, null, 2]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "ADVERTISEMENT NO. 07/2026/CHQ/CN ENGAGEMENT OF JUNIOR CONSULTANTS IN AIRPORTS AUTHORITY OF INDIA (AAI), STRATEGIC INITIATIVES UNIT (SIU) DIRECTORATE, CHQ (DELHI) ON CONTRACT BASIS",
+"url": "https://www.aai.aero/en/recruitment/release/711269",
+"unit": "Human Resource",
+"posted": "2026-06-12",
+"deadline": null,
+"updated": "2026-06-12",
+"posts": "2",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/711269",
+"updated": "2026-06-12"
+},
+{
+"label": "Register",
+"url": "https://cdn.digialm.com/EForms/configuredHtml/1258/100651/Index.html",
+"updated": null
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-06-12\", null, null, 2]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "ADVERTISEMENT NO. 02/2026/CHQ/CN - ENGAGEMENT OF CONSULTANTS IN SECURITY DIRECTORATE, AIRPORTS AUTHORITY OF INDIA (AAI) ON CONTRACT BASIS",
+"url": "https://www.aai.aero/en/recruitment/release/711266",
+"unit": "Human Resource",
+"posted": "2026-06-12",
+"deadline": null,
+"updated": "2026-06-12",
+"posts": "2",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/711266",
 "updated": "2026-06-12"
 },
 {
@@ -3797,32 +3797,6 @@
 },
 {
 "org": "AAI",
-"title": "ADVERTISEMENT NO. 10/2025/CHQ ENGAGEMENT OF ASSOCIATE CONSULTANTS FOR AIRPORTS AUTHORITY OF INDIA (AAI) ON CONTRACT BASIS",
-"url": "https://www.aai.aero/en/recruitment/release/670040",
-"unit": "Human Resource",
-"posted": "2026-01-29",
-"deadline": null,
-"updated": "2026-01-29",
-"posts": "30",
-"links": [
-{
-"label": "Advertisement",
-"url": "https://www.aai.aero/en/recruitment/release/670040",
-"updated": "2026-01-29"
-},
-{
-"label": "Register",
-"url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96928/Index.html",
-"updated": null
-}
-],
-"relevant": false,
-"first_seen": "2026-11-29",
-"sig": "[\"2026-01-29\", null, null, 2]",
-"changed": "2026-11-29"
-},
-{
-"org": "AAI",
 "title": "ADVERTISEMENT NO. 12/2025/CHQ ENGAGEMENT OF PRINCIPAL CONSULTANT AND SENIOR CONSULTANT IN CAP DIRECTORATE FOR AIRPORTS AUTHORITY OF INDIA (AAI) ON CONTRACT BASIS",
 "url": "https://www.aai.aero/en/recruitment/release/670042",
 "unit": "Human Resource",
@@ -3860,6 +3834,32 @@
 {
 "label": "Advertisement",
 "url": "https://www.aai.aero/en/recruitment/release/670043",
+"updated": "2026-01-29"
+},
+{
+"label": "Register",
+"url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96928/Index.html",
+"updated": null
+}
+],
+"relevant": false,
+"first_seen": "2026-11-29",
+"sig": "[\"2026-01-29\", null, null, 2]",
+"changed": "2026-11-29"
+},
+{
+"org": "AAI",
+"title": "ADVERTISEMENT NO. 10/2025/CHQ ENGAGEMENT OF ASSOCIATE CONSULTANTS FOR AIRPORTS AUTHORITY OF INDIA (AAI) ON CONTRACT BASIS",
+"url": "https://www.aai.aero/en/recruitment/release/670040",
+"unit": "Human Resource",
+"posted": "2026-01-29",
+"deadline": null,
+"updated": "2026-01-29",
+"posts": "30",
+"links": [
+{
+"label": "Advertisement",
+"url": "https://www.aai.aero/en/recruitment/release/670040",
 "updated": "2026-01-29"
 },
 {
