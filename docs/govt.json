@@ -1,30 +1,30 @@
 {
-"updated": "2026-12-13T14:44+00:00",
+"updated": "2026-12-14T16:00+00:00",
 "orgs": {
 "AAI": {
 "ok": true,
 "count": 0,
-"checked": "2026-12-13"
+"checked": "2026-12-14"
 },
 "ISRO": {
 "ok": true,
 "count": 17,
-"checked": "2026-12-13"
+"checked": "2026-12-14"
 },
 "BEL": {
 "ok": true,
 "count": 8,
-"checked": "2026-12-13"
+"checked": "2026-12-14"
 },
 "HAL": {
 "ok": true,
 "count": 4,
-"checked": "2026-12-13"
+"checked": "2026-12-14"
 },
 "DRDO": {
 "ok": true,
 "count": 12,
-"checked": "2026-12-13"
+"checked": "2026-12-14"
 },
 "BHEL": {
 "ok": false,
@@ -32,22 +32,66 @@
 "checked": "2026-11-29"
 },
 "NTPC": {
-"ok": true,
+"ok": false,
 "count": 40,
 "checked": "2026-12-13"
 },
 "ONGC": {
 "ok": true,
 "count": 50,
-"checked": "2026-12-13"
+"checked": "2026-12-14"
 },
 "SEBI": {
 "ok": true,
 "count": 10,
-"checked": "2026-12-13"
+"checked": "2026-12-14"
 }
 },
 "notices": [
+{
+"org": "DRDO",
+"title": "ISSA, Delhi invites application for the post of Junior Research Fellowship (JRF)",
+"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/issa-delhi-invites-application-post-junior-research-fellowship-jrf",
+"unit": "ISSA, Delhi",
+"posted": "2026-12-14",
+"deadline": "2027-01-05",
+"updated": "2026-12-14",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/issa-delhi-invites-application-post-junior-research-fellowship-jrf"
+}
+],
+"relevant": true,
+"advt": "ISSA/HRD/JRF/2026-27/01",
+"first_seen": "2026-12-14",
+"sig": "[\"2026-12-14\", \"2027-01-05\", null, 1]",
+"changed": "2026-12-14"
+},
+{
+"org": "ISRO",
+"title": "Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Final/Revised Response Sheets for the CBT Held on 29-10-2026 for Scientist/Engineers 'SC' (EMC) and Redressal of Objections Received",
+"url": "https://www.isro.gov.in/ICRB_Recruitment13.html",
+"unit": "ICRB",
+"posted": "2026-08-27",
+"deadline": null,
+"updated": "2026-08-27",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.isro.gov.in/ICRB_Recruitment13.html"
+}
+],
+"relevant": true,
+"updates": [
+"Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Schedule of Interview for the post of Scientist Engineer 'SC' Computer Science"
+],
+"first_seen": "2026-12-14",
+"sig": "[\"2026-08-27\", null, [\"Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Schedule of Interview for the post of Scientist Engineer 'SC' Computer Science\"], 1]",
+"changed": "2026-12-14"
+},
 {
 "org": "NTPC",
 "title": "Online interviews for the post of Executive (Civil) - GNI on fixed term basis against Advt.15/26 will be conducted tentatively on 17.12.2026 and 18.12.2026. List of provisionally shortlisted candidates along with Interview Schedule is available here.",
@@ -91,27 +135,6 @@
 "first_seen": "2026-11-29",
 "sig": "[\"2026-10-30\", \"2026-11-16\", null, 2]",
 "changed": "2026-12-13"
-},
-{
-"org": "DRDO",
-"title": "DTDF, DRDO invites application for engagement of Retired Government officials as Consultant on contract basis",
-"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/dtdf-drdo-invites-application-engagement-retired-government-officials",
-"unit": "DTDF, DRDO",
-"posted": "2026-12-11",
-"deadline": "2027-01-01",
-"updated": "2026-12-11",
-"posts": null,
-"links": [
-{
-"label": "Details",
-"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/dtdf-drdo-invites-application-engagement-retired-government-officials"
-}
-],
-"relevant": false,
-"advt": "DTDF/02/13118/Consultant/Level-10/11/12/2026",
-"first_seen": "2026-12-12",
-"sig": "[\"2026-12-11\", \"2027-01-01\", null, 1]",
-"changed": "2026-12-12"
 },
 {
 "org": "DRDO",
@@ -172,6 +195,27 @@
 ],
 "relevant": false,
 "advt": "DIS/27014/Admin/Consultants /Level-7/8/2026",
+"first_seen": "2026-12-12",
+"sig": "[\"2026-12-11\", \"2027-01-01\", null, 1]",
+"changed": "2026-12-12"
+},
+{
+"org": "DRDO",
+"title": "DTDF, DRDO invites application for engagement of Retired Government officials as Consultant on contract basis",
+"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/dtdf-drdo-invites-application-engagement-retired-government-officials",
+"unit": "DTDF, DRDO",
+"posted": "2026-12-11",
+"deadline": "2027-01-01",
+"updated": "2026-12-11",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/dtdf-drdo-invites-application-engagement-retired-government-officials"
+}
+],
+"relevant": false,
+"advt": "DTDF/02/13118/Consultant/Level-10/11/12/2026",
 "first_seen": "2026-12-12",
 "sig": "[\"2026-12-11\", \"2027-01-01\", null, 1]",
 "changed": "2026-12-12"
@@ -242,29 +286,6 @@
 "changed": "2026-12-10"
 },
 {
-"org": "ISRO",
-"title": "Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Schedule of Interview for the post of Scientist Engineer 'SC' Mechanical",
-"url": "https://www.isro.gov.in/ICRB_Recruitment13.html",
-"unit": "ICRB",
-"posted": "2026-08-27",
-"deadline": null,
-"updated": "2026-08-27",
-"posts": null,
-"links": [
-{
-"label": "Details",
-"url": "https://www.isro.gov.in/ICRB_Recruitment13.html"
-}
-],
-"relevant": true,
-"updates": [
-"Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Schedule of Interview for the post of Scientist Engineer 'SC' Computer Science"
-],
-"first_seen": "2026-12-10",
-"sig": "[\"2026-08-27\", null, [\"Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Schedule of Interview for the post of Scientist Engineer 'SC' Computer Science\"], 1]",
-"changed": "2026-12-10"
-},
-{
 "org": "BEL",
 "title": "RECRUITMENT FOR THE POST OF TRAINEE ENGINEER-I / TRAINEE OFFICER-I FOR BEL-GHAZIABAD",
 "url": "https://bel-india.in/wp-content/uploads/2026/12/DETAIL-ADVERTISEMENT-1.pdf",
@@ -326,27 +347,6 @@
 },
 {
 "org": "DRDO",
-"title": "ARDE, Pune invites online applications from eligible ITI holders for undergoing Apprenticeship training under the Apprenticeship Act 1961",
-"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/arde-pune-invites-online-applications-eligible-iti-holders-undergoing",
-"unit": "ARDE, Pune",
-"posted": "2026-12-09",
-"deadline": "2027-01-01",
-"updated": "2026-12-09",
-"posts": null,
-"links": [
-{
-"label": "Details",
-"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/arde-pune-invites-online-applications-eligible-iti-holders-undergoing"
-}
-],
-"relevant": true,
-"advt": "ARDE/HRD/NAPS/2027/01",
-"first_seen": "2026-12-09",
-"sig": "[\"2026-12-09\", \"2027-01-01\", null, 1]",
-"changed": "2026-12-09"
-},
-{
-"org": "DRDO",
 "title": "ARDE, Pune invites online applications from eligible Graduate, Diploma holders for undergoing Apprenticeship training under the Apprenticeship Act 1961",
 "url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/arde-pune-invites-online-applications-eligible-graduate-diploma-holders",
 "unit": "ARDE, Pune",
@@ -362,6 +362,27 @@
 ],
 "relevant": true,
 "advt": "ARDE/HRD/NATS/2027/01",
+"first_seen": "2026-12-09",
+"sig": "[\"2026-12-09\", \"2027-01-01\", null, 1]",
+"changed": "2026-12-09"
+},
+{
+"org": "DRDO",
+"title": "ARDE, Pune invites online applications from eligible ITI holders for undergoing Apprenticeship training under the Apprenticeship Act 1961",
+"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/arde-pune-invites-online-applications-eligible-iti-holders-undergoing",
+"unit": "ARDE, Pune",
+"posted": "2026-12-09",
+"deadline": "2027-01-01",
+"updated": "2026-12-09",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/arde-pune-invites-online-applications-eligible-iti-holders-undergoing"
+}
+],
+"relevant": true,
+"advt": "ARDE/HRD/NAPS/2027/01",
 "first_seen": "2026-12-09",
 "sig": "[\"2026-12-09\", \"2027-01-01\", null, 1]",
 "changed": "2026-12-09"
@@ -699,27 +720,6 @@
 "advt": "DRDE/HRD-15 (B)/JRF/2026-27/02",
 "first_seen": "2026-12-01",
 "sig": "[\"2026-12-01\", \"2027-01-06\", null, 1]",
-"changed": "2026-12-01"
-},
-{
-"org": "DRDO",
-"title": "List of selected candidates for Paid internship at CASDIC, Bengaluru",
-"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/list-selected-candidates-paid-internship-casdic-bengaluru-0",
-"unit": null,
-"posted": "2026-12-01",
-"deadline": "2026-12-16",
-"updated": "2026-12-01",
-"posts": null,
-"links": [
-{
-"label": "Details",
-"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/list-selected-candidates-paid-internship-casdic-bengaluru-0"
-}
-],
-"relevant": false,
-"advt": "CASDIC/HR/PDINTERN/2026/03",
-"first_seen": "2026-12-01",
-"sig": "[\"2026-12-01\", \"2026-12-16\", null, 1]",
 "changed": "2026-12-01"
 },
 {
