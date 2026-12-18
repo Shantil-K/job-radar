@@ -1,30 +1,30 @@
 {
-"updated": "2026-12-17T07:32+00:00",
+"updated": "2026-12-18T06:56+00:00",
 "orgs": {
 "AAI": {
 "ok": true,
 "count": 0,
-"checked": "2026-12-17"
+"checked": "2026-12-18"
 },
 "ISRO": {
 "ok": true,
 "count": 15,
-"checked": "2026-12-17"
+"checked": "2026-12-18"
 },
 "BEL": {
 "ok": true,
 "count": 8,
-"checked": "2026-12-17"
+"checked": "2026-12-18"
 },
 "HAL": {
 "ok": true,
 "count": 4,
-"checked": "2026-12-17"
+"checked": "2026-12-18"
 },
 "DRDO": {
-"ok": false,
+"ok": true,
 "count": 12,
-"checked": "2026-12-16"
+"checked": "2026-12-18"
 },
 "BHEL": {
 "ok": false,
@@ -32,22 +32,181 @@
 "checked": "2026-11-29"
 },
 "NTPC": {
-"ok": true,
+"ok": false,
 "count": 42,
 "checked": "2026-12-17"
 },
 "ONGC": {
 "ok": true,
 "count": 50,
-"checked": "2026-12-17"
+"checked": "2026-12-18"
 },
 "SEBI": {
 "ok": true,
 "count": 10,
-"checked": "2026-12-17"
+"checked": "2026-12-18"
 }
 },
 "notices": [
+{
+"org": "DRDO",
+"title": "HEMRL, Pune invites application for paid internships from pursuing Engineering/ Science UG/PG Students",
+"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/hemrl-pune-invites-application-paid-internships-pursuing-engineering-science",
+"unit": "HEMRL, Pune",
+"posted": "2026-12-17",
+"deadline": "2026-12-27",
+"updated": "2026-12-17",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/hemrl-pune-invites-application-paid-internships-pursuing-engineering-science"
+}
+],
+"relevant": false,
+"advt": "HEMRL/HRD/PDINTERN/2026-27",
+"first_seen": "2026-12-18",
+"sig": "[\"2026-12-17\", \"2026-12-27\", null, 1]",
+"changed": "2026-12-18"
+},
+{
+"org": "DRDO",
+"title": "DEBEL, Bengaluru invites applications for the Award of Junior Research Fellow (JRF)",
+"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/debel-bengaluru-invites-applications-award-junior-research-fellow-jrf",
+"unit": "DEBEL, Bengaluru",
+"posted": "2026-12-17",
+"deadline": "2027-01-07",
+"updated": "2026-12-17",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/debel-bengaluru-invites-applications-award-junior-research-fellow-jrf"
+}
+],
+"relevant": true,
+"advt": "DEBEL/HRD/2/JRF-2/2026",
+"first_seen": "2026-12-18",
+"sig": "[\"2026-12-17\", \"2027-01-07\", null, 1]",
+"changed": "2026-12-18"
+},
+{
+"org": "DRDO",
+"title": "ADRDE, Agra invites eligible candidates for walk-in-interview for award of Junior Research Fellow (JRF)",
+"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/adrde-agra-invites-eligible-candidates-walk-interview-award-junior-research",
+"unit": "ADRDE, Agra",
+"posted": "2026-12-17",
+"deadline": "2027-01-13",
+"updated": "2026-12-17",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/adrde-agra-invites-eligible-candidates-walk-interview-award-junior-research"
+}
+],
+"relevant": true,
+"first_seen": "2026-12-18",
+"sig": "[\"2026-12-17\", \"2027-01-13\", null, 1]",
+"changed": "2026-12-18"
+},
+{
+"org": "ISRO",
+"title": "Advt No : A.26011/1/2025-I (Vol.II) dated 16.12.2026 - Extension of last date of vacancy notification inviting applications for filling up of Group-A and Group-B posts in Department of Space Secretariat, Bengaluru on deputation basis",
+"url": "https://www.isro.gov.in/DOSRecruitment10.html",
+"unit": "DOS",
+"posted": "2026-12-16",
+"deadline": null,
+"updated": "2026-12-16",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.isro.gov.in/DOSRecruitment10.html"
+}
+],
+"relevant": false,
+"updates": [],
+"first_seen": "2026-12-18",
+"sig": "[\"2026-12-16\", null, [], 1]",
+"changed": "2026-12-18"
+},
+{
+"org": "ISRO",
+"title": "Advt. No. IPRC/RMT/2026/01 dated 12.09.2026 The last date of submission of online application is revised to 24.10.2026 (up to 5 pm). The last date of remittance of online application fee is extended up to 29.10.2026 (till 5 pm). The candidates, who already submitted their online applications and could not remit the fee, can also pay the fee up to 29.10.2026 (till 5 pm).",
+"url": "https://www.isro.gov.in/IPRCRecruitment4.html",
+"unit": "IPRC",
+"posted": "2026-09-12",
+"deadline": null,
+"updated": "2026-09-12",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.isro.gov.in/IPRCRecruitment4.html"
+}
+],
+"relevant": false,
+"updates": [],
+"first_seen": "2026-11-29",
+"sig": "[\"2026-09-12\", null, [], 1]",
+"changed": "2026-12-18"
+},
+{
+"org": "ISRO",
+"title": "Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Documents to be submitted by the candidates shortlisted for attending the interview for Computer Science",
+"url": "https://www.isro.gov.in/ICRB_Recruitment13.html",
+"unit": "ICRB",
+"posted": "2026-08-27",
+"deadline": null,
+"updated": "2026-08-27",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.isro.gov.in/ICRB_Recruitment13.html"
+}
+],
+"relevant": true,
+"updates": [
+"Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Final/Revised Response Sheets for the CBT Held on 29-10-2026 for Scientist/Engineers 'SC' (EMC) and Redressal of Objections Received"
+],
+"first_seen": "2026-12-18",
+"sig": "[\"2026-08-27\", null, [\"Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Final/Revised Response Sheets for the CBT Held on 29-10-2026 for Scientist/Engineers 'SC' (EMC) and Redressal of Objections Received\"], 1]",
+"changed": "2026-12-18"
+},
+{
+"org": "BEL",
+"title": "WALK-IN SELECTION FOR THE POST OF TRAINEE ENGINEER-I FOR BEL KOTDWAR",
+"url": "https://bel-india.in/wp-content/uploads/2026/11/AdvertisementTE-I.pdf",
+"unit": "BEL KOTDWAR",
+"posted": null,
+"deadline": "2026-11-26",
+"updated": null,
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://bel-india.in/wp-content/uploads/2026/11/AdvertisementTE-I.pdf"
+},
+{
+"label": "Pre-register",
+"url": "https://jobapply.in/bel2026kotdwarte"
+},
+{
+"label": "Pay fee",
+"url": "https://sbcollect.sbi.bank.in/sbicollect/icollecthome.htm?corpID=14842"
+},
+{
+"label": "Payment help",
+"url": "https://bel-india.in/wp-content/uploads/2026/11/Instructions-for-making-payment-through-SBI-Collect-.doc"
+}
+],
+"relevant": true,
+"first_seen": "2026-12-18",
+"sig": "[null, \"2026-11-26\", null, 4]",
+"changed": "2026-12-18"
+},
 {
 "org": "HAL",
 "title": "Engagement of Endocrinologist as Visiting Consultant for Industrial Health Centre IHC HAL Aircraft Division Nasik.",
@@ -117,27 +276,6 @@
 ],
 "first_seen": "2026-12-17",
 "sig": "[\"2026-10-24\", null, [\"Advt No. URSC:04:2026 dated 24.10.2026: The last date for receipt of application and making payment is extended till 20.11.2026 (05.00 PM).\"], 1]",
-"changed": "2026-12-17"
-},
-{
-"org": "ISRO",
-"title": "Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Final/Revised Response Sheets for the CBT Held on 29-10-2026 for Scientist/Engineers 'SC' (EMC) and Redressal of Objections Received",
-"url": "https://www.isro.gov.in/ICRB_Recruitment13.html",
-"unit": "ICRB",
-"posted": "2026-08-27",
-"deadline": null,
-"updated": "2026-08-27",
-"posts": null,
-"links": [
-{
-"label": "Details",
-"url": "https://www.isro.gov.in/ICRB_Recruitment13.html"
-}
-],
-"relevant": true,
-"updates": [],
-"first_seen": "2026-12-14",
-"sig": "[\"2026-08-27\", null, [], 1]",
 "changed": "2026-12-17"
 },
 {
@@ -449,27 +587,6 @@
 },
 {
 "org": "DRDO",
-"title": "DTDF, DRDO invites application for engagement of Retired Government officials as Consultant on contract basis",
-"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/dtdf-drdo-invites-application-engagement-retired-government-officials",
-"unit": "DTDF, DRDO",
-"posted": "2026-12-11",
-"deadline": "2027-01-01",
-"updated": "2026-12-11",
-"posts": null,
-"links": [
-{
-"label": "Details",
-"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/dtdf-drdo-invites-application-engagement-retired-government-officials"
-}
-],
-"relevant": false,
-"advt": "DTDF/02/13118/Consultant/Level-10/11/12/2026",
-"first_seen": "2026-12-12",
-"sig": "[\"2026-12-11\", \"2027-01-01\", null, 1]",
-"changed": "2026-12-12"
-},
-{
-"org": "DRDO",
 "title": "DFTM, DRDO invites application for engagement of Retired Government officials as Consultant on contract basis",
 "url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/dftm-drdo-invites-application-engagement-retired-government-officials",
 "unit": "DFTM, DRDO",
@@ -532,24 +649,25 @@
 "changed": "2026-12-12"
 },
 {
-"org": "BEL",
-"title": "WALK-IN WRITTEN TEST FOR ENGAGEMENT OF GRADUATE, OPTIONAL TRADE APPRENTICES FOR BEL-KOTDWAR UNIT",
-"url": "https://bel-india.in/wp-content/uploads/2026/12/APPPRENTICESHIP-TRAINING-MBA-BBA-B-TECH.pdf",
-"unit": "KOTDWAR",
-"posted": null,
-"deadline": "2026-12-18",
-"updated": null,
+"org": "DRDO",
+"title": "DTDF, DRDO invites application for engagement of Retired Government officials as Consultant on contract basis",
+"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/dtdf-drdo-invites-application-engagement-retired-government-officials",
+"unit": "DTDF, DRDO",
+"posted": "2026-12-11",
+"deadline": "2027-01-01",
+"updated": "2026-12-11",
 "posts": null,
 "links": [
 {
-"label": "Advertisement",
-"url": "https://bel-india.in/wp-content/uploads/2026/12/APPPRENTICESHIP-TRAINING-MBA-BBA-B-TECH.pdf"
+"label": "Details",
+"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/dtdf-drdo-invites-application-engagement-retired-government-officials"
 }
 ],
-"relevant": true,
-"first_seen": "2026-12-11",
-"sig": "[null, \"2026-12-18\", null, 1]",
-"changed": "2026-12-11"
+"relevant": false,
+"advt": "DTDF/02/13118/Consultant/Level-10/11/12/2026",
+"first_seen": "2026-12-12",
+"sig": "[\"2026-12-11\", \"2027-01-01\", null, 1]",
+"changed": "2026-12-12"
 },
 {
 "org": "HAL",
@@ -856,27 +974,6 @@
 "changed": "2026-12-07"
 },
 {
-"org": "DRDO",
-"title": "List of provisionally selected and waitlisted candidates for awarding JRF through Walk-in-Interview held on 24th Nov 2026 at CAIR, Bengaluru",
-"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/list-provisionally-selected-and-waitlisted-candidates-awarding-jrf-through-0",
-"unit": null,
-"posted": "2026-12-03",
-"deadline": "2026-12-31",
-"updated": "2026-12-03",
-"posts": null,
-"links": [
-{
-"label": "Details",
-"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/list-provisionally-selected-and-waitlisted-candidates-awarding-jrf-through-0"
-}
-],
-"relevant": true,
-"advt": "CAIR/ HRT/JRF/2026/03",
-"first_seen": "2026-12-04",
-"sig": "[\"2026-12-03\", \"2026-12-31\", null, 1]",
-"changed": "2026-12-04"
-},
-{
 "org": "NTPC",
 "title": "Recruitment of experienced professionals in Finance, Advt.18/26. Online application portal will remain open from 19-11-2026 to 03-12-2026 (till 6 PM). Please keep the required documents ready for upload at the time of application submission.",
 "url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=ZWxBa3VFYis1S3RoS3ozN2U1b2JYNzY2bUdGVHJoaUlwcG1jR3NmVnA1NXZrbTBCcVVYRFdLb3lmTlVmcUxPdDFPVEJNRUUxRTZWb2llZDA0ZUxXaDdNM2xmODgwZjdtZWpNMUxuVi9sZVk9OjpvRzJlVFhsdHhxMmZzWlFxU3hqZjh3PT0%3D",
@@ -899,27 +996,6 @@
 "first_seen": "2026-11-29",
 "sig": "[\"2026-11-19\", \"2026-12-03\", null, 2]",
 "changed": "2026-12-04"
-},
-{
-"org": "DRDO",
-"title": "NSTL, VISAKHAPATNAM invites application for Apprenticeship Training to Graduate/Diploma/ITI candidates",
-"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/nstl-visakhapatnam-invites-application-apprenticeship-training",
-"unit": "NSTL, VISAKHAPATNAM",
-"posted": "2026-12-02",
-"deadline": "2026-12-18",
-"updated": "2026-12-02",
-"posts": null,
-"links": [
-{
-"label": "Details",
-"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/nstl-visakhapatnam-invites-application-apprenticeship-training"
-}
-],
-"relevant": true,
-"advt": "NSTL/ESTT/GAD/003/APPREN/OCT/2026",
-"first_seen": "2026-12-02",
-"sig": "[\"2026-12-02\", \"2026-12-18\", null, 1]",
-"changed": "2026-12-02"
 },
 {
 "org": "NTPC",
@@ -963,27 +1039,6 @@
 "first_seen": "2026-12-02",
 "sig": "[\"2026-10-26\", null, [\"ADVT NO. A.26012/1/2023-I (Vol.II) DATED 26.10.2026: - Inviting online applications for the post of Accounts Officer (Finance).\"], 1]",
 "changed": "2026-12-02"
-},
-{
-"org": "DRDO",
-"title": "DRDE, Gwailor invites eligible candidates for walk-in-interview for the Selection of JRF with CSIR/UGC/DBT/ICMR Fellowship Holder",
-"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/drde-gwailor-invites-eligible-candidates-walk-interview-selection-jrf",
-"unit": "DRDE, Gwailor",
-"posted": "2026-12-01",
-"deadline": "2027-01-06",
-"updated": "2026-12-01",
-"posts": null,
-"links": [
-{
-"label": "Details",
-"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/drde-gwailor-invites-eligible-candidates-walk-interview-selection-jrf"
-}
-],
-"relevant": true,
-"advt": "DRDE/HRD-15 (B)/JRF/2026-27/02",
-"first_seen": "2026-12-01",
-"sig": "[\"2026-12-01\", \"2027-01-06\", null, 1]",
-"changed": "2026-12-01"
 },
 {
 "org": "ONGC",
@@ -1402,29 +1457,6 @@
 },
 {
 "org": "ISRO",
-"title": "Extension of time for receipt of applications to the post of Group-A and Group-B in DOS Secretariat, Bengaluru, on deputation basis - Advertisement No : A.26011/1/2025-I (Vol.II) dated 09.10.2026",
-"url": "https://www.isro.gov.in/DOSRecruitment10.html",
-"unit": "DOS",
-"posted": "2026-10-09",
-"deadline": null,
-"updated": "2026-10-09",
-"posts": null,
-"links": [
-{
-"label": "Details",
-"url": "https://www.isro.gov.in/DOSRecruitment10.html"
-}
-],
-"relevant": false,
-"updates": [
-"Advt. No. A.26011/1/2025-I, Dated:15.10.2026 - Inviting applications for filling up of Group-A and Group-B posts in Department of Space Secretariat, Bengaluru on deputation basis"
-],
-"first_seen": "2026-11-29",
-"sig": "[\"2026-10-09\", null, [\"Advt. No. A.26011/1/2025-I, Dated:15.10.2026 - Inviting applications for filling up of Group-A and Group-B posts in Department of Space Secretariat, Bengaluru on deputation basis\"], 1]",
-"changed": "2026-11-29"
-},
-{
-"org": "ISRO",
 "title": "Extension of time for receipt of applications to the post of Medical Officer 'SD' - HSFC Advt. No.HSFC:02:RMT:2026 dated 09.10.2026",
 "url": "https://www.isro.gov.in/HSFCRecruitment2026_2.html",
 "unit": "HSFC",
@@ -1688,29 +1720,6 @@
 "relevant": false,
 "first_seen": "2026-11-29",
 "sig": "[\"2026-09-18\", \"2026-10-03\", null, 1]",
-"changed": "2026-11-29"
-},
-{
-"org": "ISRO",
-"title": "Advt. No. IPRC/RMT/2026/01 dated 12.09.2026 The last date of submission of online application is revised to 24.10.2026 (up to 5 pm). The last date of remittance of online application fee is extended up to 29.10.2026 (till 5 pm). The candidates, who already submitted their online applications and could not remit the fee, can also pay the fee up to 29.10.2026 (till 5 pm).",
-"url": "https://www.isro.gov.in/IPRCRecruitment4.html",
-"unit": "IPRC",
-"posted": "2026-09-12",
-"deadline": null,
-"updated": "2026-09-12",
-"posts": null,
-"links": [
-{
-"label": "Details",
-"url": "https://www.isro.gov.in/IPRCRecruitment4.html"
-}
-],
-"relevant": true,
-"updates": [
-"Advt. No. IPRC/RMT/2026/01 dated 12.09.2026 - Inviting online applications for the posts of Technical Assistant, Technician 'B', Cook 'A' and Fireman 'A'."
-],
-"first_seen": "2026-11-29",
-"sig": "[\"2026-09-12\", null, [\"Advt. No. IPRC/RMT/2026/01 dated 12.09.2026 - Inviting online applications for the posts of Technical Assistant, Technician 'B', Cook 'A' and Fireman 'A'.\"], 1]",
 "changed": "2026-11-29"
 },
 {
