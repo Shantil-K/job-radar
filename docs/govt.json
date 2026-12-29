@@ -1,30 +1,30 @@
 {
-"updated": "2026-12-28T08:32+00:00",
+"updated": "2026-12-29T08:38+00:00",
 "orgs": {
 "AAI": {
 "ok": true,
 "count": 0,
-"checked": "2026-12-28"
+"checked": "2026-12-29"
 },
 "ISRO": {
 "ok": true,
 "count": 15,
-"checked": "2026-12-28"
+"checked": "2026-12-29"
 },
 "BEL": {
 "ok": true,
 "count": 8,
-"checked": "2026-12-28"
+"checked": "2026-12-29"
 },
 "HAL": {
 "ok": true,
-"count": 3,
-"checked": "2026-12-28"
+"count": 4,
+"checked": "2026-12-29"
 },
 "DRDO": {
 "ok": true,
 "count": 12,
-"checked": "2026-12-28"
+"checked": "2026-12-29"
 },
 "BHEL": {
 "ok": false,
@@ -32,22 +32,199 @@
 "checked": "2026-11-29"
 },
 "NTPC": {
-"ok": true,
+"ok": false,
 "count": 47,
 "checked": "2026-12-28"
 },
 "ONGC": {
 "ok": true,
 "count": 46,
-"checked": "2026-12-28"
+"checked": "2026-12-29"
 },
 "SEBI": {
 "ok": true,
 "count": 10,
-"checked": "2026-12-28"
+"checked": "2026-12-29"
 }
 },
 "notices": [
+{
+"org": "HAL",
+"title": "Selection for the post of X-Ray Technician Part time / Visit Basis at Indusrial Health Center HAL Bangalore",
+"url": "https://hal-india.co.in/backend/wp-content/uploads/career/X-Ray HAL Website_1798528293.pdf",
+"unit": "Industrial Health Center",
+"posted": "2026-12-29",
+"deadline": "2027-01-12",
+"updated": "2026-12-29",
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://hal-india.co.in/backend/wp-content/uploads/career/X-Ray HAL Website_1798528293.pdf"
+},
+{
+"label": "HAL careers",
+"url": "https://hal-india.co.in/career"
+}
+],
+"relevant": false,
+"first_seen": "2026-12-29",
+"sig": "[\"2026-12-29\", \"2027-01-12\", null, 2]",
+"changed": "2026-12-29"
+},
+{
+"org": "DRDO",
+"title": "List of Selected and waitlisted candidate for paid internship at IRDE, Dehradun",
+"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/list-selected-and-waitlisted-candidate-paid-internship-irde-dehradun",
+"unit": null,
+"posted": "2026-12-29",
+"deadline": "2027-01-28",
+"updated": "2026-12-29",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/list-selected-and-waitlisted-candidate-paid-internship-irde-dehradun"
+}
+],
+"relevant": false,
+"advt": "IRDE/HRD/PDINTERN/2026/01",
+"first_seen": "2026-12-29",
+"sig": "[\"2026-12-29\", \"2027-01-28\", null, 1]",
+"changed": "2026-12-29"
+},
+{
+"org": "ISRO",
+"title": "Advt No. URSC:04:2026 dated 24.10.2026 - Download Admit card for Computer Based Test (CBT) for recruitment of Technician B, HVD-A, LVD-A and SCD-A",
+"url": "https://www.isro.gov.in/URSCRecruitment13.html",
+"unit": "URSC",
+"posted": "2026-10-24",
+"deadline": null,
+"updated": "2026-10-24",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.isro.gov.in/URSCRecruitment13.html"
+}
+],
+"relevant": false,
+"updates": [
+"Computer Based Test (CBT) for recruitment of Technician B, HVD-A, LVD-A and SCD-A against the advertisement No. URSC:04:2026 dated 24.10.2026 is scheduled on 31 st December 2026 (Thursday).",
+"Advt No. URSC:04:2026 dated 24.10.2026: The last date for receipt of application and making payment is extended till 20.11.2026 (05.00 PM)."
+],
+"first_seen": "2026-12-29",
+"sig": "[\"2026-10-24\", null, [\"Computer Based Test (CBT) for recruitment of Technician B, HVD-A, LVD-A and SCD-A against the advertisement No. URSC:04:2026 dated 24.10.2026 is scheduled on 31 st December 2026 (Thursday).\", \"Advt No. URSC:04:2026 dated 24.10.2026: The last date for receipt of application and making payment is extended till 20.11.2026 (05.00 PM).\"], 1]",
+"changed": "2026-12-29"
+},
+{
+"org": "ISRO",
+"title": "Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Electronics Discipline - No candidates are qualified as per the guidelines stipulated in the advertisement.",
+"url": "https://www.isro.gov.in/ICRB_Recruitment13.html",
+"unit": "ICRB",
+"posted": "2026-08-27",
+"deadline": null,
+"updated": "2026-08-27",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.isro.gov.in/ICRB_Recruitment13.html"
+}
+],
+"relevant": true,
+"updates": [
+"Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Documents to be submitted by the candidates shortlisted for attending the interview for Computer Science and Mechanical disciplines",
+"Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Final/Revised Response Sheets for the CBT Held on 29-10-2026 for Scientist/Engineers 'SC' (EMC) and Redressal of Objections Received"
+],
+"first_seen": "2026-12-29",
+"sig": "[\"2026-08-27\", null, [\"Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Documents to be submitted by the candidates shortlisted for attending the interview for Computer Science and Mechanical disciplines\", \"Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Final/Revised Response Sheets for the CBT Held on 29-10-2026 for Scientist/Engineers 'SC' (EMC) and Redressal of Objections Received\"], 1]",
+"changed": "2026-12-29"
+},
+{
+"org": "BEL",
+"title": "Engagement of Advisor for NWCS SBU-Bg.Cx.",
+"url": "https://bel-india.in/wp-content/uploads/2026/12/Advertisement-Advisor-NWCS-11.pdf",
+"unit": null,
+"posted": null,
+"deadline": null,
+"updated": null,
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://bel-india.in/wp-content/uploads/2026/12/Advertisement-Advisor-NWCS-11.pdf"
+},
+{
+"label": "Application form",
+"url": "https://bel-india.in/wp-content/uploads/2026/12/Application-form-Advisor1.pdf"
+}
+],
+"relevant": false,
+"first_seen": "2026-12-29",
+"sig": "[null, null, null, 2]",
+"changed": "2026-12-29"
+},
+{
+"org": "ONGC",
+"title": "List of shortlisted candidates for document verification – NAPS (Advt. No. ONGC/APPR/1/2026 dated 29.10.2026) - ONGC MBA Kolkata Basin",
+"url": "https://ongcindia.com/documents/77751/2660534/mba291226.pdf/15b9975f-d2c5-7dc6-376a-236cfa2c46b9",
+"unit": "Apprenticeship",
+"posted": null,
+"deadline": null,
+"updated": null,
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://ongcindia.com/documents/77751/2660534/mba291226.pdf/15b9975f-d2c5-7dc6-376a-236cfa2c46b9"
+}
+],
+"relevant": false,
+"first_seen": "2026-12-29",
+"sig": "[null, null, null, 1]",
+"changed": "2026-12-29"
+},
+{
+"org": "ONGC",
+"title": "List of shortlisted candidates for document verification – NAPS/NATS (Advt. No. ONGC/APPR/1/2026 dated 29.10.2026) - ONGC Mehsana Asset",
+"url": "https://ongcindia.com/documents/77751/2660534/Mehsana291226.pdf/2c961659-413d-b413-e7b8-de21cbf032e9",
+"unit": "Apprenticeship",
+"posted": null,
+"deadline": null,
+"updated": null,
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://ongcindia.com/documents/77751/2660534/Mehsana291226.pdf/2c961659-413d-b413-e7b8-de21cbf032e9"
+}
+],
+"relevant": false,
+"first_seen": "2026-12-29",
+"sig": "[null, null, null, 1]",
+"changed": "2026-12-29"
+},
+{
+"org": "ONGC",
+"title": "List of shortlisted candidates for document verification – NAPS/NATS (Advt. No. ONGC/APPR/1/2026 dated 29.10.2026) - ONGC Rajahmundry Asset",
+"url": "https://ongcindia.com/documents/77751/2660534/Rajahmundry291226.pdf/e6085589-80a5-344e-0d07-371883e70be2",
+"unit": "Apprenticeship",
+"posted": null,
+"deadline": null,
+"updated": null,
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://ongcindia.com/documents/77751/2660534/Rajahmundry291226.pdf/e6085589-80a5-344e-0d07-371883e70be2"
+}
+],
+"relevant": false,
+"first_seen": "2026-12-29",
+"sig": "[null, null, null, 1]",
+"changed": "2026-12-29"
+},
 {
 "org": "NTPC",
 "title": "Recruitment of Assistant Officer (Corporate Communication), Advt.20/26. Online application portal will remain open from 29-12-2026 to 12-01-2027 (till 6 PM). Please keep the required documents ready for upload at the time of application submission.",
@@ -609,50 +786,6 @@
 "changed": "2026-12-22"
 },
 {
-"org": "DRDO",
-"title": "ITM, Mussoorie invite applications for engagement of retired Government officials as Consultant on contract basis",
-"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/itm-mussoorie-invite-applications-engagement-retired-government-officials",
-"unit": null,
-"posted": "2026-12-21",
-"deadline": "2026-12-28",
-"updated": "2026-12-21",
-"posts": null,
-"links": [
-{
-"label": "Details",
-"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/itm-mussoorie-invite-applications-engagement-retired-government-officials"
-}
-],
-"relevant": false,
-"advt": "DRDO/ITM/Estt./Consultant/001/2026",
-"first_seen": "2026-12-22",
-"sig": "[\"2026-12-21\", \"2026-12-28\", null, 1]",
-"changed": "2026-12-22"
-},
-{
-"org": "ISRO",
-"title": "Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Documents to be submitted by the candidates shortlisted for attending the interview for Computer Science and Mechanical disciplines",
-"url": "https://www.isro.gov.in/ICRB_Recruitment13.html",
-"unit": "ICRB",
-"posted": "2026-08-27",
-"deadline": null,
-"updated": "2026-08-27",
-"posts": null,
-"links": [
-{
-"label": "Details",
-"url": "https://www.isro.gov.in/ICRB_Recruitment13.html"
-}
-],
-"relevant": true,
-"updates": [
-"Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Final/Revised Response Sheets for the CBT Held on 29-10-2026 for Scientist/Engineers 'SC' (EMC) and Redressal of Objections Received"
-],
-"first_seen": "2026-12-22",
-"sig": "[\"2026-08-27\", null, [\"Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Final/Revised Response Sheets for the CBT Held on 29-10-2026 for Scientist/Engineers 'SC' (EMC) and Redressal of Objections Received\"], 1]",
-"changed": "2026-12-22"
-},
-{
 "org": "ISRO",
 "title": "Selection Panel for the post of Scientist/ Engineer- 'SC' (Industrial Engineering) against Advertisement No. URSC:01:2026 dated 21.03.2026",
 "url": "https://www.isro.gov.in/URSCRecruitment2026_1.html",
@@ -834,29 +967,6 @@
 "relevant": false,
 "first_seen": "2026-12-17",
 "sig": "[\"2026-11-16\", null, null, 1]",
-"changed": "2026-12-17"
-},
-{
-"org": "ISRO",
-"title": "Computer Based Test (CBT) for recruitment of Technician B, HVD-A, LVD-A and SCD-A against the advertisement No. URSC:04:2026 dated 24.10.2026 is scheduled on 31 st December 2026 (Thursday).",
-"url": "https://www.isro.gov.in/URSCRecruitment13.html",
-"unit": "URSC",
-"posted": "2026-10-24",
-"deadline": null,
-"updated": "2026-10-24",
-"posts": null,
-"links": [
-{
-"label": "Details",
-"url": "https://www.isro.gov.in/URSCRecruitment13.html"
-}
-],
-"relevant": false,
-"updates": [
-"Advt No. URSC:04:2026 dated 24.10.2026: The last date for receipt of application and making payment is extended till 20.11.2026 (05.00 PM)."
-],
-"first_seen": "2026-12-17",
-"sig": "[\"2026-10-24\", null, [\"Advt No. URSC:04:2026 dated 24.10.2026: The last date for receipt of application and making payment is extended till 20.11.2026 (05.00 PM).\"], 1]",
 "changed": "2026-12-17"
 },
 {
@@ -1060,6 +1170,27 @@
 },
 {
 "org": "DRDO",
+"title": "DIS, DRDO invites application for engagement of Retired Government officials as Consultant on contract basis",
+"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/dis-drdo-invites-application-engagement-retired-government-officials-consultant",
+"unit": "DIS, DRDO",
+"posted": "2026-12-11",
+"deadline": "2027-01-01",
+"updated": "2026-12-11",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/dis-drdo-invites-application-engagement-retired-government-officials-consultant"
+}
+],
+"relevant": false,
+"advt": "DIS/27014/Admin/Consultants /Level-7/8/2026",
+"first_seen": "2026-12-12",
+"sig": "[\"2026-12-11\", \"2027-01-01\", null, 1]",
+"changed": "2026-12-12"
+},
+{
+"org": "DRDO",
 "title": "DTDF, DRDO invites application for engagement of Retired Government officials as Consultant on contract basis",
 "url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/dtdf-drdo-invites-application-engagement-retired-government-officials",
 "unit": "DTDF, DRDO",
@@ -1117,27 +1248,6 @@
 ],
 "relevant": false,
 "advt": "DHRV/01/60051/Consultant/Level-12/2026",
-"first_seen": "2026-12-12",
-"sig": "[\"2026-12-11\", \"2027-01-01\", null, 1]",
-"changed": "2026-12-12"
-},
-{
-"org": "DRDO",
-"title": "DIS, DRDO invites application for engagement of Retired Government officials as Consultant on contract basis",
-"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/dis-drdo-invites-application-engagement-retired-government-officials-consultant",
-"unit": "DIS, DRDO",
-"posted": "2026-12-11",
-"deadline": "2027-01-01",
-"updated": "2026-12-11",
-"posts": null,
-"links": [
-{
-"label": "Details",
-"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/dis-drdo-invites-application-engagement-retired-government-officials-consultant"
-}
-],
-"relevant": false,
-"advt": "DIS/27014/Admin/Consultants /Level-7/8/2026",
 "first_seen": "2026-12-12",
 "sig": "[\"2026-12-11\", \"2027-01-01\", null, 1]",
 "changed": "2026-12-12"
@@ -1262,7 +1372,7 @@
 "org": "BEL",
 "title": "WALK-IN INTERVIEW FOR ENGAGEMENT OF GRADUATE, DIPLOMA AND ITI APPRENTICES FOR BEL-NAVI MUMBAI UNIT",
 "url": "https://bel-india.in/wp-content/uploads/2026/12/ADV_FINAL_07122026.pdf",
-"unit": "BEL NAVI Mumbai",
+"unit": null,
 "posted": null,
 "deadline": null,
 "updated": null,
@@ -2762,38 +2872,6 @@
 "changed": "2026-11-29"
 },
 {
-"org": "BEL",
-"title": "Selection of Trainee Engineers for Panchkula Unit",
-"url": "https://bel-india.in/wp-content/uploads/2026/11/Trainee-Engineer-Advertisement.pdf",
-"unit": "Panchkula",
-"posted": null,
-"deadline": "2026-12-10",
-"updated": null,
-"posts": null,
-"links": [
-{
-"label": "Advertisement",
-"url": "https://bel-india.in/wp-content/uploads/2026/11/Trainee-Engineer-Advertisement.pdf"
-},
-{
-"label": "Apply",
-"url": "https://jobapply.in/BEL2026PANCHKULATE"
-},
-{
-"label": "Pay fee",
-"url": "https://www.onlinesbi.sbi/sbicollect/icollecthome.htm?corpID=14842"
-},
-{
-"label": "Payment help",
-"url": "https://bel-india.in/wp-content/uploads/2026/11/Instructions-for-making-payment-through-SBI-Collect-1-1.doc"
-}
-],
-"relevant": true,
-"first_seen": "2026-11-29",
-"sig": "[null, \"2026-12-10\", null, 4]",
-"changed": "2026-11-29"
-},
-{
 "org": "BHEL",
 "title": "Recruitment of Medical Professionals - 2027",
 "url": "https://bpl.bhel.com/bplweb_new/careers/recruitment/recruitment.html",
@@ -3406,66 +3484,6 @@
 {
 "label": "Advertisement",
 "url": "https://ongcindia.com/documents/77751/2660534/NATS120126.pdf/bd633176-34fd-e74f-0b47-0b1f07088ab0"
-}
-],
-"relevant": false,
-"first_seen": "2026-11-29",
-"sig": "[null, null, null, 1]",
-"changed": "2026-11-29"
-},
-{
-"org": "ONGC",
-"title": "Final Merit list of shortlisted candidates under NAPS (Advt. No. ONGC/APPR/1/2025, Dated 16.10.2025) - ONGC Mumbai",
-"url": "https://ongcindia.com/documents/77751/2660534/NAPS120126.pdf/a964f8c4-6636-b64f-1bc3-a5af43ae7719",
-"unit": "Apprenticeship",
-"posted": null,
-"deadline": null,
-"updated": null,
-"posts": null,
-"links": [
-{
-"label": "Advertisement",
-"url": "https://ongcindia.com/documents/77751/2660534/NAPS120126.pdf/a964f8c4-6636-b64f-1bc3-a5af43ae7719"
-}
-],
-"relevant": false,
-"first_seen": "2026-11-29",
-"sig": "[null, null, null, 1]",
-"changed": "2026-11-29"
-},
-{
-"org": "ONGC",
-"title": "List of shortlisted candidates for document verification – NAPS (Advt. No. ONGC/APPR/1/2025, Dated 16.10.2025) - Ahmedabad Asset",
-"url": "https://ongcindia.com/documents/77751/2660534/Electrician070126.pdf/fe3124c9-5d0e-7b97-d748-30a0a40405af",
-"unit": "Apprenticeship",
-"posted": null,
-"deadline": null,
-"updated": null,
-"posts": null,
-"links": [
-{
-"label": "Advertisement",
-"url": "https://ongcindia.com/documents/77751/2660534/Electrician070126.pdf/fe3124c9-5d0e-7b97-d748-30a0a40405af"
-}
-],
-"relevant": false,
-"first_seen": "2026-11-29",
-"sig": "[null, null, null, 1]",
-"changed": "2026-11-29"
-},
-{
-"org": "ONGC",
-"title": "List of shortlisted candidates for document verification – NAPS & NATS (Advt. No. ONGC/APPR/1/2025, Dated 16.10.2025) - ONGC Delhi",
-"url": "https://ongcindia.com/documents/77751/2660534/NATS&NAPS2025_22122025.pdf/23d0b6e6-755a-ce9f-f067-d7f9a188ff3a",
-"unit": "Apprenticeship",
-"posted": null,
-"deadline": null,
-"updated": null,
-"posts": null,
-"links": [
-{
-"label": "Advertisement",
-"url": "https://ongcindia.com/documents/77751/2660534/NATS&NAPS2025_22122025.pdf/23d0b6e6-755a-ce9f-f067-d7f9a188ff3a"
 }
 ],
 "relevant": false,
