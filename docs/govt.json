@@ -1,30 +1,30 @@
 {
-"updated": "2026-12-31T08:15+00:00",
+"updated": "2027-01-01T08:42+00:00",
 "orgs": {
 "AAI": {
 "ok": true,
 "count": 0,
-"checked": "2026-12-31"
+"checked": "2027-01-01"
 },
 "ISRO": {
 "ok": true,
 "count": 15,
-"checked": "2026-12-31"
+"checked": "2027-01-01"
 },
 "BEL": {
 "ok": true,
 "count": 8,
-"checked": "2026-12-31"
+"checked": "2027-01-01"
 },
 "HAL": {
-"ok": true,
+"ok": false,
 "count": 4,
 "checked": "2026-12-31"
 },
 "DRDO": {
 "ok": true,
 "count": 12,
-"checked": "2026-12-31"
+"checked": "2027-01-01"
 },
 "BHEL": {
 "ok": false,
@@ -33,21 +33,85 @@
 },
 "NTPC": {
 "ok": true,
-"count": 47,
-"checked": "2026-12-31"
+"count": 40,
+"checked": "2027-01-01"
 },
 "ONGC": {
 "ok": true,
 "count": 46,
-"checked": "2026-12-31"
+"checked": "2027-01-01"
 },
 "SEBI": {
 "ok": true,
 "count": 10,
-"checked": "2026-12-31"
+"checked": "2027-01-01"
 }
 },
 "notices": [
+{
+"org": "DRDO",
+"title": "ARDE, Pune invites online applications from eligible ITI holders for undergoing Apprenticeship training under the Apprenticeship Act 1961",
+"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/arde-pune-invites-online-applications-eligible-iti-holders-undergoing",
+"unit": "ARDE, Pune",
+"posted": "2026-12-09",
+"deadline": "2027-01-01",
+"updated": "2026-12-09",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/arde-pune-invites-online-applications-eligible-iti-holders-undergoing"
+}
+],
+"relevant": true,
+"advt": "ARDE/HRD/NAPS/2027/01",
+"first_seen": "2027-01-01",
+"sig": "[\"2026-12-09\", \"2027-01-01\", null, 1]",
+"changed": "2027-01-01"
+},
+{
+"org": "ISRO",
+"title": "ADVT NO. ISRO:ICRB:01(A-JPA):2026 Dated 27.07.2026: - Zone-wise selection Panels with written test scores",
+"url": "https://www.isro.gov.in/ICRB_Recruitment11.html",
+"unit": "ICRB",
+"posted": "2026-07-27",
+"deadline": null,
+"updated": "2026-07-27",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.isro.gov.in/ICRB_Recruitment11.html"
+}
+],
+"relevant": false,
+"updates": [
+"ADVT NO. ISRO:ICRB:01(A-JPA):2026 Dated 27.07.2026: - Final/Revised Response Sheets for the CBT Held on 21-09-2026 for Assistant/UDC and JPA/Stenographer Posts and Redressal of Objections Received"
+],
+"first_seen": "2027-01-01",
+"sig": "[\"2026-07-27\", null, [\"ADVT NO. ISRO:ICRB:01(A-JPA):2026 Dated 27.07.2026: - Final/Revised Response Sheets for the CBT Held on 21-09-2026 for Assistant/UDC and JPA/Stenographer Posts and Redressal of Objections Received\"], 1]",
+"changed": "2027-01-01"
+},
+{
+"org": "ONGC",
+"title": "List of shortlisted candidates for Secretarial Assistant trade - NAPS (Advt No: ONGC/APPR/1/2026 dated 29.10.2026) ONGC Tel Bhavan, Dehradun",
+"url": "https://ongcindia.com/documents/77751/2659209/result-secretarial-dehradun.pdf/cc20771d-8fd9-3082-61ab-6914f8dd61c6",
+"unit": "Apprenticeship",
+"posted": null,
+"deadline": null,
+"updated": null,
+"posts": null,
+"links": [
+{
+"label": "Advertisement",
+"url": "https://ongcindia.com/documents/77751/2659209/result-secretarial-dehradun.pdf/cc20771d-8fd9-3082-61ab-6914f8dd61c6"
+}
+],
+"relevant": false,
+"first_seen": "2027-01-01",
+"sig": "[null, null, null, 1]",
+"changed": "2027-01-01"
+},
 {
 "org": "ONGC",
 "title": "List of shortlisted candidates for Apprenticeship Training – NAPS/NATS (Advt. No. ONGC/APPR/1/2026 Dated: 29.10.2026) - ONGC Cauvery Basin, Chennai",
@@ -151,7 +215,7 @@
 {
 "org": "NTPC",
 "title": "Recruitment of Assistant Officer (Corporate Communication), Advt.20/26. Online application portal will remain open from 29-12-2026 to 12-01-2027 (till 6 PM). Please keep the required documents ready for upload at the time of application submission.",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=d2ZHSzdiQ2g2YzJOY0VRNGdFc3M0c00ydXhBbjl2YTY3Z3RBOVByU2tBT29iMDZyV1VtNlk1M2RFcE5Ha2M1TUcvSXhRZ0MzSmhhRTNPYVkxZHJLWDVXWk1kRmVZWURZSXoxbFViWEppcGM9OjpIOGR6blM2WUYvbnpxUTA3eit0ZEF3PT0%3D",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=cmNlbVNldXhkVVJidU05VXJZTDA1RkVBQ25CVlkwUHhPSlZlK25vVjdpd2NHbzk5aXhzYmlBRzJ4QnlsUFpwOEpvYW80OTl3TkZ6RTFCaXF4d0hFdmxzbWRaZHpLV1hzcXgrdUVITURLZEU9Ojp1dmtYZ0NDYXMwM1grNnI4QktwL2F3PT0%3D",
 "unit": "Advt 20/26",
 "posted": "2026-12-28",
 "deadline": "2027-01-12",
@@ -160,11 +224,11 @@
 "links": [
 {
 "label": "Advertisement",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=d2ZHSzdiQ2g2YzJOY0VRNGdFc3M0c00ydXhBbjl2YTY3Z3RBOVByU2tBT29iMDZyV1VtNlk1M2RFcE5Ha2M1TUcvSXhRZ0MzSmhhRTNPYVkxZHJLWDVXWk1kRmVZWURZSXoxbFViWEppcGM9OjpIOGR6blM2WUYvbnpxUTA3eit0ZEF3PT0%3D"
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=cmNlbVNldXhkVVJidU05VXJZTDA1RkVBQ25CVlkwUHhPSlZlK25vVjdpd2NHbzk5aXhzYmlBRzJ4QnlsUFpwOEpvYW80OTl3TkZ6RTFCaXF4d0hFdmxzbWRaZHpLV1hzcXgrdUVITURLZEU9Ojp1dmtYZ0NDYXMwM1grNnI4QktwL2F3PT0%3D"
 },
 {
 "label": "Short Ad - English",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=Q21XdXE0MGZqY01VdndtUGlBK2o3Tkk0UGhaL296cGVkL1VyNi9sSWkxUmRPc0Q4b3BBUktKUGEvU21QZmxYS01LUVJWMGUyUjBkRlhTWjlKc0owZE9nT2pjVXpBQmUxWkRYRHdMOGozbU5sYm9zaEJlSGZmWWo4Z3p5UDdraTc6OnNUZTZWdVFvaXhEVFZEbHY2NVJVUUE9PQ%3D%3D"
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=bEVmNkhrMjU2akozOVRNNHozV1I4dDEwQ2xDN1NlcUFyMmJDNVlCSDljNE40Zlp0NzNielVTcWJYTzlGWXVyayt6SGs0UUtWdXA1THRYRzJqREVGWk9reTJMZzRSN09TM3E5U3hiUWw1RGtoREs2SDY0NG5YUjI0VTc0c0NHV1Y6OlJQS0VnL2h1dGtDeUFwd1g3SUU5dVE9PQ%3D%3D"
 },
 {
 "label": "Apply",
@@ -179,7 +243,7 @@
 {
 "org": "NTPC",
 "title": "Associate position for Retired Executives from PSUs/Govt. Organizations to be deployed as Associate in EHS domain, Nuclear Cell, NTPC Ltd.",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=VmRPNURUaHFBc3MvSlpKTzVhc01BU2ZvdUY3bjFHeGpTcVJBcWRRU1hjT0x5OEdxMWVTcnEyL1ordTE0cWVVdVFLWHVvVUZOZHhXbFRKdG5xRmpXTFJUR2RRK0tvektvRjYyQXF1RUdsUS90STR5NUlwOVVXNGswMitVN1dRMGNPZGNCdmNXczlPaFB1QnVVd01rYUdBPT06OnlFUWdUMCs2ZnYvN3A2dURZNmtPY3c9PQ%3D%3D",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=cjJkcURJMGRPVWJxU3pNbEFtUk83ejRPQ2N5dWNCSlhZVjJXRktNVXprSDlPV0wxVm9uZWJicnRLZVZsZ09iVU16NjEzRXNFMSswZjJ5UEx4dHJQU0dWR3FjT3JjVjBnczlsMk96Q1FSWDJ3SVVNUGRrTnRoa2ZLTUFrMVFiTUVEcWNQNC9MN3FHcEEyRk82YVIxaGhRPT06OmkxRmFZTXdIR3cwQWpkWFVRNXIrenc9PQ%3D%3D",
 "unit": null,
 "posted": "2026-12-28",
 "deadline": null,
@@ -188,7 +252,7 @@
 "links": [
 {
 "label": "Advertisement",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=VmRPNURUaHFBc3MvSlpKTzVhc01BU2ZvdUY3bjFHeGpTcVJBcWRRU1hjT0x5OEdxMWVTcnEyL1ordTE0cWVVdVFLWHVvVUZOZHhXbFRKdG5xRmpXTFJUR2RRK0tvektvRjYyQXF1RUdsUS90STR5NUlwOVVXNGswMitVN1dRMGNPZGNCdmNXczlPaFB1QnVVd01rYUdBPT06OnlFUWdUMCs2ZnYvN3A2dURZNmtPY3c9PQ%3D%3D"
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=cjJkcURJMGRPVWJxU3pNbEFtUk83ejRPQ2N5dWNCSlhZVjJXRktNVXprSDlPV0wxVm9uZWJicnRLZVZsZ09iVU16NjEzRXNFMSswZjJ5UEx4dHJQU0dWR3FjT3JjVjBnczlsMk96Q1FSWDJ3SVVNUGRrTnRoa2ZLTUFrMVFiTUVEcWNQNC9MN3FHcEEyRk82YVIxaGhRPT06OmkxRmFZTXdIR3cwQWpkWFVRNXIrenc9PQ%3D%3D"
 }
 ],
 "relevant": false,
@@ -485,7 +549,7 @@
 {
 "org": "NTPC",
 "title": "Associate position for Retired Executives from PSUs/Govt. Organizations to be deployed at CSR/RR function, NTPC Barh.",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=U1VLSjlOWDNXVzRPMFFQNE1MQlB1VkFQR0E4UnI0TzJieENNOXdVNitlUWswdlF4RUxnZGFNVFN6a2hlMUtGbXptbEEwOGc5OEpucDFzV0tXcTgzVUQvYi9qLy9iOXRlRDBOL2RUZGpmN2libFdBa3NXckx6ZUpYYVNKNXFyb2w6OnhOQmxxdy9vaTBXaUVTTVcyMUZ5dXc9PQ%3D%3D",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=RGE1L1Y3RGs4R1B3ZU54cW5iNWR5Uk8wTHVOa01ZaDhZdm1YLzFUUUhCQ1E0bnNJMkZ3WXJtWWJHUUFiZDFrelNEd1NURHBoL0VaNjVrOWJjRzlzai9IbGhCYTBiemVLTWttTDljdjFZMHZSOUkvTG40dE43bWl6bUMzaXhUaUE6OmNmTGdiclB3R1NlRlV5OFRsRWRLVnc9PQ%3D%3D",
 "unit": null,
 "posted": "2026-12-28",
 "deadline": null,
@@ -494,7 +558,7 @@
 "links": [
 {
 "label": "Advertisement",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=U1VLSjlOWDNXVzRPMFFQNE1MQlB1VkFQR0E4UnI0TzJieENNOXdVNitlUWswdlF4RUxnZGFNVFN6a2hlMUtGbXptbEEwOGc5OEpucDFzV0tXcTgzVUQvYi9qLy9iOXRlRDBOL2RUZGpmN2libFdBa3NXckx6ZUpYYVNKNXFyb2w6OnhOQmxxdy9vaTBXaUVTTVcyMUZ5dXc9PQ%3D%3D"
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=RGE1L1Y3RGs4R1B3ZU54cW5iNWR5Uk8wTHVOa01ZaDhZdm1YLzFUUUhCQ1E0bnNJMkZ3WXJtWWJHUUFiZDFrelNEd1NURHBoL0VaNjVrOWJjRzlzai9IbGhCYTBiemVLTWttTDljdjFZMHZSOUkvTG40dE43bWl6bUMzaXhUaUE6OmNmTGdiclB3R1NlRlV5OFRsRWRLVnc9PQ%3D%3D"
 }
 ],
 "relevant": false,
@@ -521,27 +585,6 @@
 "advt": "DRDO/DGMCC/09/01/2026/363",
 "first_seen": "2026-12-25",
 "sig": "[\"2026-12-24\", \"2027-01-13\", null, 1]",
-"changed": "2026-12-28"
-},
-{
-"org": "DRDO",
-"title": "CHESS, Hyderabad invite applications for engagement of Diploma and Graduate Engineers",
-"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/chess-hyderabad-invite-applications-engagement-diploma-and-graduate-engineers",
-"unit": null,
-"posted": "2026-12-10",
-"deadline": "2026-12-31",
-"updated": "2026-12-10",
-"posts": null,
-"links": [
-{
-"label": "Details",
-"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/chess-hyderabad-invite-applications-engagement-diploma-and-graduate-engineers"
-}
-],
-"relevant": true,
-"advt": "CHESS/75/75500/APPR/Advt-4/2026",
-"first_seen": "2026-12-28",
-"sig": "[\"2026-12-10\", \"2026-12-31\", null, 1]",
 "changed": "2026-12-28"
 },
 {
@@ -639,7 +682,7 @@
 {
 "org": "NTPC",
 "title": "Online interviews for the post of Deputy Manager (Electrical) at E4 grade against Advt.10/26 will be conducted tentatively from 31.12.2026. List of provisionally shortlisted candidates along with Interview Schedule is available here.",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=cHRXUEZKKzVRY1ErMnJnK0VqNDVNejdNUkp2djlRZEVRWVpoVUFRQ0JBWnJRTDh1enIyQzVDRUNaUlcxNUxQbkpRNHArL0NiS0N5MFJZVVVyNzBoV0lHM0ZQc1NKZ3hvTS91NEtLbUtnZUl2RlFseEw0S1FuMDNPMGk5RXlOUUJURUIxWHZuZDdib0hwSTZkRGZ3SlgyVTYwTmM2aVlnWno4Nk5RRDlZdS9zPTo6VlVDQU9oaWYwUEZhcUFHNUdibWpBUT09",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=UGRQTHc1bFhIZ3gxMXFHY3Vnc2lEcDAxWXp2Rk43TmFTUGdhYVdrdFRUY3E1U1dEdFhBR1F6S0h1VTNmUGlLd0EwOVFZVHkxNXcrTWltY2JudVhONjM1YmUrSExJNUwrSXM0V1h6K2FRamNtaU1XWmw5enFLUDl3WmZINVdSVktXMndXQzdCSDhmek9LMDFHVHZ2Y3pkTXZ2SDdaWWJxQk9rcUhPdjBVSXowPTo6NkZIR3R3RHhQWndCNGdxT0s2NFJYdz09",
 "unit": null,
 "posted": "2026-12-24",
 "deadline": null,
@@ -648,7 +691,7 @@
 "links": [
 {
 "label": "Online Interview Schedule",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=cHRXUEZKKzVRY1ErMnJnK0VqNDVNejdNUkp2djlRZEVRWVpoVUFRQ0JBWnJRTDh1enIyQzVDRUNaUlcxNUxQbkpRNHArL0NiS0N5MFJZVVVyNzBoV0lHM0ZQc1NKZ3hvTS91NEtLbUtnZUl2RlFseEw0S1FuMDNPMGk5RXlOUUJURUIxWHZuZDdib0hwSTZkRGZ3SlgyVTYwTmM2aVlnWno4Nk5RRDlZdS9zPTo6VlVDQU9oaWYwUEZhcUFHNUdibWpBUT09"
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=UGRQTHc1bFhIZ3gxMXFHY3Vnc2lEcDAxWXp2Rk43TmFTUGdhYVdrdFRUY3E1U1dEdFhBR1F6S0h1VTNmUGlLd0EwOVFZVHkxNXcrTWltY2JudVhONjM1YmUrSExJNUwrSXM0V1h6K2FRamNtaU1XWmw5enFLUDl3WmZINVdSVktXMndXQzdCSDhmek9LMDFHVHZ2Y3pkTXZ2SDdaWWJxQk9rcUhPdjBVSXowPTo6NkZIR3R3RHhQWndCNGdxT0s2NFJYdz09"
 }
 ],
 "relevant": false,
@@ -659,7 +702,7 @@
 {
 "org": "NTPC",
 "title": "Online interviews for the post of Executive (Mechanical) - GNI on fixed term basis against Advt.15/26 will be conducted tentatively on 30.12.2026. List of provisionally shortlisted candidates along with Interview Schedule is available here.",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=UUhheWVwb053NTExVUtDdEEzQ3FLVFJaN0ovTHkybElKKzFxZVozYUZDYnp0UFVqSUxWNFRPQXVQRUVPcnp2SFY0MVBXbG1aeUg3RW9FMzlDdElONm5PZFZNcEJVZ0hnVDNHSlZBeEVQeWNnRmFwUWdZVzdRQStMSFgvN1QxYUNhYU9EUjBtdTZWZ2p2OTY2WlNGRjFrU0ZmN0o2ajU0cnBJeURVUENNOU5rPTo6bk9OQU1TREVHazIxdVdMQjlVWVZKZz09",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=MDRpeWN3Rys4NGJiSXE2eExOek90MEFyb1ZKdm9YWkZXQ2RMU0hPU1NMTmxSSm9BME15amdXMjhtMTVTUjNSd0p4cEFkeHViR1NzQzh0am5IV2VZR2I3S2ZXZjVoUEI4SG9FMHMzcDdyRWQrWFc2VlRQaDJvVmtXZDVsa2JMcTRUWEVjUDdrZlZXNjBNaUJYaHU4U01wNzlpQjgwUFM2TWc1Nk1sL2FZRkhNPTo6dTJuejdHaWdRODFRL2p5WGd6RXpzQT09",
 "unit": null,
 "posted": "2026-12-24",
 "deadline": null,
@@ -668,7 +711,7 @@
 "links": [
 {
 "label": "Online Interview Schedule",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=UUhheWVwb053NTExVUtDdEEzQ3FLVFJaN0ovTHkybElKKzFxZVozYUZDYnp0UFVqSUxWNFRPQXVQRUVPcnp2SFY0MVBXbG1aeUg3RW9FMzlDdElONm5PZFZNcEJVZ0hnVDNHSlZBeEVQeWNnRmFwUWdZVzdRQStMSFgvN1QxYUNhYU9EUjBtdTZWZ2p2OTY2WlNGRjFrU0ZmN0o2ajU0cnBJeURVUENNOU5rPTo6bk9OQU1TREVHazIxdVdMQjlVWVZKZz09"
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=MDRpeWN3Rys4NGJiSXE2eExOek90MEFyb1ZKdm9YWkZXQ2RMU0hPU1NMTmxSSm9BME15amdXMjhtMTVTUjNSd0p4cEFkeHViR1NzQzh0am5IV2VZR2I3S2ZXZjVoUEI4SG9FMHMzcDdyRWQrWFc2VlRQaDJvVmtXZDVsa2JMcTRUWEVjUDdrZlZXNjBNaUJYaHU4U01wNzlpQjgwUFM2TWc1Nk1sL2FZRkhNPTo6dTJuejdHaWdRODFRL2p5WGd6RXpzQT09"
 }
 ],
 "relevant": false,
@@ -679,7 +722,7 @@
 {
 "org": "NTPC",
 "title": "Online interviews for the post of Specialist (Project Management) - GNI on fixed term basis against Advt.16/26 will be conducted tentatively on 30.12.2026. List of provisionally shortlisted candidates along with Interview Schedule is available here.",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=dEhucUdVbkRlUUhSa0c4QmJ6N3YwNUxyTmRBMlFhSWpwNTZTOCtqMzJQaXpsUzVnQlByTGxwWmVja2t0YUsvQ1BrVWV3VDM2MXpNOWdXdEhHV0RXYXFjRzlJTlNJSUllSGJ0RUJ4NnV2S2xoT2J3bXZKVHpaajFDZll2L0tIOUQ3aWdrZjlMT1lST25GNi96Nmt3WDA2ejdZKzN6aXFoN09Xc3p1NklUdHpBPTo6WDJFeTVrcnVzUmNpRnN6b2d4UFl5dz09",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=aWNyeEdTS1oxYSs4akF6Ym92cmRzL0VXNWd4RlgwanVUMFhra1Zzb1ZXZmd4UFRrWTlhK2tPcEw3SndDem13bHlzMVFiRSswNHA2ZVJUclRzWThvZ0F1bVVBdTQwVVV0N1RrektRbTZ0OUY0eVBrOGJSRzVvdGtOeEt2d0ZRVkJZY3RwT2w1Q0ZMU09CaXhhTWwzS2o4NmNRcEd5amEyWUNFemFiYkNYRTlJPTo6ZjVRYUN5Y0gvZjJlU2xPM3ZDaDVYZz09",
 "unit": null,
 "posted": "2026-12-24",
 "deadline": null,
@@ -688,7 +731,7 @@
 "links": [
 {
 "label": "Online Interview Schedule",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=dEhucUdVbkRlUUhSa0c4QmJ6N3YwNUxyTmRBMlFhSWpwNTZTOCtqMzJQaXpsUzVnQlByTGxwWmVja2t0YUsvQ1BrVWV3VDM2MXpNOWdXdEhHV0RXYXFjRzlJTlNJSUllSGJ0RUJ4NnV2S2xoT2J3bXZKVHpaajFDZll2L0tIOUQ3aWdrZjlMT1lST25GNi96Nmt3WDA2ejdZKzN6aXFoN09Xc3p1NklUdHpBPTo6WDJFeTVrcnVzUmNpRnN6b2d4UFl5dz09"
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=aWNyeEdTS1oxYSs4akF6Ym92cmRzL0VXNWd4RlgwanVUMFhra1Zzb1ZXZmd4UFRrWTlhK2tPcEw3SndDem13bHlzMVFiRSswNHA2ZVJUclRzWThvZ0F1bVVBdTQwVVV0N1RrektRbTZ0OUY0eVBrOGJSRzVvdGtOeEt2d0ZRVkJZY3RwT2w1Q0ZMU09CaXhhTWwzS2o4NmNRcEd5amEyWUNFemFiYkNYRTlJPTo6ZjVRYUN5Y0gvZjJlU2xPM3ZDaDVYZz09"
 }
 ],
 "relevant": false,
@@ -699,7 +742,7 @@
 {
 "org": "NTPC",
 "title": "Advt No. 16/26 - FTE",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=UDB2cWJvd2tWN0RUMDBCTlNEekpnR3FySnNlWVozbGhNSkNLZFkxdFBXSlFsTFc0RXkzNGh6L09LdU9iVkppY0p3WlpJMmlsbDNpTFUrZHJxbUJpOWtiTTY3ZGk4OWlCZVZpUyt6ekJCTHc9OjpiWW9YOWZSYzZvYlpzMnJhTmEzajVnPT0%3D",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=RFN2bXZLbmx1bDNVWkZLRXpjekdNV2tVcmdpd2wvclpKckFYMFlESmcrQWEySXE3a0pJR0hvcjBxVi9qVnRYRmpJdi9jQ05hWFhkMTZtZTlXNTRJU25WNXhubzlXU21Ea2RjZys4Yi9WRjg9OjpwUFZwc0Z1NXJvdFBjMFpNNENjdlNRPT0%3D",
 "unit": "Advt 16/26",
 "posted": "2026-11-06",
 "deadline": "2026-11-20",
@@ -708,11 +751,11 @@
 "links": [
 {
 "label": "Advertisement",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=UDB2cWJvd2tWN0RUMDBCTlNEekpnR3FySnNlWVozbGhNSkNLZFkxdFBXSlFsTFc0RXkzNGh6L09LdU9iVkppY0p3WlpJMmlsbDNpTFUrZHJxbUJpOWtiTTY3ZGk4OWlCZVZpUyt6ekJCTHc9OjpiWW9YOWZSYzZvYlpzMnJhTmEzajVnPT0%3D"
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=RFN2bXZLbmx1bDNVWkZLRXpjekdNV2tVcmdpd2wvclpKckFYMFlESmcrQWEySXE3a0pJR0hvcjBxVi9qVnRYRmpJdi9jQ05hWFhkMTZtZTlXNTRJU25WNXhubzlXU21Ea2RjZys4Yi9WRjg9OjpwUFZwc0Z1NXJvdFBjMFpNNENjdlNRPT0%3D"
 },
 {
 "label": "Online Interview Schedule",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=RXVtN1o5NWl5Y0FDd0xScEY3SVBMU3grNG9vOTYyeUVSd1VNZHdsNHNYbW0rSEhmdUxEUDBEc2tYSDF5VVc4SC9oWXY2Q2hwV2EwN204QTlqVFBZL3k0cHUxV1gzdUpwdjRCdG9FWDZCUzQwYThQUWd5OUM2QnM4QWRtenltWWZDZHpQa2N5dHhZY2I3VUlMaUZTeVZXL2Z4WTN6WTZpYU1Lb0RMZHo5QXVnPTo6WlFBYWRhZVZ2THNabGRFREhrN0xrdz09"
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=emFiNk9id1NFV0JSV2xVUlJHNGlZV2ZRNHlwV0ExUjBuVVhDTGo5US9STG5MNkxDcHcvVjNtSWwyN3U1d2pXSXZteHlQSHIrc2RGbnUyNm9zZTdXMWZqWWJHVTQvaFVzVHA4V1Q0L3IzL05nUG8yejYrS3BFVG5qSFhic20wNHJUSjEveHNSNVdvT1gwZjVMcjRBVU9xT0FWMW9FQmUydEoyYlN2Y3dIay9vPTo6Vit4dGlGV2dWT3J6NlFUOVhldERtUT09"
 }
 ],
 "relevant": false,
@@ -723,7 +766,7 @@
 {
 "org": "NTPC",
 "title": "Advt No. 15/26 - FTE",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=a0EveDNUdWJYOEI4bjZySGFwd3Bxd1E2ZERoendsTFFwQmlTNUdLVzhycHFjbUJ1SkpHTUZnenJyaS9BSjJyVHBiWEV1NU5tcDhncTJmMGczMmpMSGNtMG5BVEhEeS9xYk9nNVBGNjFwTlU9OjpTZ1c3TWcvNGE2MVFERlk3d1p3UTdnPT0%3D",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=cTBFZjgxekpiWjU0L0VVTC9FN2hNb0hScVFyTmswTlFWOERkOXdkelBiRSsyeHFPZXhSY0hIL0FDeEQwc09CRGR3c0tIS2RnendlQjFRNStmODVMWU52NWVncXlyb0Q4dW94QlFoVm93SWc9OjpyYWdrOGtUMVF3b21EeXZBTW44WDNBPT0%3D",
 "unit": "Advt 15/26",
 "posted": "2026-10-30",
 "deadline": "2026-11-16",
@@ -732,19 +775,19 @@
 "links": [
 {
 "label": "Advertisement",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=a0EveDNUdWJYOEI4bjZySGFwd3Bxd1E2ZERoendsTFFwQmlTNUdLVzhycHFjbUJ1SkpHTUZnenJyaS9BSjJyVHBiWEV1NU5tcDhncTJmMGczMmpMSGNtMG5BVEhEeS9xYk9nNVBGNjFwTlU9OjpTZ1c3TWcvNGE2MVFERlk3d1p3UTdnPT0%3D"
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=cTBFZjgxekpiWjU0L0VVTC9FN2hNb0hScVFyTmswTlFWOERkOXdkelBiRSsyeHFPZXhSY0hIL0FDeEQwc09CRGR3c0tIS2RnendlQjFRNStmODVMWU52NWVncXlyb0Q4dW94QlFoVm93SWc9OjpyYWdrOGtUMVF3b21EeXZBTW44WDNBPT0%3D"
 },
 {
 "label": "Online Interview Schedule",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=MmVDNUU1NTVEdmI3ckdKdVhDajFLb1ZkZDF3T04yR083S0xYLy9BVUErMEI0c1JJamsvdUpPVWdveDRKRmRrWmRKOEdBOTF1Nnp6RVBsODV1OFpwUkR0c29HbXdWV3ppempmTDdiVFBvRTRzaFQ5WTMvSC94ck1DaDlrYVlLQUp3ZUVPQjFQSEQyTjNEcVZvc2krWEdDd2grK2dWUE1NS0VBM3hPQ243OFVjPTo6d2ZOc1N4ZTYxZllvS2w3ZExSaVFhdz09"
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=cWI4NDRaVFZOVk5rWkw3UVVXNzQrTUNqa1hyY3pnWUp3WjU1dm8rVms2R0pXZFFXem1zNTlqekY2VzJJOVIzTlh5YWNQZlVFbEw4RC9KNmFyUnBQYXZudVdqdzZBVDNNdHZCcklLVjFOSjN4c2tydFBHMVl1YUxlcm1WYTcyWlJubGZaNGVjK0xJbm9ZSml2WnpHODV6UWh2N3lTdDVyRjlPaEtwNGtqRnFNPTo6YTN6N2h4Y0FBWCtlVXFFaXNmdXZOQT09"
 },
 {
 "label": "Online Interview Schedule",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=WHlyRnE0T0hoZW02NlZnN05lS1RUczVRaUlsOHBodWVEVXpqN0gzdDdyQVM2S2lZN0tQWHpQb3FWb0p1UWEwdER6S3QrVGdjbUlTZHV2dkVmeW5XNk1CcDN4aXJKaStVWXNrbC93S29TRkx3VEhJUHJwWXMrZkhKRTJLZlNwdEtPMGs4NHVMSTFRYmo0czNHbGhyOC8yY0ZmRFBjUE5qSEpnNnpXQ2w4MWhnPTo6dzFuVDU3MmpNQmtPS0F4bCtnelpwdz09"
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=bk05cTlKRHJZUVhzbnkwakpDTFZUNnhmNzB1QlFYaE5CRXFNRlM0MlRTOVlic1ZRcVUvZjIrRWJNTTlqQndLQ1ZwdEFXUUJxMjhhYytJa3ArOWgzSjViT3JYeWJKdHJRTDR2cEZIRmRVSU8rNmxncU00bGNIdlYrRGMvUENqVXhueEVhMDBzNVZrdFkzRE5IQWlqSnBGZDR2YzNFRFdKZ0FrSE5EUjNLWTc0PTo6NjFHTStGWnlMZGc1MEFnWnJhVkt6UT09"
 },
 {
 "label": "Online Interview Schedule",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=dzBJT3MzMk1MblhhTFJtcDh0TVpYbTdQczdUREhRRWducFF6Y2Fxbm1hQXVQdXBnQ3ZUWDNCTWtYbFlWY1JhV29wR3Q1VEpDdVhBZU5IWk5KTXV2NWFXVEhseG9PSFQ0UGIvalBMd2c5czhYRmVuU01BNEV1V3BKUi8wOHRDeS9ZcmQyeG1DSzlHUDdzK2wrU2d4SEZZY2M3UWhVM3M1cFg3TXNzMU00Y1JnPTo6emlXdmZJSmhKMmhQNFBjTGxSWG01UT09"
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=ZWkrZUpoc2tQWTk5amZwMVQrNVdBS3Ruc1YrZURVWkFjbmpEMDlQd2NmMlhZcmYramN1UjQyWWNBL1cwMmtxS0htbkY3YUFHbnJ6cFIxMnhGa2R4aHBPR0srVzZhVjI4d25odURHaXcwZHpjd3Y4TTUveS9Xd2pxWXdxSjBvWVlWZitBYThpQ2k5aWFaWXVzb3V6Qm9qd1I4blh4a1pJVElndFlUYWNDeGRVPTo6c1FhUFdiOS9oUWhFQjh4cVY2WjBOdz09"
 }
 ],
 "relevant": false,
@@ -815,7 +858,7 @@
 {
 "org": "NTPC",
 "title": "Recruitment of experienced professionals in Internal Audit on fixed term basis, Advt.19/26. Online application portal will remain open from 24-12-2026 to 07-01-2027 (till 6 PM). Please keep the required documents ready for upload at the time of application submission.",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=b3RMUTBucnNqVDFkS2Y4TEVWWkNuWkZ3eGZlVTk1TGFvdmQ3ZkF5eHdSeVVRdXdpWkJSNW1xa1dHeTMxcklud2JWMU9xUzArbFFvRDZhajMreEtzbnl3U2FjTWN5TlZQTlNRTTdSdVg3czg9OjpaUWIwVFVsYytxQUt4enFPNzlaL0FRPT0%3D",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=TFBGcDB4ZDJ1ZHBHUStuOEt4NmhKR2ZVYVNRZkJKWGYyWm5oZ0RZeHEzdkdIT0grN2haQTY0WjVMbFVYT3JFRGFmVWU0YmpQRWQxUmx3UlFpNjJ3M05FZTNMMEl4dlJaRXRUNGtDVjhRVDg9OjpTQ2RJVE1OUVNvOWFiTm5USHpDUGhnPT0%3D",
 "unit": "Advt 19/26",
 "posted": "2026-12-24",
 "deadline": "2027-01-07",
@@ -824,7 +867,7 @@
 "links": [
 {
 "label": "Advertisement",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=b3RMUTBucnNqVDFkS2Y4TEVWWkNuWkZ3eGZlVTk1TGFvdmQ3ZkF5eHdSeVVRdXdpWkJSNW1xa1dHeTMxcklud2JWMU9xUzArbFFvRDZhajMreEtzbnl3U2FjTWN5TlZQTlNRTTdSdVg3czg9OjpaUWIwVFVsYytxQUt4enFPNzlaL0FRPT0%3D"
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=TFBGcDB4ZDJ1ZHBHUStuOEt4NmhKR2ZVYVNRZkJKWGYyWm5oZ0RZeHEzdkdIT0grN2haQTY0WjVMbFVYT3JFRGFmVWU0YmpQRWQxUmx3UlFpNjJ3M05FZTNMMEl4dlJaRXRUNGtDVjhRVDg9OjpTQ2RJVE1OUVNvOWFiTm5USHpDUGhnPT0%3D"
 },
 {
 "label": "Apply",
@@ -852,7 +895,7 @@
 },
 {
 "label": "Advertisement",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=cGdiYU8yU1VxdmM1VnhkQ1k2UmkwSzhUVkYxbjJBc0VMa2RHb01OL0tmSUZUSFVidy96N1R6VTEvbzlQRzVtelhyWDlsZ21xMXRhYWpxUHVEdDZGZUFYSTU3R2c2RHBIS2pWRW9aWTRMdWM9OjppdlFYQ2JIR3FsOEVJdytFbUtKS0ZRPT0%3D"
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=TEdleTBzTzJWeUUySGJLMlNzZTdnUk9hTUp6UThCUUtBb3lrQnRRdEdLT0xabmgyUWtFdkUxOTJpU1FIaVUwMm5xL1lYTGdzZ0lLZ3JVMnZpaWtzZCtwUXptaGRaQ2ZNSUFPczl5NS92Uzg9Ojo0elQvUERRU3BMb21XSWt6K2F2WnNRPT0%3D"
 }
 ],
 "relevant": false,
@@ -1085,26 +1128,6 @@
 },
 {
 "org": "DRDO",
-"title": "ADRDE, Agra invites eligible candidates for walk-in-interview for award of Junior Research Fellow (JRF)",
-"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/adrde-agra-invites-eligible-candidates-walk-interview-award-junior-research",
-"unit": "ADRDE, Agra",
-"posted": "2026-12-17",
-"deadline": "2027-01-13",
-"updated": "2026-12-17",
-"posts": null,
-"links": [
-{
-"label": "Details",
-"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/adrde-agra-invites-eligible-candidates-walk-interview-award-junior-research"
-}
-],
-"relevant": true,
-"first_seen": "2026-12-18",
-"sig": "[\"2026-12-17\", \"2027-01-13\", null, 1]",
-"changed": "2026-12-18"
-},
-{
-"org": "DRDO",
 "title": "DEBEL, Bengaluru invites applications for the Award of Junior Research Fellow (JRF)",
 "url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/debel-bengaluru-invites-applications-award-junior-research-fellow-jrf",
 "unit": "DEBEL, Bengaluru",
@@ -1122,6 +1145,26 @@
 "advt": "DEBEL/HRD/2/JRF-2/2026",
 "first_seen": "2026-12-18",
 "sig": "[\"2026-12-17\", \"2027-01-07\", null, 1]",
+"changed": "2026-12-18"
+},
+{
+"org": "DRDO",
+"title": "ADRDE, Agra invites eligible candidates for walk-in-interview for award of Junior Research Fellow (JRF)",
+"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/adrde-agra-invites-eligible-candidates-walk-interview-award-junior-research",
+"unit": "ADRDE, Agra",
+"posted": "2026-12-17",
+"deadline": "2027-01-13",
+"updated": "2026-12-17",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/adrde-agra-invites-eligible-candidates-walk-interview-award-junior-research"
+}
+],
+"relevant": true,
+"first_seen": "2026-12-18",
+"sig": "[\"2026-12-17\", \"2027-01-13\", null, 1]",
 "changed": "2026-12-18"
 },
 {
@@ -1234,7 +1277,7 @@
 {
 "org": "NTPC",
 "title": "Online interviews for the post of Executive (Electrical) - GNI on fixed term basis against Advt.15/26 will be conducted tentatively on 22.12.2026. List of provisionally shortlisted candidates along with Interview Schedule is available here.",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=cmZLTEhqRVhjdzI2MzBlaHFDbHdDc1BuQW5NdjQwS3I5anFHencrc1hhd3BnQ0IvVmdkNVNDTzFiMXRuSGYwUmJSZUMvNjZXMWc3emdFVUN2c1lTRmhMb29ZaXV6ajBQQlYyRVBDMGhuenNvbmh2UnV0SDhmM0Y4K3F5RHI1YnhnNWZndE5YelRFaHU0NEhDbHpJMVZTNG1qTzNDT3JOUHNMRTRIRU5WVk5VPTo6ZWlBTUFrSlVSS2RHTlR1eVhNUmRnUT09",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=NUhzRW9TV0w3cUg5dnV6TXFtZUZ0NTBWMGZJc0xPTlM2OTdyM2JUN3VtdDRRR0VKOTQrRjZDdE9JV1B1YWpVMUNsNEJsOXlvRWhkMThqM05iTXVwL2xrbGhJNlFIVVRPQmF6MElYOVpqNUJOZGh6TSs3ZDc2OFZ5azByUE04My9MMjhxRm9NY0ZhKzNXK3RseEVoZTdEdlYrbWc5R25xbC9xUkd4V0FSNDBZPTo6VXU3OERUanBGQndCaURGQWxkWW1BUT09",
 "unit": null,
 "posted": "2026-12-16",
 "deadline": null,
@@ -1243,7 +1286,7 @@
 "links": [
 {
 "label": "Online Interview Schedule",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=cmZLTEhqRVhjdzI2MzBlaHFDbHdDc1BuQW5NdjQwS3I5anFHencrc1hhd3BnQ0IvVmdkNVNDTzFiMXRuSGYwUmJSZUMvNjZXMWc3emdFVUN2c1lTRmhMb29ZaXV6ajBQQlYyRVBDMGhuenNvbmh2UnV0SDhmM0Y4K3F5RHI1YnhnNWZndE5YelRFaHU0NEhDbHpJMVZTNG1qTzNDT3JOUHNMRTRIRU5WVk5VPTo6ZWlBTUFrSlVSS2RHTlR1eVhNUmRnUT09"
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=NUhzRW9TV0w3cUg5dnV6TXFtZUZ0NTBWMGZJc0xPTlM2OTdyM2JUN3VtdDRRR0VKOTQrRjZDdE9JV1B1YWpVMUNsNEJsOXlvRWhkMThqM05iTXVwL2xrbGhJNlFIVVRPQmF6MElYOVpqNUJOZGh6TSs3ZDc2OFZ5azByUE04My9MMjhxRm9NY0ZhKzNXK3RseEVoZTdEdlYrbWc5R25xbC9xUkd4V0FSNDBZPTo6VXU3OERUanBGQndCaURGQWxkWW1BUT09"
 }
 ],
 "relevant": false,
@@ -1303,7 +1346,7 @@
 {
 "org": "NTPC",
 "title": "Result of Interviews for the posts advertised against Advt 14/26 (OBC SRD)",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=eGhhbWprNkNvWmRiVnAxSU5MTk5icmZmdFgwd3h4Y05rN0tRNmUyQU0raEExbk4zOStpUFNyWllzWHUwcWdQdndPMzd5Mmt4alRrRmtnYzlVWXV0Q3JIdkxxN0pjdWg4cUhQU3ErZDlDNTVZV0JIYlNXYlBMcjI3RzZuRFZoVEJZbmZ2OXVwYWJGQjZicHpWOVZmay93PT06OlR4cHJ3c043bVIvcDdINmQ4N2NpWmc9PQ%3D%3D",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=ZVpHVTBPL0NVV3NMMHk2K0lKS0o5cjZDYjlhRktlUFl1NEIrSGlRdE1HMVpiSDdSbVlSc0wrL1QxcmF2aHNJM3F5NVRzdDh0cGpOR052eG5ZUE84aHV4Mm1WMTRvSHZrRHE1eSt3Tk5meDhia1RxaGcxZ0VlbWtrYUVtQTVHdTI1VjhlWWVCZjYxZjJDbVRmWFR4OUxRPT06OjlTUmlzcGxGSFhJRk8yR3ltSTA3VWc9PQ%3D%3D",
 "unit": null,
 "posted": "2026-12-15",
 "deadline": null,
@@ -1312,11 +1355,11 @@
 "links": [
 {
 "label": "Deputy Manager (Civil Const.)",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=eGhhbWprNkNvWmRiVnAxSU5MTk5icmZmdFgwd3h4Y05rN0tRNmUyQU0raEExbk4zOStpUFNyWllzWHUwcWdQdndPMzd5Mmt4alRrRmtnYzlVWXV0Q3JIdkxxN0pjdWg4cUhQU3ErZDlDNTVZV0JIYlNXYlBMcjI3RzZuRFZoVEJZbmZ2OXVwYWJGQjZicHpWOVZmay93PT06OlR4cHJ3c043bVIvcDdINmQ4N2NpWmc9PQ%3D%3D"
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=ZVpHVTBPL0NVV3NMMHk2K0lKS0o5cjZDYjlhRktlUFl1NEIrSGlRdE1HMVpiSDdSbVlSc0wrL1QxcmF2aHNJM3F5NVRzdDh0cGpOR052eG5ZUE84aHV4Mm1WMTRvSHZrRHE1eSt3Tk5meDhia1RxaGcxZ0VlbWtrYUVtQTVHdTI1VjhlWWVCZjYxZjJDbVRmWFR4OUxRPT06OjlTUmlzcGxGSFhJRk8yR3ltSTA3VWc9PQ%3D%3D"
 },
 {
 "label": "Deputy Manager (C&I Erection)",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=Tk80QUI1dC94cUZiR3VPTjVEbVhEaDM2ZGZEaTBzTTZCOEZXeG9pb1lrWkZMT0kxZXJ4MGM3bTR2UXdyR1ZIQ3NiOW85a1pleU4xOHZ4aGNNRDc2MlFHWk9lOVlsWkc0T1RDWlhnZnNpMEZoYUJaa2I0emFlaTNJc3NYV3RhS05SUDFLdzRmbEJ3OVN0czZiNlB0dENBPT06OjNWUHlCNmRGRUtXWmN0amFWeno2OXc9PQ%3D%3D"
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=TlR5S0NlYTZTcGZQdW9xY0k0ZHVyRmRJSVZoS2VuaUlQclZIY0JGYzhSdEc2QWF3eWQ0dmZ5cmFDYzBUbjV1TlNWcXFIUXdwNFRtdExnNmNQUHpkdkxjR0ZKYmNibllRcUROV2ExM2xFanpXM083L3NuVFJnZ3o2SXZrcTgzUHdFcFB0RTRkam1XU29nVzh4RU5DVG53PT06Ok5Ra3JnZDhYbE5ybDVqWWVscS90ZVE9PQ%3D%3D"
 }
 ],
 "relevant": false,
@@ -1368,7 +1411,7 @@
 {
 "org": "NTPC",
 "title": "Online interviews for the post of Executive (Civil) - GNI on fixed term basis against Advt.15/26 will be conducted tentatively on 17.12.2026 and 18.12.2026. List of provisionally shortlisted candidates along with Interview Schedule is available here.",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=dzlGV2FLZWFFMUxBR0cybmEwNzV0WVJlTHY2ZTM1cnZWQ1ZFMGhiYnA4WG14Y3RTOUtodzVEcFI5QitjQ2JLL245dE12T21UWGZPTHJqcnNSdi9mRHYyOTh4MDdxTy9MUG1mdHpOOTcvY3A5T2Y0SGZaMWNLVzhKdkhTbG9mdjl0aWhtZUUvK1g0aGsvaDlGUGRqRlZuWEZZbmc1eGJPS2p5KytnZU8wWFRRPTo6V05mSllBcE9xcnBjNTZWYTdEYmdSQT09",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=SjFrSzVIdjloU1dESGpPSEpEMERwQ3VrdlNRWGo4M2lROVdnNzVIQ2hTck8ycE1iSFBvUStmTmdxZjZKZExKLzNVZGd0c3dzV1ZsbTR2N3A0bElIT2RPR3puL0V2dG1PUWZ4MW1Ud2k5T1NZbENZblduU3hVc0hXUzhDdXlEZnJrTUl4cFIzKzZicDdSMVhLOGZPcXhhSEduYTJZTjRVSzhmQUpzQTN2TnpnPTo6N3Q2dE5uMHhLTDk0K1NTb3VWWFdUZz09",
 "unit": null,
 "posted": "2026-12-11",
 "deadline": null,
@@ -1377,13 +1420,34 @@
 "links": [
 {
 "label": "Online Interview Schedule",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=dzlGV2FLZWFFMUxBR0cybmEwNzV0WVJlTHY2ZTM1cnZWQ1ZFMGhiYnA4WG14Y3RTOUtodzVEcFI5QitjQ2JLL245dE12T21UWGZPTHJqcnNSdi9mRHYyOTh4MDdxTy9MUG1mdHpOOTcvY3A5T2Y0SGZaMWNLVzhKdkhTbG9mdjl0aWhtZUUvK1g0aGsvaDlGUGRqRlZuWEZZbmc1eGJPS2p5KytnZU8wWFRRPTo6V05mSllBcE9xcnBjNTZWYTdEYmdSQT09"
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=SjFrSzVIdjloU1dESGpPSEpEMERwQ3VrdlNRWGo4M2lROVdnNzVIQ2hTck8ycE1iSFBvUStmTmdxZjZKZExKLzNVZGd0c3dzV1ZsbTR2N3A0bElIT2RPR3puL0V2dG1PUWZ4MW1Ud2k5T1NZbENZblduU3hVc0hXUzhDdXlEZnJrTUl4cFIzKzZicDdSMVhLOGZPcXhhSEduYTJZTjRVSzhmQUpzQTN2TnpnPTo6N3Q2dE5uMHhLTDk0K1NTb3VWWFdUZz09"
 }
 ],
 "relevant": false,
 "first_seen": "2026-12-13",
 "sig": "[\"2026-12-11\", null, null, 1]",
 "changed": "2026-12-13"
+},
+{
+"org": "DRDO",
+"title": "DHR&V, DRDO invites application for engagement of Retired Government officials as Consultant on contract basis",
+"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/dhrv-drdo-invites-application-engagement-retired-government-officials",
+"unit": "DHR&V, DRDO",
+"posted": "2026-12-11",
+"deadline": "2027-01-01",
+"updated": "2026-12-11",
+"posts": null,
+"links": [
+{
+"label": "Details",
+"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/dhrv-drdo-invites-application-engagement-retired-government-officials"
+}
+],
+"relevant": false,
+"advt": "DHRV/01/60051/Consultant/Level-12/2026",
+"first_seen": "2026-12-12",
+"sig": "[\"2026-12-11\", \"2027-01-01\", null, 1]",
+"changed": "2026-12-12"
 },
 {
 "org": "DRDO",
@@ -1449,30 +1513,9 @@
 "changed": "2026-12-12"
 },
 {
-"org": "DRDO",
-"title": "DHR&V, DRDO invites application for engagement of Retired Government officials as Consultant on contract basis",
-"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/dhrv-drdo-invites-application-engagement-retired-government-officials",
-"unit": "DHR&V, DRDO",
-"posted": "2026-12-11",
-"deadline": "2027-01-01",
-"updated": "2026-12-11",
-"posts": null,
-"links": [
-{
-"label": "Details",
-"url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/dhrv-drdo-invites-application-engagement-retired-government-officials"
-}
-],
-"relevant": false,
-"advt": "DHRV/01/60051/Consultant/Level-12/2026",
-"first_seen": "2026-12-12",
-"sig": "[\"2026-12-11\", \"2027-01-01\", null, 1]",
-"changed": "2026-12-12"
-},
-{
 "org": "NTPC",
 "title": "Shortlisting for online document verification for the post of EET (Mining)-2025 through GATE 2025 (Advt. 7A/26)",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=YWNsd1hxaFA2ckUzR3JhUmkrUkszckJvd3crRWpQQytLc3doM3M3dWM4dTJTMjdIU2VXc01rQjdlK08rNXlOSzZOVkhJcGZtSnpsSXNwWkliNnhEcFBWa2FoRllPUmxraDQ1SXhMOGRob3VSUWlsVExock9JNStRdGJaQXptc2xwcHYyWEI4S1p6Q01yNGVMNW0rTVNBPT06Om12ckt4dzg0WmhDRExvVjVrLy9Db2c9PQ%3D%3D",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=YTZNOG1qUjd3UTdqS1l0NFBnZlRoSnFjMlBTa0tIMnlucXhEaE1sYTFPZGNXTGFXRllQWnRzL2JKVkx4SHFHZlNRcnhrYnRwc2t4SmFrZTNBNm1LUGNtMEhtRzFrTGpQbWhuK2ZORFV3S1J2UDN4MkZ3dEdIc0JQQ0tBRnluWjV0NVoram1HZnZvd1NXcGtGN0xBMzFnPT06OmxRYzhlNWZaSUd5VEtONXJ6elRwNUE9PQ%3D%3D",
 "unit": null,
 "posted": "2026-12-06",
 "deadline": null,
@@ -1481,7 +1524,7 @@
 "links": [
 {
 "label": "Shortlist & Cutoff",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=YWNsd1hxaFA2ckUzR3JhUmkrUkszckJvd3crRWpQQytLc3doM3M3dWM4dTJTMjdIU2VXc01rQjdlK08rNXlOSzZOVkhJcGZtSnpsSXNwWkliNnhEcFBWa2FoRllPUmxraDQ1SXhMOGRob3VSUWlsVExock9JNStRdGJaQXptc2xwcHYyWEI4S1p6Q01yNGVMNW0rTVNBPT06Om12ckt4dzg0WmhDRExvVjVrLy9Db2c9PQ%3D%3D"
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=YTZNOG1qUjd3UTdqS1l0NFBnZlRoSnFjMlBTa0tIMnlucXhEaE1sYTFPZGNXTGFXRllQWnRzL2JKVkx4SHFHZlNRcnhrYnRwc2t4SmFrZTNBNm1LUGNtMEhtRzFrTGpQbWhuK2ZORFV3S1J2UDN4MkZ3dEdIc0JQQ0tBRnluWjV0NVoram1HZnZvd1NXcGtGN0xBMzFnPT06OmxRYzhlNWZaSUd5VEtONXJ6elRwNUE9PQ%3D%3D"
 }
 ],
 "relevant": true,
@@ -1492,7 +1535,7 @@
 {
 "org": "NTPC",
 "title": "Shortlisting for online document verification for the post of Assistant Chemist Trainee against Advt. no 09/26.",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=RWlUTXhwRGhDZ1hPdk5qNjlwc2ZlN09LZDNyNmIvRWxndVVSWUFIeGp6M3ZHWVpMcVpTMTJmQ3o4TlUrY3dnUFV0VmtoTjAxWDdmZGhlSEN2b0Q2RmJKVDVITVNGQzU1dHNVRGRucnNkcUhHYml0TUU1QUZ3WVJsY3JMeGQyOXc0RlV3VXpXUWhzaEw0VTVNOXlnMDBBPT06OmJUZnByYjFaQnZwRjZhNjY4RW1xQUE9PQ%3D%3D",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=UkFKTElnc2MvVUJITkNSS1JmTGZBRXh3Mk1MSEhBTUhIU2ZrcVJEaFB2b1ZoT2Y1cGM4Zk9TZmFpSlFVVHoxMFlOWXNhM0NhckhLKytydDJBM0x1RHpkQ2lXbDRVdUN5ejNnTWJjS1hjUlFpSm1PTXhTUjhSV3VTajlCQ09MK2hYckdvUVFwbUR0RGl6ZTFGWm10M013PT06OnlRb1lLV2JOUThYYkk2bXZzaE8wR1E9PQ%3D%3D",
 "unit": null,
 "posted": "2026-12-05",
 "deadline": null,
@@ -1501,7 +1544,7 @@
 "links": [
 {
 "label": "List of Shortlisted Candidates",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=RWlUTXhwRGhDZ1hPdk5qNjlwc2ZlN09LZDNyNmIvRWxndVVSWUFIeGp6M3ZHWVpMcVpTMTJmQ3o4TlUrY3dnUFV0VmtoTjAxWDdmZGhlSEN2b0Q2RmJKVDVITVNGQzU1dHNVRGRucnNkcUhHYml0TUU1QUZ3WVJsY3JMeGQyOXc0RlV3VXpXUWhzaEw0VTVNOXlnMDBBPT06OmJUZnByYjFaQnZwRjZhNjY4RW1xQUE9PQ%3D%3D"
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=UkFKTElnc2MvVUJITkNSS1JmTGZBRXh3Mk1MSEhBTUhIU2ZrcVJEaFB2b1ZoT2Y1cGM4Zk9TZmFpSlFVVHoxMFlOWXNhM0NhckhLKytydDJBM0x1RHpkQ2lXbDRVdUN5ejNnTWJjS1hjUlFpSm1PTXhTUjhSV3VTajlCQ09MK2hYckdvUVFwbUR0RGl6ZTFGWm10M013PT06OnlRb1lLV2JOUThYYkk2bXZzaE8wR1E9PQ%3D%3D"
 }
 ],
 "relevant": true,
@@ -1512,7 +1555,7 @@
 {
 "org": "NTPC",
 "title": "Online interviews for the post of Deputy Manager (Civil Construction) against Advt. 14/26 will be conducted tentatively on 11.12.2026. List of provisionally shortlisted candidates along with Interview Schedule is available here.",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=Qms4b0VCaldvQ0pRMkJFWXdrVkFzUzFHd3JibGc0RGx3YjJ2T2dmd3J0bmlaREk1MVg2S0puejlYSzRCbmM3d3dsNnBMLzNQcmxtZEZUMDR1WThpVzRUSjRyOWViTHhDL0l2bXdzMjRVeHN2dENDdWR5L0t6c0E1aXBJNWlYVzl0Qm04WmpBWlV6RUx5clorcVZ4V1R3PT06OlArR1daS1h2Q0ZRUWRWeDFGb0w0RWc9PQ%3D%3D",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=YjE2WnRVRDdBQmFFUlArbzVnU2g0MFE5NzhOUlRjS290c1lUR3ZhTXZGbVpCbmp1MGZpaGtTV3lkM1BoNUsxclhpZThSWFBWSElYL1VWbERvbHFFeWhKdnlyTGZGUk9xTHFBc25qREhPSlRXYk9Tb2NQczhIc0RqdXE4bXh5cmdNYlUxWVNFbjNtVGxCelJEUWZmb0JBPT06OmNSTjI0dEJ0cm5KdU5UOU9heW9uTHc9PQ%3D%3D",
 "unit": null,
 "posted": "2026-12-05",
 "deadline": null,
@@ -1521,7 +1564,7 @@
 "links": [
 {
 "label": "Online Interview Schedule_Civil Const.",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=Qms4b0VCaldvQ0pRMkJFWXdrVkFzUzFHd3JibGc0RGx3YjJ2T2dmd3J0bmlaREk1MVg2S0puejlYSzRCbmM3d3dsNnBMLzNQcmxtZEZUMDR1WThpVzRUSjRyOWViTHhDL0l2bXdzMjRVeHN2dENDdWR5L0t6c0E1aXBJNWlYVzl0Qm04WmpBWlV6RUx5clorcVZ4V1R3PT06OlArR1daS1h2Q0ZRUWRWeDFGb0w0RWc9PQ%3D%3D"
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=YjE2WnRVRDdBQmFFUlArbzVnU2g0MFE5NzhOUlRjS290c1lUR3ZhTXZGbVpCbmp1MGZpaGtTV3lkM1BoNUsxclhpZThSWFBWSElYL1VWbERvbHFFeWhKdnlyTGZGUk9xTHFBc25qREhPSlRXYk9Tb2NQczhIc0RqdXE4bXh5cmdNYlUxWVNFbjNtVGxCelJEUWZmb0JBPT06OmNSTjI0dEJ0cm5KdU5UOU9heW9uTHc9PQ%3D%3D"
 }
 ],
 "relevant": false,
@@ -1552,7 +1595,7 @@
 {
 "org": "NTPC",
 "title": "Recruitment of experienced professionals in Finance, Advt.18/26. Online application portal will remain open from 19-11-2026 to 03-12-2026 (till 6 PM). Please keep the required documents ready for upload at the time of application submission.",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=WnNOS25VaGw2M0Q2UlJLbk11UFpDanFHaEx0Y1hwNnhYYmNCa0NLN2NBclg0VWludkt4U0d5d2NQeXA3enNKTzZTK0xjbWlFaHhVQzh1K2wvMG5BckNmWlFSQVlUN2kvWWREWU5CbkJ6bVU9OjpTUGFKTXFzR2dZOERCZUVXUmJMWG53PT0%3D",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=d3FsbXN4U1FYTEdRUEIyNGtSRXNaUVpiTXNoSGdNZEtVYmNIYUx0NnJRUEkrcGxLeFZqZHZ0VE9ieDBrYVhScVlSUkdLRFRrajdUSFdmK2lSY1ZXT0FGQVpSNVlkMTlXU2cxVDNGTTJQcUk9OjpxQmg1OEVDZDQ0VCs0angwNnM2MFVRPT0%3D",
 "unit": "Advt 18/26",
 "posted": "2026-11-19",
 "deadline": "2026-12-03",
@@ -1561,11 +1604,11 @@
 "links": [
 {
 "label": "Advertisement",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=WnNOS25VaGw2M0Q2UlJLbk11UFpDanFHaEx0Y1hwNnhYYmNCa0NLN2NBclg0VWludkt4U0d5d2NQeXA3enNKTzZTK0xjbWlFaHhVQzh1K2wvMG5BckNmWlFSQVlUN2kvWWREWU5CbkJ6bVU9OjpTUGFKTXFzR2dZOERCZUVXUmJMWG53PT0%3D"
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=d3FsbXN4U1FYTEdRUEIyNGtSRXNaUVpiTXNoSGdNZEtVYmNIYUx0NnJRUEkrcGxLeFZqZHZ0VE9ieDBrYVhScVlSUkdLRFRrajdUSFdmK2lSY1ZXT0FGQVpSNVlkMTlXU2cxVDNGTTJQcUk9OjpxQmg1OEVDZDQ0VCs0angwNnM2MFVRPT0%3D"
 },
 {
 "label": "Short Ad",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=ZEd2VzA2TGgyVm1qTWVMSU5MVS92ejhrSWIxTkVrRFcwWWJQM2lNZVAxbk85MHBpbEluZ3U3SXplRFFvUUovNDluQXl4b2NEZTIwUlpKWkxUQmQzVVFFaDdhSlJ0bkZ5aitHUHZTQkxOdnc9OjpFMEVVN2J0R3JaN1liZFNMZkNGcGJnPT0%3D"
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=U09xQzcrNFFaN1g2V0dsSVRKd05hN0hBeHd4SUtBZHJiTGU0L0ZrUGV5VFRONDBqeG1qdGxrM1pxK2w5d0dUcEtlTmdsZWVCL2U0VG5FSUowUHAvbWVnbDdoTTNFQTdKUW16eitvenJtR0k9OjpLdkVMRGVGV1VRbVpTS0NCYVQ3NDlBPT0%3D"
 }
 ],
 "relevant": false,
@@ -1576,7 +1619,7 @@
 {
 "org": "NTPC",
 "title": "Interviews for the post of Deputy Manager (C and I) against Advt. 10/26 will be conducted from 07.12.2026 (tentatively). List of provisionally shortlisted candidates along with Interview Schedule is available here.",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=WmE3bUFidDhFQ0sxSGpNamRhM212czdQQjFIMEZvT3RGNzdEWlIvUUZSSjQ5dmNJZVlkeGo0WlR3UjVaWXdFbkJDS0tIQU4vNTVDSnFFQ0VLMCtqNXI2dkMvczAwUDZiK0FXdk1SMkVmdDF5aE5KNStaVUxpemM3bmVjSVg0YVZRL0dubkwvZCtpekpneUNsYTFONG9RPT06OlEvaVRJWEY0UW1WUUxPeHQ4d1Q4VXc9PQ%3D%3D",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=bGhYbnRyc21NODZLZ1o5WE4wTVllMW5NaGZGbFlZRWRKRVNUTHBmdTYxdUs1ZDRqc3pNZDBCM2pjZjlhTDhhUVowelZjNjFrUGFHVjNya3VPbHZobzlKRHIvUDltVnVJdWdGajIwNld4cXk1MVdIdnlFQjNUU1dtL2ZWNVZtVEFrMFNvTngzMm8ybkR4cHZ0cGxyb2xnPT06Oi84d2pBbDUrMHBpSnFWUTQ5eURmUFE9PQ%3D%3D",
 "unit": null,
 "posted": "2026-12-01",
 "deadline": null,
@@ -1585,7 +1628,7 @@
 "links": [
 {
 "label": "Online Interview Schedule",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=WmE3bUFidDhFQ0sxSGpNamRhM212czdQQjFIMEZvT3RGNzdEWlIvUUZSSjQ5dmNJZVlkeGo0WlR3UjVaWXdFbkJDS0tIQU4vNTVDSnFFQ0VLMCtqNXI2dkMvczAwUDZiK0FXdk1SMkVmdDF5aE5KNStaVUxpemM3bmVjSVg0YVZRL0dubkwvZCtpekpneUNsYTFONG9RPT06OlEvaVRJWEY0UW1WUUxPeHQ4d1Q4VXc9PQ%3D%3D"
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=bGhYbnRyc21NODZLZ1o5WE4wTVllMW5NaGZGbFlZRWRKRVNUTHBmdTYxdUs1ZDRqc3pNZDBCM2pjZjlhTDhhUVowelZjNjFrUGFHVjNya3VPbHZobzlKRHIvUDltVnVJdWdGajIwNld4cXk1MVdIdnlFQjNUU1dtL2ZWNVZtVEFrMFNvTngzMm8ybkR4cHZ0cGxyb2xnPT06Oi84d2pBbDUrMHBpSnFWUTQ5eURmUFE9PQ%3D%3D"
 }
 ],
 "relevant": false,
@@ -1639,7 +1682,7 @@
 {
 "org": "NTPC",
 "title": "Online interviews for the post of Assistant Manager (Operation/Maintenance) -Mechanical against Advt.13/26 Special Recruitment Drive will be conducted tentatively on 04.12.2026. List of provisionally shortlisted candidates along with Interview Schedule is available here.",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=dkhrdDR4Q1JKWEd6SExQcUs0T2xwMnhJMWRlcmJRakJQdHdrOFdtam41eDJWaEdmZXAySU9WNUFQdE51QXhUOU9JbzlmVEZCbnVJeFpNaWM1YUlyUWxzRTFlUUE0U05xNm41enM5aHVRWmZqYUZDdCs5K2QrNGRkQXg0dHZPNzFNOEtmMUZBaGVFalRhK2t2eXk4b090M21QV1Z3NG9JU3dEQ2Z6NURlTXFZPTo6Y0pLMmJ2SUNyOWpCMTEvaWdOZUNUdz09",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=enBSeWxJUzEveXYzVnJxMXYwalpYd3ZoZ29rWWdpUXFiNTZIajJwcnZLY1NzaGFiSktLQUxLSTB4clJDc3JpUWtJSlNqaW1vWTlwekJVb21DQzlkMFh0NGdFTnBDSnVkZm9oY1QrVm1mSWE2YXpERTR4S2FsZDFWQmFFTFRiNXN2bmxwOFkzVHJhc1dNcnRPeGx0YlNtTkg5NWtCTW1paEpSWEJlS2hZbVM4PTo6UVEwbXJMb2lSQmhvVXVVQ05ady9MZz09",
 "unit": null,
 "posted": "2026-11-27",
 "deadline": null,
@@ -1648,7 +1691,7 @@
 "links": [
 {
 "label": "Online Interview Schedule",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=dkhrdDR4Q1JKWEd6SExQcUs0T2xwMnhJMWRlcmJRakJQdHdrOFdtam41eDJWaEdmZXAySU9WNUFQdE51QXhUOU9JbzlmVEZCbnVJeFpNaWM1YUlyUWxzRTFlUUE0U05xNm41enM5aHVRWmZqYUZDdCs5K2QrNGRkQXg0dHZPNzFNOEtmMUZBaGVFalRhK2t2eXk4b090M21QV1Z3NG9JU3dEQ2Z6NURlTXFZPTo6Y0pLMmJ2SUNyOWpCMTEvaWdOZUNUdz09"
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=enBSeWxJUzEveXYzVnJxMXYwalpYd3ZoZ29rWWdpUXFiNTZIajJwcnZLY1NzaGFiSktLQUxLSTB4clJDc3JpUWtJSlNqaW1vWTlwekJVb21DQzlkMFh0NGdFTnBDSnVkZm9oY1QrVm1mSWE2YXpERTR4S2FsZDFWQmFFTFRiNXN2bmxwOFkzVHJhc1dNcnRPeGx0YlNtTkg5NWtCTW1paEpSWEJlS2hZbVM4PTo6UVEwbXJMb2lSQmhvVXVVQ05ady9MZz09"
 }
 ],
 "relevant": false,
@@ -1694,7 +1737,7 @@
 {
 "org": "NTPC",
 "title": "Online interviews for the post of Deputy Manager (C and I Erection) against Advt. 14/26 will be conducted tentatively on 25.11.2026. List of provisionally shortlisted candidates along with Interview Schedule is available here.",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=TGs1TkpmR1ExUzU1T3c4eEZzV2dRUlpOMXZzNkptNHJjK1JjWVU1dXBBd3ZORnlncW9LcjdWL3F0d1RuT0dFT3ZhZWQ1eXkvVUtlKzZOcE9FMjViU1hyWGowVkVaMUxTdEdzMDlxRmlTRTVWQTFsLzVJQnpOOThoY2tYMzZuSjBpWkRhaHB4U0JlRlRRSGVkRHg0d3kwdzhjRXVsS0piVFRlWVp5QS8vZEtRPTo6WUh4dG9CWnJPN2RIRlMwckVQYUc2dz09",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=ejF6YStQL3ZRcW4rcHZxeWlUZWEwdnhlSWtwbExjVVFlK2w3dzEwcndtdzlIZHdLTDd4UjRuQzExYjRid2c1WWUzM2xGcUpmQ2Y3eTY0MUw4WXNXN01ta05OMzhnMXZTcEpGemhQZUg2SUd2VHJWb3ZCanY0Zm1NUlQvZ1B6eHNNNmlJdTMyZzlwbFlJZmlYZHRwZStJQ3g0RkYrRkdlZCs3MHRRZUw2TjlVPTo6dVc1VmoxZEM2L3RPNFBSd2NrejFSZz09",
 "unit": null,
 "posted": "2026-11-20",
 "deadline": null,
@@ -1703,7 +1746,7 @@
 "links": [
 {
 "label": "Online Interview Schedule",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=TGs1TkpmR1ExUzU1T3c4eEZzV2dRUlpOMXZzNkptNHJjK1JjWVU1dXBBd3ZORnlncW9LcjdWL3F0d1RuT0dFT3ZhZWQ1eXkvVUtlKzZOcE9FMjViU1hyWGowVkVaMUxTdEdzMDlxRmlTRTVWQTFsLzVJQnpOOThoY2tYMzZuSjBpWkRhaHB4U0JlRlRRSGVkRHg0d3kwdzhjRXVsS0piVFRlWVp5QS8vZEtRPTo6WUh4dG9CWnJPN2RIRlMwckVQYUc2dz09"
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=ejF6YStQL3ZRcW4rcHZxeWlUZWEwdnhlSWtwbExjVVFlK2w3dzEwcndtdzlIZHdLTDd4UjRuQzExYjRid2c1WWUzM2xGcUpmQ2Y3eTY0MUw4WXNXN01ta05OMzhnMXZTcEpGemhQZUg2SUd2VHJWb3ZCanY0Zm1NUlQvZ1B6eHNNNmlJdTMyZzlwbFlJZmlYZHRwZStJQ3g0RkYrRkdlZCs3MHRRZUw2TjlVPTo6dVc1VmoxZEM2L3RPNFBSd2NrejFSZz09"
 }
 ],
 "relevant": false,
@@ -1714,7 +1757,7 @@
 {
 "org": "NTPC",
 "title": "Online interviews for the post of Assistant Officer (Safety) against Advt.13/26 Special Recruitment Drive will be conducted tentatively on 23.11.2026. List of provisionally shortlisted candidates along with Interview Schedule is available here.",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=bzdQcGhlYnNNa203Z2dtMmIzM1h6elBEQkEwd1gzRDdhL2grWkx5cXJNdWFIcFhjRVBFcTFwcmpOS3hSRE9CKytzVGZWU0RzaXhrV3Ayc1BURUJQeUhhbkZJRHZTOUdxUmo3MnZGcVFQcDFBcW5lR0I2UENrTEd5aTN2c2hTN2g2dWJzUWxKWnUzNndidFl1UWkzTm93eVhNeW1FZmJXdGU3aTZ1Qkhoam8wPTo6eUxiSFBzVU11SnVlb0VOcDRqNE5RUT09",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=OXIrc3FudWdnejg5QmhhelJLRVFiSFAybVNyeERaQzIwZWF3aFhPVnczTXNyUEFWaUFpT294UWw3dk4wY1gxbTFXQ0F5eDFCQUtyZGZ1dVNwMVZXYU9WMmVmM3JiQklnWFRGbzZJS2l1NmVKRWFtZ0RUOHdlWFlCSjBuQXhQZ3J6SHJsWS9tQm9lRXE0d21qUCsva2c2LzIrZDNwQzhxRFFEajNxVWVNUHkwPTo6eDNtc2RVZnlyYVVneFZieGtFRTlrdz09",
 "unit": null,
 "posted": "2026-11-17",
 "deadline": null,
@@ -1723,7 +1766,7 @@
 "links": [
 {
 "label": "Online Interview Schedule",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=bzdQcGhlYnNNa203Z2dtMmIzM1h6elBEQkEwd1gzRDdhL2grWkx5cXJNdWFIcFhjRVBFcTFwcmpOS3hSRE9CKytzVGZWU0RzaXhrV3Ayc1BURUJQeUhhbkZJRHZTOUdxUmo3MnZGcVFQcDFBcW5lR0I2UENrTEd5aTN2c2hTN2g2dWJzUWxKWnUzNndidFl1UWkzTm93eVhNeW1FZmJXdGU3aTZ1Qkhoam8wPTo6eUxiSFBzVU11SnVlb0VOcDRqNE5RUT09"
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=OXIrc3FudWdnejg5QmhhelJLRVFiSFAybVNyeERaQzIwZWF3aFhPVnczTXNyUEFWaUFpT294UWw3dk4wY1gxbTFXQ0F5eDFCQUtyZGZ1dVNwMVZXYU9WMmVmM3JiQklnWFRGbzZJS2l1NmVKRWFtZ0RUOHdlWFlCSjBuQXhQZ3J6SHJsWS9tQm9lRXE0d21qUCsva2c2LzIrZDNwQzhxRFFEajNxVWVNUHkwPTo6eDNtc2RVZnlyYVVneFZieGtFRTlrdz09"
 }
 ],
 "relevant": false,
@@ -1734,7 +1777,7 @@
 {
 "org": "NTPC",
 "title": "The 2nd Stage Online Technical Test (CBT) for Diploma Engineer Trainee (Mechanical/Electrical/CI) under Special recruitment drive for ST & OBC-NCL candidates for Backlog Vacancies against Advt. No. NTPC WR-II HQ 01/2023 for candidates shortlisted in 1st Stage Online Aptitude Test (CBT) is scheduled at Raipur on 29.11.2026. Above candidates are required to submit soft copy of requisite documents as per attached list on e-mail id: ntpcwr2rect@gmail.com latest by 19.11.2026.",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=cFZaMVorM1k3dnFJMGFKNGZUOXo3QXQxc3JVcWo1dFdPTWZlVUMwbElOS0RGa0FpYnBncW4wSWR2cjZNcy84RWw1ZjJoTzRHdm5JWXlBOGk2Z1VwbU01SmM0bDlTTkRkd01QTkxJdk5lNkZmMjRGVzFvRjNSTUpFTExmWlFCbjZpZjNrbGNNYWJ1OGc5eVNibkpMZ0YzUE5Nc2NkdUorL1pBeUlUcG1IM3BJPTo6S1l0VkhTMzR3MU5SYk9zWlZPWlY0dz09",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=NWhvR3VNYW5DL3BSem5tdHNTbWdPVkxOcU1ZcFJQVWoyYTd2VXZaTlRzNHdsUENyNlNma0hlbERKelNyQU1qK3ROempGZzNUeVFXbkpQelVmOTdES040V0k1cExtVG5Gc0xlZDFhN0ZWM0JCNGV0YzBQZ2JSM3RoUlorUjYybDc2WlZUZHNFemNsTEowMWVoeWVkRW5UaFByOHhXTGRIUGYwVVFENnhTUXI4PTo6SmNHYzRCdVM3aXA4L09EeHlqWldpUT09",
 "unit": null,
 "posted": "2026-11-16",
 "deadline": null,
@@ -1743,7 +1786,7 @@
 "links": [
 {
 "label": "List of documents",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=cFZaMVorM1k3dnFJMGFKNGZUOXo3QXQxc3JVcWo1dFdPTWZlVUMwbElOS0RGa0FpYnBncW4wSWR2cjZNcy84RWw1ZjJoTzRHdm5JWXlBOGk2Z1VwbU01SmM0bDlTTkRkd01QTkxJdk5lNkZmMjRGVzFvRjNSTUpFTExmWlFCbjZpZjNrbGNNYWJ1OGc5eVNibkpMZ0YzUE5Nc2NkdUorL1pBeUlUcG1IM3BJPTo6S1l0VkhTMzR3MU5SYk9zWlZPWlY0dz09"
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=NWhvR3VNYW5DL3BSem5tdHNTbWdPVkxOcU1ZcFJQVWoyYTd2VXZaTlRzNHdsUENyNlNma0hlbERKelNyQU1qK3ROempGZzNUeVFXbkpQelVmOTdES040V0k1cExtVG5Gc0xlZDFhN0ZWM0JCNGV0YzBQZ2JSM3RoUlorUjYybDc2WlZUZHNFemNsTEowMWVoeWVkRW5UaFByOHhXTGRIUGYwVVFENnhTUXI4PTo6SmNHYzRCdVM3aXA4L09EeHlqWldpUT09"
 }
 ],
 "relevant": true,
@@ -1754,7 +1797,7 @@
 {
 "org": "NTPC",
 "title": "Recruitment of experienced professional, Advt.17/26. Online application portal will remain open from 13-11-2026 to 27-11-2026 (till 6 PM). Please keep the required documents ready for upload at the time of application submission.",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=dlM4blEwNHVuUzliaWxYMXRNSnpqbU54ODB5eXhvOFIwMXR2b01CWkRFRytPM3VwMmNBSHZORENvdnNScm9yb3N4RzVFREREU3JwTVZ6blZMNGRod2hjcXBjYXk0dkQvS0U5RmY3aHhDRGs9OjpzeGJiZy9COWlxeEI3ZkJLM2ZoRFRnPT0%3D",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=endHellibDlvdUhDREMrVHl5T2hZYm1oNmIvNFFCL0RoOFY1VCt2YjNYbEV3RUdsMm1yY0RYcnpURDRiZnlpN0RiT21BTFpNOEJTMVdnTXRwQjdvN3VUekpTU0FOUzd3K3U5aWxaWWx5Q1U9OjphOEUvaUllNVlSVHJUdWd6aTYrLy93PT0%3D",
 "unit": "Advt 17/26",
 "posted": "2026-11-13",
 "deadline": "2026-11-27",
@@ -1763,7 +1806,7 @@
 "links": [
 {
 "label": "Advertisement",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=dlM4blEwNHVuUzliaWxYMXRNSnpqbU54ODB5eXhvOFIwMXR2b01CWkRFRytPM3VwMmNBSHZORENvdnNScm9yb3N4RzVFREREU3JwTVZ6blZMNGRod2hjcXBjYXk0dkQvS0U5RmY3aHhDRGs9OjpzeGJiZy9COWlxeEI3ZkJLM2ZoRFRnPT0%3D"
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=endHellibDlvdUhDREMrVHl5T2hZYm1oNmIvNFFCL0RoOFY1VCt2YjNYbEV3RUdsMm1yY0RYcnpURDRiZnlpN0RiT21BTFpNOEJTMVdnTXRwQjdvN3VUekpTU0FOUzd3K3U5aWxaWWx5Q1U9OjphOEUvaUllNVlSVHJUdWd6aTYrLy93PT0%3D"
 }
 ],
 "relevant": false,
@@ -1774,7 +1817,7 @@
 {
 "org": "NTPC",
 "title": "Recruitment of Senior level experienced professional on Fixed Term basis for Gas Engine based power project at Great Nicobar Island (GNI), Advt.16/26. Online application portal will remain open from 06-11-2026 to 20-11-2026 (till 6 PM). Please keep the required documents ready for upload at the time of application submission.",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=N3NlZ0h1c0psYy83Z0s3czlwRkR3YUFOcFNpODRqdjRzYWIzMmw5ako5NUU2SlJaK2ZZc3BjbkpOK0FaQkw1dU02VkdDT090Q2JYZ3B4ZXhsNU1taStXUU5BdW8xdlk3Z0pQY3lXY2E0N009OjpySHlTK0hTWHluV0dtQnhiZHR5aElnPT0%3D",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=SGs5U05oTVp4RlBSUlJNQmt3L0hablVoRWd6R3V6dzVBMXFZVDhJanJucjhPb3NTY2IvMnNMUUd2eUtoVmJ5Tzc0Yk9NdndPb2RtU3ZYR0FNTytxUGFrZWlxY1FkNkdNOWhDaVh4MTBBdms9OjpUbjdwZGhlaDBydUdTUHUrbDZBNS93PT0%3D",
 "unit": "Advt 16/26",
 "posted": "2026-11-06",
 "deadline": "2026-11-20",
@@ -1783,7 +1826,7 @@
 "links": [
 {
 "label": "Advertisement",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=N3NlZ0h1c0psYy83Z0s3czlwRkR3YUFOcFNpODRqdjRzYWIzMmw5ako5NUU2SlJaK2ZZc3BjbkpOK0FaQkw1dU02VkdDT090Q2JYZ3B4ZXhsNU1taStXUU5BdW8xdlk3Z0pQY3lXY2E0N009OjpySHlTK0hTWHluV0dtQnhiZHR5aElnPT0%3D"
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=SGs5U05oTVp4RlBSUlJNQmt3L0hablVoRWd6R3V6dzVBMXFZVDhJanJucjhPb3NTY2IvMnNMUUd2eUtoVmJ5Tzc0Yk9NdndPb2RtU3ZYR0FNTytxUGFrZWlxY1FkNkdNOWhDaVh4MTBBdms9OjpUbjdwZGhlaDBydUdTUHUrbDZBNS93PT0%3D"
 }
 ],
 "relevant": false,
@@ -1809,7 +1852,7 @@
 {
 "org": "NTPC",
 "title": "Result of 1st stage Online Test for the post of Diploma Engineer Trainee under Special recruitment drive for ST OBC-NCL candidates for Backlog Vacancies against Advt. No. NTPC WR-II HQ 01/2023 conducted on 25.10.2026. Details regarding Date & Test City for 2nd Stage Online Test shall be made available shortly",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=UE5TbXVRQmdkRzZVWEIxVTdnMGlvQW9Xb0trbmV0OUhmWS8wVFpBNEYzRG1oblZTZUJROG1ySUtjdUZRMmFPWlNPQkJPR1dQaDJ0QW8rNng2N0Q5RTJoZ1h5TVNxVlU1RGtsUU4rRGFjbFJRTkxabXBYUTFqT0JPRzVLeUhqdWtSbXJWTm9MRm5wb3VhR0tXcmRKblpPOXBlTVR0NjF1dXhSbVo0SjlmZjVxbVhXR0FJZmtoOTcvN0hFaXN3b05rWXNGRGgyRzBPNGhaeTlkT0dHeTZ3QT09OjpJbmFvS1Vlcnh0TUVRSmlBcWJLanh3PT0%3D",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=NFNOSWdZSTR4NUNqN0JORDhoZFhOWXFEbUlhMDZIK081anR3TVdCN2lUODhjTkF6aVFrcDVMazA4aExEQ3FROVB5NjVWaHY2QVBqb0RoMTk1eFRUb2hpZkxVZ0N2b0QwK1NMMkJNV1AwbHVxU3RSc2YyODJzWGgwdnRQeUxQV0lObkZkM08vczJhT2pEL1p4RVBFTVRXcHNGcTVmK2ZqUXNVRGZRdy8wUFFnc3F5aFpzM0YzU0NZZENTUmtlY3E1OCtTbmloRDBWUjMwTVV4aCt5VlFydz09OjpkelRlTS9mOFEzeGIvdHIzQ2tFcG93PT0%3D",
 "unit": null,
 "posted": "2026-10-30",
 "deadline": null,
@@ -1818,7 +1861,7 @@
 "links": [
 {
 "label": "Result",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=UE5TbXVRQmdkRzZVWEIxVTdnMGlvQW9Xb0trbmV0OUhmWS8wVFpBNEYzRG1oblZTZUJROG1ySUtjdUZRMmFPWlNPQkJPR1dQaDJ0QW8rNng2N0Q5RTJoZ1h5TVNxVlU1RGtsUU4rRGFjbFJRTkxabXBYUTFqT0JPRzVLeUhqdWtSbXJWTm9MRm5wb3VhR0tXcmRKblpPOXBlTVR0NjF1dXhSbVo0SjlmZjVxbVhXR0FJZmtoOTcvN0hFaXN3b05rWXNGRGgyRzBPNGhaeTlkT0dHeTZ3QT09OjpJbmFvS1Vlcnh0TUVRSmlBcWJLanh3PT0%3D"
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=NFNOSWdZSTR4NUNqN0JORDhoZFhOWXFEbUlhMDZIK081anR3TVdCN2lUODhjTkF6aVFrcDVMazA4aExEQ3FROVB5NjVWaHY2QVBqb0RoMTk1eFRUb2hpZkxVZ0N2b0QwK1NMMkJNV1AwbHVxU3RSc2YyODJzWGgwdnRQeUxQV0lObkZkM08vczJhT2pEL1p4RVBFTVRXcHNGcTVmK2ZqUXNVRGZRdy8wUFFnc3F5aFpzM0YzU0NZZENTUmtlY3E1OCtTbmloRDBWUjMwTVV4aCt5VlFydz09OjpkelRlTS9mOFEzeGIvdHIzQ2tFcG93PT0%3D"
 }
 ],
 "relevant": true,
@@ -1829,7 +1872,7 @@
 {
 "org": "NTPC",
 "title": "Result of 1st stage Online Test for the post of ITI Trainee under Special recruitment drive for ST OBC-NCL candidates for Backlog Vacancies against Advt. No. NTPC WR-II HQ 01/2023 conducted on 25.10.2026. Details regarding Date & Test City for Skill Test shall be made available shortly",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=cDVjaTRLNCtnOUdGdVIrS1ZMcVRPNkFUc2FXQUM0bDhJeWcyVTRRMlM4R0xVV2MrZ3BGc3VXaTUzNFVTM2dzdHprK25idnpVaUNPdThZdUJOVjRXbkpyRERac2dGMWYrMWJhdm54T0xPMjFNVjJLS0RGMnRpYzI0UnBPY1lVSXM1YnJvOW5YUXpLMERyNTVkLzZhZUVqS3B5c05iaEhTN21RSjBjcjV1TnNvPTo6VnlqVU9PUWo5WE81a3IxVGxQb2d4dz09",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=UWNkRWloOTNEYi9YYWVaNGRkNFp6KytuTUM1R2x6QmYzVHNqRExVQ1FJaTVVaWVMR0toK0czcG02S0tkK2cvdHFOLzA2RFpibGY1VzZONi9QemZ4SXE3cldMZHRlOS9RSUZ0MVFtRVZ1TEF3VWdObGhHRkI1SUJ5VDc1bGp5a0Z6TkxzSEZVQ0dUa3hnZWZtc2dzcmZidlY4cktjeGRvUVRLK21IK1RCZUdrPTo6bTM2aG5mRW0yZytvTDE3MHVkWFpHdz09",
 "unit": null,
 "posted": "2026-10-30",
 "deadline": null,
@@ -1838,7 +1881,7 @@
 "links": [
 {
 "label": "Result",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=cDVjaTRLNCtnOUdGdVIrS1ZMcVRPNkFUc2FXQUM0bDhJeWcyVTRRMlM4R0xVV2MrZ3BGc3VXaTUzNFVTM2dzdHprK25idnpVaUNPdThZdUJOVjRXbkpyRERac2dGMWYrMWJhdm54T0xPMjFNVjJLS0RGMnRpYzI0UnBPY1lVSXM1YnJvOW5YUXpLMERyNTVkLzZhZUVqS3B5c05iaEhTN21RSjBjcjV1TnNvPTo6VnlqVU9PUWo5WE81a3IxVGxQb2d4dz09"
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=UWNkRWloOTNEYi9YYWVaNGRkNFp6KytuTUM1R2x6QmYzVHNqRExVQ1FJaTVVaWVMR0toK0czcG02S0tkK2cvdHFOLzA2RFpibGY1VzZONi9QemZ4SXE3cldMZHRlOS9RSUZ0MVFtRVZ1TEF3VWdObGhHRkI1SUJ5VDc1bGp5a0Z6TkxzSEZVQ0dUa3hnZWZtc2dzcmZidlY4cktjeGRvUVRLK21IK1RCZUdrPTo6bTM2aG5mRW0yZytvTDE3MHVkWFpHdz09"
 }
 ],
 "relevant": true,
@@ -1849,7 +1892,7 @@
 {
 "org": "NTPC",
 "title": "Recruitment of experienced professionals on Fixed Term Basis for Gas Engine based power project at Great Nicobar Island (GNI), Advt.15/26. Online application portal will remain open from 30-10-2026 to 13-11-2026 (till 6 PM). Please keep the required documents ready for upload at the time of application submission. The last date of online application window has been extended till 16-11-2026 (till 6 PM)",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=L1lTMEsyWmlscXVPZDZlRkpzenRqa1pDN2hwSjRoWlp6RGRwa1JmM1JMbHRDc2ZvczVmbFJaU2k1d0JCNFlGV1FzcVBZc0RiQ3p5YjgwWkVtWTZtd2RMWGFvYXJSdkFUaG1pdWNtQVQ0Ujg9Ojo4RGtoOG1BWDZXRGFEWCs4Nm9ZUFFBPT0%3D",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=TS9lNVRQVG9IMnBUSGp5R2NSanN1OWxTcTYvL2F1R2QyMEM2QnU5YnBkeFpDc3JUY0tqM0xYUUdNdER2WmM4Szl0SURsWDVJemkvdVlKNUdCalJhejAwbDgvL2g2SkJFYWJLY1luR2JYMEk9OjoybTFJL3BUVUErR0pDK1ptYTl4MHZnPT0%3D",
 "unit": "Advt 15/26",
 "posted": "2026-10-29",
 "deadline": "2026-11-16",
@@ -1858,7 +1901,7 @@
 "links": [
 {
 "label": "Advertisement",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=L1lTMEsyWmlscXVPZDZlRkpzenRqa1pDN2hwSjRoWlp6RGRwa1JmM1JMbHRDc2ZvczVmbFJaU2k1d0JCNFlGV1FzcVBZc0RiQ3p5YjgwWkVtWTZtd2RMWGFvYXJSdkFUaG1pdWNtQVQ0Ujg9Ojo4RGtoOG1BWDZXRGFEWCs4Nm9ZUFFBPT0%3D"
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=TS9lNVRQVG9IMnBUSGp5R2NSanN1OWxTcTYvL2F1R2QyMEM2QnU5YnBkeFpDc3JUY0tqM0xYUUdNdER2WmM4Szl0SURsWDVJemkvdVlKNUdCalJhejAwbDgvL2g2SkJFYWJLY1luR2JYMEk9OjoybTFJL3BUVUErR0pDK1ptYTl4MHZnPT0%3D"
 }
 ],
 "relevant": false,
@@ -1884,26 +1927,6 @@
 "relevant": false,
 "first_seen": "2026-11-29",
 "sig": "[\"2026-10-23\", null, null, 1]",
-"changed": "2026-11-29"
-},
-{
-"org": "NTPC",
-"title": "The Computer Based Test (CBT) for the post of Assistant Officer (Corporate Communication) against Advt. 12/26 is scheduled on 01.11.2026. Link to download admit card is shared below. Candidates are advised to appear for the CBT only if they fully meet the prescribed eligibility criteria and other conditions stipulated in the advertisement.",
-"url": "https://ibtexamination.com/secuAdmitcard/AdmitCard04_NTPC",
-"unit": null,
-"posted": "2026-10-21",
-"deadline": null,
-"updated": "2026-10-21",
-"posts": null,
-"links": [
-{
-"label": "Download Admit Card",
-"url": "https://ibtexamination.com/secuAdmitcard/AdmitCard04_NTPC"
-}
-],
-"relevant": false,
-"first_seen": "2026-11-29",
-"sig": "[\"2026-10-21\", null, null, 1]",
 "changed": "2026-11-29"
 },
 {
@@ -1950,7 +1973,7 @@
 {
 "org": "NTPC",
 "title": "Special Recruitment Drive for OBC Candidates against Advt.14/26. Online application portal will remain open from 16.10.2026 to 30.10.2026 (till 6 PM) Please keep all the required documents ready for upload at the time of application submission",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=YUlQdWxhTkRqcE4xOFYxWlVQY2lkZzhkUm8yNlpneWhVK29pc3ZGeWc2QXhicHlHTTNDN2RZSzMycnRtRElEVEU0NlpVVnlrZEV3TzdnelQrY3lJKzdKemxFNVlrby9zTWRFdUNHMnQvZ0E9Ojo1VG8zcWl3ZVpRRTR3SnhpWVk3WkxBPT0%3D",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=K1hrUWtoMTE4RU5vOTJUWlN6S1JMNmpLYk45MUxsYlNRQWdLbEVaUmhMTzJRL1RpUGFlbGpxOGRkOFpjUjNWNWN5SE5Ja1ZmbFdkdGxIVHNLeFJneFh4Nlhuam1lSm9lT3dVQWhaMk92QzQ9Ojp2V3ZDQy8wUFVMeGc5UEpvR0RiTUlRPT0%3D",
 "unit": "Advt 14/26",
 "posted": "2026-10-15",
 "deadline": "2026-10-30",
@@ -1959,11 +1982,11 @@
 "links": [
 {
 "label": "Advertisement",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=YUlQdWxhTkRqcE4xOFYxWlVQY2lkZzhkUm8yNlpneWhVK29pc3ZGeWc2QXhicHlHTTNDN2RZSzMycnRtRElEVEU0NlpVVnlrZEV3TzdnelQrY3lJKzdKemxFNVlrby9zTWRFdUNHMnQvZ0E9Ojo1VG8zcWl3ZVpRRTR3SnhpWVk3WkxBPT0%3D"
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=K1hrUWtoMTE4RU5vOTJUWlN6S1JMNmpLYk45MUxsYlNRQWdLbEVaUmhMTzJRL1RpUGFlbGpxOGRkOFpjUjNWNWN5SE5Ja1ZmbFdkdGxIVHNLeFJneFh4Nlhuam1lSm9lT3dVQWhaMk92QzQ9Ojp2V3ZDQy8wUFVMeGc5UEpvR0RiTUlRPT0%3D"
 },
 {
 "label": "Advertisement",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=Qi90QUR5aHVkaXVyQVlBNStQdlhOa2trNWFNN3ZzOFNmSWhvTVYvZjdSQ01kS25RUnlRRVo4WkFRVzBCZzRPNzNCeVF4cFJ3K0w3N29JM21EWTR1aE1zam9SRTF4dHBVWHJ0S0gxUjBBaFFsRmRyMStwcktiQ2pMeFcyV1ZNWkg6OjY0Y2xZdSthakhFWXFqa2VJejlZaFE9PQ%3D%3D"
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=eDZaamN3TG43MnNERkl3SFE2TkZYaUZJNWdwek1UcndkZDFxdFdPR2xqNW5uQnl4TnZ6amZGNmNsT0dsVU9aR1Q5UldRYUcvSDloNGdLdnJMZXJEVHN4SS9QS3A4NTZYK3RHaVpyaHpQTEw2UmhVQTdjNHd3TWRJaWVhSWlEcWw6OnhJUlFIVEQvcTViREMxTVVVQzR3WGc9PQ%3D%3D"
 }
 ],
 "relevant": false,
@@ -1994,7 +2017,7 @@
 {
 "org": "NTPC",
 "title": "The Computer Based Test (CBT) for the post of Assistant Officer (Corporate Communication) against Advt. No. 12/26 is tentatively scheduled to be held on 1st November, 2026. The indicative syllabus is available here. Candidates are advised to appear for the CBT only if they fully meet the prescribed eligibility criteria and other conditions stipulated in the advertisement.",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=eDBubVBGZ2FpbTNjT3ZTZDdTU0NPeW5HaHJ0cDVkVkt3QUlkdXM0dDFEejNGQVBPOWdFaDJNVExvOGE2MzMvMi8xTVY2OTdDMGtWcWZJd0lJLytCNGFjYStDKzV4QThOVG44cjk3THc2Uk80blJCTml2eU5VWitVckdTSld0MHIzQ0Z4ZjNNb2hEamh0akFhTGgrU0tBPT06OnQvYUNCN2ZQWk5GRm42R0tjQTlocUE9PQ%3D%3D",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=bFhLYWN3M2lmdDNHOThXR0o4dml6Nlhka0NhdHI5blVqa2VESFFCOWZuankyNWNHK2YycGNEOU5CQ2dCMXdlRVBLRVFhMG9nOXlXL1Nwa2l5c3VNL0JRUExZbnN3RHdRWUtVV1hmblp6TklJVXM0NUxhNTdSSDA0UFkwcis4VVE2aUhMdEF1WnRnNHc0MmtGVjdwQ093PT06OnJaRUlmL2ZOYXFMTzBHNElVTTZkY0E9PQ%3D%3D",
 "unit": "Advt 12/26",
 "posted": "2026-10-12",
 "deadline": null,
@@ -2003,7 +2026,7 @@
 "links": [
 {
 "label": "Indicative Syllabus",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=eDBubVBGZ2FpbTNjT3ZTZDdTU0NPeW5HaHJ0cDVkVkt3QUlkdXM0dDFEejNGQVBPOWdFaDJNVExvOGE2MzMvMi8xTVY2OTdDMGtWcWZJd0lJLytCNGFjYStDKzV4QThOVG44cjk3THc2Uk80blJCTml2eU5VWitVckdTSld0MHIzQ0Z4ZjNNb2hEamh0akFhTGgrU0tBPT06OnQvYUNCN2ZQWk5GRm42R0tjQTlocUE9PQ%3D%3D"
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=bFhLYWN3M2lmdDNHOThXR0o4dml6Nlhka0NhdHI5blVqa2VESFFCOWZuankyNWNHK2YycGNEOU5CQ2dCMXdlRVBLRVFhMG9nOXlXL1Nwa2l5c3VNL0JRUExZbnN3RHdRWUtVV1hmblp6TklJVXM0NUxhNTdSSDA0UFkwcis4VVE2aUhMdEF1WnRnNHc0MmtGVjdwQ093PT06OnJaRUlmL2ZOYXFMTzBHNElVTTZkY0E9PQ%3D%3D"
 }
 ],
 "relevant": false,
@@ -2050,7 +2073,7 @@
 },
 {
 "label": "Cut off",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=S1U5a3VwdFNRL05QS29uRDY2Q1hHMk92NjhXaXV4djNaWjgxU1dkeHE4NEcrejlrN05lYTNXZVZEcmV3WVdPQ1hIbVhxZWRmZkdhSDBuMmRoeVVwQmdLQ283RzZ6bERBSzZ4M000K25jRWdVMUZZNC9XT3EvUFJxMFMvalVoWDYrZGJZTTh1MzFoWm4zekVVMldTbHVBPT06OjVTb3E3ZTIxbUw4eXNSTm5vRjJDNUE9PQ%3D%3D"
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=dzJZNVZvU0t3d09xODRqbkhieTA3a0d3OHIzZWpGNUpGblZpckt6TS9Vc3V5aXhaNlE4Skk1eWRiT3g0K0NrVnR5M2pYT0grdjRkem9HWlVKd3FCM3pueElYK1UvQmJENzR6cUhLcFkxbDYwSDJRcjlhb0tUYnI2SlBNcWpoN2VGSmNHdU9IZFB3ZndKT1ZNaTFNRTRnPT06Ok5CbDR3KzZjK3lZU0ZBTDFkcllmSnc9PQ%3D%3D"
 }
 ],
 "relevant": true,
@@ -2081,7 +2104,7 @@
 {
 "org": "NTPC",
 "title": "Interviews for the post of Assistant Chemist Trainee (ACT) against Advt. 09/26 are scheduled from 07.10.2026. Interviews will be conducted online through VC Mode. Details are mailed to shortlisted candidates.",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=UGNRSC9qWXdhTk9yTHJKSk8wNUJUdmZCLzViVzRCcU50c01oTG0waUIxZnptaHNaU0xwQnlkaVprdnFDTFpCNlB2blV1MFNSRUJmVUp5bWxWUG1rUnFEUExyY1p3b0FqQ3djcE41cnUzTDdybnJrYStpLzdnSW5Ba2w4b2pFVzRVeUg1ZEpCMUlOSWdyeitHOUltaEdnPT06OjBLUG5ubzl1dUVZMVFRT29UbUp4RWc9PQ%3D%3D",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=dFcyVXVZM1pJcTIvdGhaOFlQOWkyTDQ0OWxiSDJYNU91VVV5TmhQYVpIYzRCRU5majRQenFyOXU0VitYTzluUlR3djJNUXp4eWV2Zm11dXljcHhwVk5YVmFWQURERkhSVkl0OWJoaTN4WGxTRWQ0d0hObUtYOGJESG9ZRjFOZm5KdDZ3OFM1NnZKcmVjUjZMNWZpNlBnPT06OjI3Y01HaHFHTW8xbEgrYmFVdmdTbWc9PQ%3D%3D",
 "unit": null,
 "posted": "2026-10-01",
 "deadline": null,
@@ -2090,7 +2113,7 @@
 "links": [
 {
 "label": "Interview Schedule",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=UGNRSC9qWXdhTk9yTHJKSk8wNUJUdmZCLzViVzRCcU50c01oTG0waUIxZnptaHNaU0xwQnlkaVprdnFDTFpCNlB2blV1MFNSRUJmVUp5bWxWUG1rUnFEUExyY1p3b0FqQ3djcE41cnUzTDdybnJrYStpLzdnSW5Ba2w4b2pFVzRVeUg1ZEpCMUlOSWdyeitHOUltaEdnPT06OjBLUG5ubzl1dUVZMVFRT29UbUp4RWc9PQ%3D%3D"
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=dFcyVXVZM1pJcTIvdGhaOFlQOWkyTDQ0OWxiSDJYNU91VVV5TmhQYVpIYzRCRU5majRQenFyOXU0VitYTzluUlR3djJNUXp4eWV2Zm11dXljcHhwVk5YVmFWQURERkhSVkl0OWJoaTN4WGxTRWQ0d0hObUtYOGJESG9ZRjFOZm5KdDZ3OFM1NnZKcmVjUjZMNWZpNlBnPT06OjI3Y01HaHFHTW8xbEgrYmFVdmdTbWc9PQ%3D%3D"
 }
 ],
 "relevant": true,
@@ -2123,32 +2146,8 @@
 },
 {
 "org": "NTPC",
-"title": "Special Recruitment Drive for SC/ST Candidates, Advt.13/26. Online application portal will remain open from 29-09-2026 to 13-10-2026. Please keep all the required documents ready for upload at the time of application submission.",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=emluWVlrS2RidTVmc1k4VGpUWmNuNUVsWjVkdytPMWVRVkdSRDlXTFk3WHM1dFMxM00vVkNhMTRtNlhrdmxGdUx5eGlaS2ZRZmVoOG1jQnMrZSs0OTZUTHlEaURDc0hMaW53bURiejhFYmc9OjphMXp2OUJDSUFwZXdLNjJrQ1F4V3NRPT0%3D",
-"unit": "Advt 13/26",
-"posted": "2026-09-28",
-"deadline": "2026-10-13",
-"updated": "2026-09-28",
-"posts": null,
-"links": [
-{
-"label": "Advertisement",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=emluWVlrS2RidTVmc1k4VGpUWmNuNUVsWjVkdytPMWVRVkdSRDlXTFk3WHM1dFMxM00vVkNhMTRtNlhrdmxGdUx5eGlaS2ZRZmVoOG1jQnMrZSs0OTZUTHlEaURDc0hMaW53bURiejhFYmc9OjphMXp2OUJDSUFwZXdLNjJrQ1F4V3NRPT0%3D"
-},
-{
-"label": "Short Ad - English",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=YVBvRGpWaWFBMkVRNzRNMjR3UzZwaU1TNFlxV1IyTUNvV2pmd09mRjB4aTBFVTRxbm50Q1d1NE1SbVB1OTZwRnVGUWlweGNPd3p1YzNvenBocUo2S0FzRlV3eWxFLzJlV0dOdWplaFFRbUx0TUtvb3FESHdDRTZUSUlURXlqVW06OmlhTUR1dEI2TmU1M2pPRUpPMWZlMlE9PQ%3D%3D"
-}
-],
-"relevant": false,
-"first_seen": "2026-11-29",
-"sig": "[\"2026-09-28\", \"2026-10-13\", null, 2]",
-"changed": "2026-11-29"
-},
-{
-"org": "NTPC",
 "title": "The Computer Based Test (CBT) for Candidates Shortlisted against posts notified vide Advt. No. NTPC WR-II HQ 01/2023 is scheduled on 25.10.2026. Important Information, Provisional List of Shortlisted Candidates Indicative Syllabus is attached herewith. In case of any query, please E-mail to ntpcwr2rect(at)gmail.com or Call to 0771-2515217 (Monday to Friday, 09 30 AM to 06 00 PM).",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=OWpMNjVFRjNHeWI5ZDZiS0NDb2hOazhaMW5ZUldKaUEvQVZWaDEwdzFMbXFFZmNaMm9adk9HSzdxTG1lUUhCYjBMWDNTUko4amFQYlNOalVTK3lyMXdSMEM0SFp1U05TY2xLVVNWVDV6UURBT0sxYURYS09EeVZoMGg5dmpNb0oyWWc4VVBTdnAvT2djQjBIVWJ5ZWZRPT06OkZ5NDhYZ3A5eEFvU0hRWlphNG5iY2c9PQ%3D%3D",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=R2hHWDlZb2U4S2IwV280Lzk2c0VNV0Y5S0hHSS9ONkE4dWVWWHlvbzI2b0IxNldlSlB3aldKNldvTmVYbmw1VmYyQWNlWk95QmkxYzBKeWZaTkNabXI0UVQxRDhHVVhBeUNOOFNyNlVaQ1kzeTdKd3hqS1ZWUHA1TUR6b0s1angrRkxJSGxMMVJZSlNLNEQ0M29iaUdnPT06OmVqS2JidkxwWjJET2htZFBsSEpGK0E9PQ%3D%3D",
 "unit": null,
 "posted": "2026-09-28",
 "deadline": null,
@@ -2157,15 +2156,15 @@
 "links": [
 {
 "label": "Important Information",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=OWpMNjVFRjNHeWI5ZDZiS0NDb2hOazhaMW5ZUldKaUEvQVZWaDEwdzFMbXFFZmNaMm9adk9HSzdxTG1lUUhCYjBMWDNTUko4amFQYlNOalVTK3lyMXdSMEM0SFp1U05TY2xLVVNWVDV6UURBT0sxYURYS09EeVZoMGg5dmpNb0oyWWc4VVBTdnAvT2djQjBIVWJ5ZWZRPT06OkZ5NDhYZ3A5eEFvU0hRWlphNG5iY2c9PQ%3D%3D"
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=R2hHWDlZb2U4S2IwV280Lzk2c0VNV0Y5S0hHSS9ONkE4dWVWWHlvbzI2b0IxNldlSlB3aldKNldvTmVYbmw1VmYyQWNlWk95QmkxYzBKeWZaTkNabXI0UVQxRDhHVVhBeUNOOFNyNlVaQ1kzeTdKd3hqS1ZWUHA1TUR6b0s1angrRkxJSGxMMVJZSlNLNEQ0M29iaUdnPT06OmVqS2JidkxwWjJET2htZFBsSEpGK0E9PQ%3D%3D"
 },
 {
 "label": "Indicative Syllabus",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=dGtTYWlDbHJvMXc4Y1JsV1d3VDRocGlRTWNmSVBJODV6TGVrQUtMUktNVEVvMWJKcERhandudUg4RmExclVDMGRaQkVhdFh5eFZQN3hLZG5xUXRnTmdqcldqc2d2L3dBRXoyZmYvbGJpS3VKSVp2YlpBMlByaUwxN0lrakIrUFpFcGZoN0xJTUZHdjJjVkh3SmJMQkZnPT06OjR3OWFUaTQwL2JoakhJZXR6dVB2T2c9PQ%3D%3D"
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=cVl6MUpVeSt0cmV0cFNSYVNEaGhFdDVnSXluSFI0MHdrTk0zOXRjRkpYdkZQSUluT3g5aXdneHJuK2R5b3h1ZmN4Z3ZlS0tZcjUzbjVtbXprTitrOUhrb3ZOTUNGWGNqYTdUVE4xOU1vZmxIRkt6cldnTGRIYjU0alF5VktJT29pbXdrZ04vTm15V3ArWnI5d3Q2RlZRPT06Ok82QkY3UXk0VVBNNFFpZGc0a2dmRVE9PQ%3D%3D"
 },
 {
 "label": "Provisional List of Shortlisted Candidat",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=Ri9BbThUeGVERDcyVEhIOEVRbHl1SVZiU3MzZEtINUxVNDUwV2FwRXlMSXhxUUcxUnZzOGFZbzFXT1FLSkF3bklkWkJ4Vkw5VEtuaWJIenRlWFVtVkxBaUFOTFkwaWNVQlplSzFIOUJBMk5mSGF6RTN4dHcxZVJKelVLay9UeGR1N3laL29nQVIzL3kyMzIyYmh2Uy9wQjcyb3NYRXhtd0tPZ0xjYUJkQnV5eDNIN3JaL0dnU3RGK1dRTFZUMVNyOjpOaGpmZ2tpejQvcE1aVFU3V1lRNDlnPT0%3D"
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=RkNnRThZN2xtdU5jS2VOT2Zyc21RK0NTckdtOGVZSW91eVNhZTJydVpReDJyQlZkMzZKaVpPQkJEcHBLQ2tpYkFPREE2YjVpemZYZU43dEEvSHZnaEVLSUtPREdyc3hKNXQvaUZQVlJUU2R3dWthRFB1UDZPVnJIYUVTSzRqKzZkakxiUzNPRWJ3cno0RXpualRIUU8zMm4vTjNXck9mYW1zRDZIM2VRRUxZVUpqZXphblZMY2lGM2JCNnl6OTJWOjpoWUdDQ1dPVFczUEw5d3JCRkJ2enNRPT0%3D"
 }
 ],
 "relevant": false,
@@ -2197,7 +2196,7 @@
 {
 "org": "NTPC",
 "title": "Result for the post of GDMO against Advt. No- 04/26",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=WHZDVUtKb05wSU53THpJNU50bVc3R1lLcTZuN3hEMUNUMXdiRjVhUGpxSndweHphZzFsaW1iTGxMWVdQNnlwREViWFkvemNBcEdFQ0lxUzFBQWFhRHk4OE5xNkdRQWJMM1g0VVJ6NWd0WU9nTDAvN3ZMaTZMaGk4RTRRM1hMWWE4MExwOHBsUFBJcmU3OWdodCtHdDVBPT06OnVpUU1Oa04xSUdMWVBtUFlOa2cxb2c9PQ%3D%3D",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=RVZBRW4rYmp4TGlsbmdwY20yZEV6akxhYXZjSTZuSlN6dGFCMFJKTEJ6c2tKSmNpbXdCUm1saForWjZxMER1S2JkR3dZRkU3OTNnNFBOc3ByejBwcHN5SDhsNlRlTjdVbTFCTTRsY1IwNTZvUXdNdnVJbDlYWUQvd0xTbWc4VnZ6L29YUGpyOTN3bVFvRTQvQ09KTndnPT06OmF5bno5M25zakhPeGgxRFByVkV4V1E9PQ%3D%3D",
 "unit": null,
 "posted": "2026-09-22",
 "deadline": null,
@@ -2206,7 +2205,7 @@
 "links": [
 {
 "label": "Result",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=WHZDVUtKb05wSU53THpJNU50bVc3R1lLcTZuN3hEMUNUMXdiRjVhUGpxSndweHphZzFsaW1iTGxMWVdQNnlwREViWFkvemNBcEdFQ0lxUzFBQWFhRHk4OE5xNkdRQWJMM1g0VVJ6NWd0WU9nTDAvN3ZMaTZMaGk4RTRRM1hMWWE4MExwOHBsUFBJcmU3OWdodCtHdDVBPT06OnVpUU1Oa04xSUdMWVBtUFlOa2cxb2c9PQ%3D%3D"
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=RVZBRW4rYmp4TGlsbmdwY20yZEV6akxhYXZjSTZuSlN6dGFCMFJKTEJ6c2tKSmNpbXdCUm1saForWjZxMER1S2JkR3dZRkU3OTNnNFBOc3ByejBwcHN5SDhsNlRlTjdVbTFCTTRsY1IwNTZvUXdNdnVJbDlYWUQvd0xTbWc4VnZ6L29YUGpyOTN3bVFvRTQvQ09KTndnPT06OmF5bno5M25zakhPeGgxRFByVkV4V1E9PQ%3D%3D"
 }
 ],
 "relevant": false,
@@ -2216,52 +2215,8 @@
 },
 {
 "org": "NTPC",
-"title": "Result for experienced professionals on fixed term basis - Ad. 08/26",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=ekVudmIwS3JLYmplUHZZSFM1QTl5TGtGZzB3N0JQOFV0NW94SXRrallueTA5S09jdDhULytkVXlwK2grSzdsck5RZTFXaFFxOE5NcEM1TmFpVm8wQ2pLY1RqZzFKUTNNbXZ0b2ZGM2xiSFcwTEkzRHlDSm51MmJSZGJia2tGUzA6OmN4dnd5MmI4bFh6T3hkRlpRSzV0eVE9PQ%3D%3D",
-"unit": null,
-"posted": "2026-09-18",
-"deadline": null,
-"updated": "2026-09-18",
-"posts": null,
-"links": [
-{
-"label": "Result",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=ekVudmIwS3JLYmplUHZZSFM1QTl5TGtGZzB3N0JQOFV0NW94SXRrallueTA5S09jdDhULytkVXlwK2grSzdsck5RZTFXaFFxOE5NcEM1TmFpVm8wQ2pLY1RqZzFKUTNNbXZ0b2ZGM2xiSFcwTEkzRHlDSm51MmJSZGJia2tGUzA6OmN4dnd5MmI4bFh6T3hkRlpRSzV0eVE9PQ%3D%3D"
-}
-],
-"relevant": false,
-"first_seen": "2026-11-29",
-"sig": "[\"2026-09-18\", null, null, 1]",
-"changed": "2026-11-29"
-},
-{
-"org": "NTPC",
-"title": "Recruitment of Assistant Officer (Corporate Communication), Advt.12/26. Online application portal will remain open from 21.09.2026 to 05.10.2026. Please keep all the required documents ready for upload at the time of application submission.",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=MG15Z2Q5a1paa0pnL2pmd1VuNWVIdTBZNTJONUk4TW1obGdXdmdaZ0VoSmM0bUx5aUxPYXNnT2JEZE00T0ZnaUhzekhnV3BDbzVPRVBNaG5MK3dSa3p4czI0eDdjQVRHcE5rMGhzd0R2WGM9Ojo5MjJSK1ZNd0F1V0h5N2ttNDZXRjZRPT0%3D",
-"unit": "Advt 12/26",
-"posted": "2026-09-18",
-"deadline": "2026-10-05",
-"updated": "2026-09-18",
-"posts": null,
-"links": [
-{
-"label": "Advertisement",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=MG15Z2Q5a1paa0pnL2pmd1VuNWVIdTBZNTJONUk4TW1obGdXdmdaZ0VoSmM0bUx5aUxPYXNnT2JEZE00T0ZnaUhzekhnV3BDbzVPRVBNaG5MK3dSa3p4czI0eDdjQVRHcE5rMGhzd0R2WGM9Ojo5MjJSK1ZNd0F1V0h5N2ttNDZXRjZRPT0%3D"
-},
-{
-"label": "Short Ad - English",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=U05XQ2RyY015MiszUTc2Zm5qNWh3Y2dkWG5FLzk3ZU9iTFJDTHNBUHRMNnF1bE1BTTV1TWxyeUtnOWtMeFNWRHdoNUpKOHRaY0dIR2YxMUU5UU9GQ0tPcFV6UWtqdWZNdTFORW1hWmlhVjM4Rm01MnZsTHNNNzBTeVEvanltczRPVTN2bVZ0Tms0QTNiaW4xd3NTUGhBPT06OnNMNy9xUXlEWkRXMzZjbVV4UVUxUXc9PQ%3D%3D"
-}
-],
-"relevant": false,
-"first_seen": "2026-11-29",
-"sig": "[\"2026-09-18\", \"2026-10-05\", null, 2]",
-"changed": "2026-11-29"
-},
-{
-"org": "NTPC",
 "title": "Advt No. Kudgi/02/2026 - Open",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=TDZ2czAvamVzK3Q0ZlprdTUrVEFCVjJYT25YQXpmc2NYYlFGSW9IN0ZaZFRvZTkvZUdBYm1JVG5HYlg2ZVY5WVJXYXdPY2lsdzJhR1BNbHY5NTlRZW05eWVhU1F1RlRBRkRzWVlWSDVYU0IrYU5PeUVZWmR2NDd0TWRvaWo0NGQ6OmZrSEZoSG9SM1A4NkJJNWY5Vk5hZ1E9PQ%3D%3D",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=REdBNy9CdGJFOER5YTZNOUJsWjNFaDJYUzNCTHVTUS9LOERXSVZsQzdCTlhiR0F1cVU0RmphcGMyMW5uRUxWMVlHVDVUNnFOMWV2OVV6bWNHYTZEQlFZajRhR3RGaE5SNE9zZ05kQ3ByY1hoL0J5a2g0TWhNTWxOL2FiN1FJdEM6OlY2Qkk3WnFzUGlHOU1HakE3enBkclE9PQ%3D%3D",
 "unit": null,
 "posted": "2026-09-18",
 "deadline": "2026-10-03",
@@ -2270,7 +2225,7 @@
 "links": [
 {
 "label": "Advertisement",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=TDZ2czAvamVzK3Q0ZlprdTUrVEFCVjJYT25YQXpmc2NYYlFGSW9IN0ZaZFRvZTkvZUdBYm1JVG5HYlg2ZVY5WVJXYXdPY2lsdzJhR1BNbHY5NTlRZW05eWVhU1F1RlRBRkRzWVlWSDVYU0IrYU5PeUVZWmR2NDd0TWRvaWo0NGQ6OmZrSEZoSG9SM1A4NkJJNWY5Vk5hZ1E9PQ%3D%3D"
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=REdBNy9CdGJFOER5YTZNOUJsWjNFaDJYUzNCTHVTUS9LOERXSVZsQzdCTlhiR0F1cVU0RmphcGMyMW5uRUxWMVlHVDVUNnFOMWV2OVV6bWNHYTZEQlFZajRhR3RGaE5SNE9zZ05kQ3ByY1hoL0J5a2g0TWhNTWxOL2FiN1FJdEM6OlY2Qkk3WnFzUGlHOU1HakE3enBkclE9PQ%3D%3D"
 }
 ],
 "relevant": false,
@@ -2281,7 +2236,7 @@
 {
 "org": "NTPC",
 "title": "Special Recruitment Drive to fill-up ST backlog vacancy in Diploma Engineer(Control and Instrumentation) discipline at NTPC Kudgi Date of application 18.09.2026 to 03.10.2026",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=aFJKamdZeXFSTUd2UWJ6UXBwZFdqVkFjL1dadGtiQ2c3OHpRdVdMOWdwTytpalFLN29qVTdodUpvZVdOWks1clFYc0lpYUlTVCtQQmx2VVR3cElGT0VyWm15V3RNMmlWQ3JPRlBJdjlyOW01SS9rcG9NRUdvZGpzS1J2R2tIU3M6Okk4MkVycVNMakFxVlJwSHVRZWh5NVE9PQ%3D%3D",
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=eDA2SXU0ajh0VURTVWpRamx5VUUzQ1NUcHZWSjNqWjVDK21DVEsvdU1RM21MbHNLN2FHZnY1VktuU1ZlQ09JUG9MTFRUNUtxT1JIQi93UjJkQk9uRG5meXdiNjJiL3gzUzZnZ0kvWE13b25qazU0MnA0S2xjSUZvTkxhb0RSUGM6OndSdERyWVU0LzhCM1Z0YVV5SHVoSmc9PQ%3D%3D",
 "unit": null,
 "posted": "2026-09-10",
 "deadline": "2026-10-03",
@@ -2290,7 +2245,7 @@
 "links": [
 {
 "label": "Advertisement",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=aFJKamdZeXFSTUd2UWJ6UXBwZFdqVkFjL1dadGtiQ2c3OHpRdVdMOWdwTytpalFLN29qVTdodUpvZVdOWks1clFYc0lpYUlTVCtQQmx2VVR3cElGT0VyWm15V3RNMmlWQ3JPRlBJdjlyOW01SS9rcG9NRUdvZGpzS1J2R2tIU3M6Okk4MkVycVNMakFxVlJwSHVRZWh5NVE9PQ%3D%3D"
+"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=eDA2SXU0ajh0VURTVWpRamx5VUUzQ1NUcHZWSjNqWjVDK21DVEsvdU1RM21MbHNLN2FHZnY1VktuU1ZlQ09JUG9MTFRUNUtxT1JIQi93UjJkQk9uRG5meXdiNjJiL3gzUzZnZ0kvWE13b25qazU0MnA0S2xjSUZvTkxhb0RSUGM6OndSdERyWVU0LzhCM1Z0YVV5SHVoSmc9PQ%3D%3D"
 }
 ],
 "relevant": false,
@@ -2336,70 +2291,6 @@
 "relevant": true,
 "first_seen": "2026-11-29",
 "sig": "[\"2026-09-07\", null, null, 1]",
-"changed": "2026-11-29"
-},
-{
-"org": "NTPC",
-"title": "Individual Scorecard and Cut-off Score of Computer Based Test (CBT) conducted for the post of Assistant Executive (Operation) on fixed term basis against Advt. 05/26",
-"url": "https://jobapply.in/ntpc2026juneAdmitCard/NTPC2026JuneResult.aspx",
-"unit": null,
-"posted": "2026-09-02",
-"deadline": null,
-"updated": "2026-09-02",
-"posts": null,
-"links": [
-{
-"label": "Link to check score",
-"url": "https://jobapply.in/ntpc2026juneAdmitCard/NTPC2026JuneResult.aspx"
-},
-{
-"label": "Cut-off",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=S3YxUmpLZytBUWRiRWVuTXZZdjFzUmxEWTkxRG45MVEvVWt5Y29ndk5nTXVNZC9aUGZPdGNNaHFSYllITVl0aFRRRFczSkFLTmlCU2k5Ukk5U29SUTlGTGNlMnJFenhDWE8yTTlLZkV4bkJsKzhFa2JuaExJVGhqNWhXSDZ5ZFM6OjZLZVliZWpIUXZDNS9laXNIaldSQWc9PQ%3D%3D"
-}
-],
-"relevant": false,
-"first_seen": "2026-11-29",
-"sig": "[\"2026-09-02\", null, null, 2]",
-"changed": "2026-11-29"
-},
-{
-"org": "NTPC",
-"title": "Result for the post of Assistant Executive (Operation) on fixed term basis - Ad. 05/26",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=YzZBcG1JdFg4TWF2c2pkV2twM3dHT3JodEVOTWxDRkNyMHNGOWhrckgxM29XcVJLRUtLL01iNHp2cFl6K0ZxdDdxMmFYODVNM1pIQzgzaFdUekI3WlhrTmNuOWszVEtuUFdLYVR5MTlKYWlheTlRVUJmaVNJNFpzMWY5ZCt1dVY6OlNpclRubkdtNzBsUmFyOU9US0ZEWnc9PQ%3D%3D",
-"unit": null,
-"posted": "2026-09-02",
-"deadline": null,
-"updated": "2026-09-02",
-"posts": null,
-"links": [
-{
-"label": "Result",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=YzZBcG1JdFg4TWF2c2pkV2twM3dHT3JodEVOTWxDRkNyMHNGOWhrckgxM29XcVJLRUtLL01iNHp2cFl6K0ZxdDdxMmFYODVNM1pIQzgzaFdUekI3WlhrTmNuOWszVEtuUFdLYVR5MTlKYWlheTlRVUJmaVNJNFpzMWY5ZCt1dVY6OlNpclRubkdtNzBsUmFyOU9US0ZEWnc9PQ%3D%3D"
-}
-],
-"relevant": false,
-"first_seen": "2026-11-29",
-"sig": "[\"2026-09-02\", null, null, 1]",
-"changed": "2026-11-29"
-},
-{
-"org": "NTPC",
-"title": "Result for the post of Assistant Officer (Environment Management) - Ad. 06A/26",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=djQrV2NUcE5YblZiYmJJdmgyV2ZkNGxwSFVDbVcrdTRKNm9MeFZyV1pJY2tFQ1k4a3hDL2RLZDBNZzltOURjczhINThLM09XR1V1Q09WQ0UrOGkvdkZxcFlxTWJaK0cvRjhSN1c2YklyTHNPSGJ5T1VDV2QwRUk1MmJEVHJNelU6OmJjU3AvRUdvUWw5ek9JREo0TE40cXc9PQ%3D%3D",
-"unit": null,
-"posted": "2026-09-02",
-"deadline": null,
-"updated": "2026-09-02",
-"posts": null,
-"links": [
-{
-"label": "Result",
-"url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=djQrV2NUcE5YblZiYmJJdmgyV2ZkNGxwSFVDbVcrdTRKNm9MeFZyV1pJY2tFQ1k4a3hDL2RLZDBNZzltOURjczhINThLM09XR1V1Q09WQ0UrOGkvdkZxcFlxTWJaK0cvRjhSN1c2YklyTHNPSGJ5T1VDV2QwRUk1MmJEVHJNelU6OmJjU3AvRUdvUWw5ek9JREo0TE40cXc9PQ%3D%3D"
-}
-],
-"relevant": false,
-"first_seen": "2026-11-29",
-"sig": "[\"2026-09-02\", null, null, 1]",
 "changed": "2026-11-29"
 },
 {
@@ -2520,31 +2411,6 @@
 "relevant": false,
 "first_seen": "2026-11-29",
 "sig": "[\"2026-08-04\", null, null, 1]",
-"changed": "2026-11-29"
-},
-{
-"org": "ISRO",
-"title": "ADVT NO. ISRO:ICRB:01(A-JPA):2026 Dated 27.07.2026: - Final/Revised Response Sheets for the CBT Held on 21-09-2026 for Assistant/UDC and JPA/Stenographer Posts and Redressal of Objections Received",
-"url": "https://www.isro.gov.in/ICRB_Recruitment11.html",
-"unit": "ICRB",
-"posted": "2026-07-27",
-"deadline": null,
-"updated": "2026-07-27",
-"posts": null,
-"links": [
-{
-"label": "Details",
-"url": "https://www.isro.gov.in/ICRB_Recruitment11.html"
-}
-],
-"relevant": false,
-"updates": [
-"ADVT NO. ISRO:ICRB:01(A-JPA):2026 Dated 27.07.2026: - REVISED ANSWER KEYS",
-"ADVT NO. ISRO:ICRB:01(A-JPA):2026 Dated 27.07.2026: - Revised Document Verification Schedule Ahead of Skill Test",
-"ADVT NO. ISRO:ICRB:01(A-JPA):2026 DATED 27.07.2026: - List of candidates short-listed for Skill Test [Results of Computer Based Test conducted on 21.09.2026], zone-wise for the post of Assistant and JPA"
-],
-"first_seen": "2026-11-29",
-"sig": "[\"2026-07-27\", null, [\"ADVT NO. ISRO:ICRB:01(A-JPA):2026 Dated 27.07.2026: - REVISED ANSWER KEYS\", \"ADVT NO. ISRO:ICRB:01(A-JPA):2026 Dated 27.07.2026: - Revised Document Verification Schedule Ahead of Skill Test\", \"ADVT NO. ISRO:ICRB:01(A-JPA):2026 DATED 27.07.2026: - List of candidates short-listed for Skill Test [Results of Computer Based Test conducted on 21.09.2026], zone-wise for the post of Assistant and JPA\"], 1]",
 "changed": "2026-11-29"
 },
 {
